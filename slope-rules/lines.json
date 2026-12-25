@@ -1,0 +1,734 @@
+[
+[
+"a01",
+"The ball, one second into its throw. It climbs at ten metres a second. We know that for certain now."
+],
+[
+"a02",
+"Now the clock says one point one. How fast is it here? The ten doesn't help. Must we play the whole game again? And then again, for one point two?"
+],
+[
+"a03",
+"That would never end. Unless one game could settle every moment at once."
+],
+[
+"a04",
+"Here's what we have. Seconds run across. On this sheet, up means metres. The height is y, twenty t, minus five t squared. The letter h is kept for the small step."
+],
+[
+"a05",
+"Under it lies a second sheet. The same seconds across. But up means slope here, in metres for each second. It's empty. That's the sheet we want to fill."
+],
+[
+"a06",
+"First, a short cut, on a smaller rule. t times t. The rule t alone is a line that climbs one for each one. Its slope is one, everywhere. So shouldn't t times t have the slope one times one?"
+],
+[
+"a07",
+"But we've measured that one. At one second, t squared has the slope two. The short cut is wrong. Why it's wrong stays open for now."
+],
+[
+"a08",
+"So we do play the game once more. But this time, no number goes in. The moment stays t. A small step later, it's t plus h. And h is not zero."
+],
+[
+"a09",
+"The new square, minus the old one. That leaves two strips, t times h, and the corner, h times h. Share it by h. Two t, plus h."
+],
+[
+"a10",
+"Now h shrinks to nothing. Which letter is moving? Only h. t is held fast. It's one moment, any one you like. So two t is left."
+],
+[
+"a11",
+"Now we pull out the pin, and let t run. At one, the slope is two. At three, it's six. At minus one, it's minus two, for there the curve falls. One game, for every place."
+],
+[
+"a12",
+"The throw goes the same way. Its height a small step later, minus its height now."
+],
+[
+"a13",
+"Open the brackets. Twenty t meets minus twenty t. Five t squared goes, too. Every piece without an h is gone."
+],
+[
+"a14",
+"So we may share by h. Twenty, minus ten t, minus five h. Now h goes to zero, and takes its own part along. Twenty, minus ten t."
+],
+[
+"a15",
+"The moment only has to lie between the throw and the landing. Then the step can come from both sides."
+],
+[
+"a16",
+"And one point one? Twenty, minus eleven. Nine metres a second. No game. We put the number in."
+],
+[
+"a17",
+"Let the tangent roll along the arch. Wherever it touches, its slope falls onto the sheet below. Ten, at one second. Zero, at two. Minus ten, at three."
+],
+[
+"a18",
+"More and more dots. They close up to a straight line that falls. That's twenty minus ten t, drawn."
+],
+[
+"a19",
+"Now read the wrong sheet, on purpose. At two seconds, the ball is highest. So is it fastest there? The sheet below says zero. Height is one thing. Slope is another."
+],
+[
+"a20",
+"And at one second, the lower line is falling. So is the ball falling? No. The line still stands above zero there. The slope is plus, and the ball climbs. It counts where the line is, not where it's heading."
+],
+[
+"a21",
+"Why could one game do it all? Look back at the steps. None of them asked which moment t was. So one moment goes in, and one slope comes out. That's a function."
+],
+[
+"a22",
+"It's called the derivative. The function that gives the slope, at every place. The word only says that it's drawn from the first one."
+],
+[
+"b01",
+"Books have several ways to write it. And one of them looks as if we could cancel something."
+],
+[
+"b02",
+"Take the curve y equals x squared, at the place three. The slope is two x. So here, it's six."
+],
+[
+"b03",
+"Here's a step across. Delta x. And the step up that belongs to it, delta y. Two real lengths. So this is a real fraction, one length over another."
+],
+[
+"b04",
+"Across, zero point one. Then up, it's zero point six one. The fraction is six point one. Across, zero point zero one. Now it's six point zero one."
+],
+[
+"b05",
+"The triangle shrinks until nothing is left of it. But the fraction settles, on six. And only now, the sign changes. d y by d x."
+],
+[
+"b06",
+"So can we strike out the d? Ask the picture. Which length is d? None. And how long is d x on its own? The triangle is gone. There's no such length either."
+],
+[
+"b07",
+"So d y by d x is one single sign. The limit of all those fractions is a number, not a fraction. The sign keeps the old look, so we remember what was shared by what."
+],
+[
+"b08",
+"Another way. f prime of three, is six. The small stroke makes a new name, for the function of the slopes. And the bracket says at which place."
+],
+[
+"b09",
+"And if a rule stands there without a name, we put d by d x in front of it. That says, take the slope of this."
+],
+[
+"b10",
+"Why so many? f prime is short, and shows the place. d y by d x shows the two quantities. There, the place has to be written beside it. We take whichever says more."
+],
+[
+"b11",
+"Here's a trap. f prime of three, and the slope of f of three. They sound the same."
+],
+[
+"b12",
+"For the second, we first work out f of three. That's nine. One height, cut off the curve, and drawn as a rule of its own."
+],
+[
+"b13",
+"A level line. Its slope is zero, not six. So first the slope, then the place."
+],
+[
+"b14",
+"One more thing this sign is good at. For the throw, it's d y by d t. Metres above, seconds below."
+],
+[
+"b15",
+"The triangle is gone, but the units stay. Metres for each second. With kilometres across, it would be metres for each kilometre."
+],
+[
+"c01",
+"This new function has a value only where the slope settles. So what does a curve need for that? Is it enough that it has no break? And can it have a slope in spite of a break?"
+],
+[
+"c02",
+"Here's the parking fee again. Two, up to one hour. Four, after that. At exactly one hour, the full dot is down here, at two."
+],
+[
+"c03",
+"From this dot, we draw a line to a second dot. First to the left. However near it comes, the line lies level. Slope zero."
+],
+[
+"c04",
+"Now to the right. A tenth of an hour on, the fee is two higher. Two, shared by a tenth, is twenty. A hundredth, two hundred. A thousandth, two thousand. The line stands up, and never settles."
+],
+[
+"c05",
+"But from the left, it did have a slope. From that side alone, yes. A slope of the curve needs both sides to settle on the same number. And one of them ran away."
+],
+[
+"c06",
+"So this jump ruins the slope. Does every break? Turn it round. Say, at some place, the slope does settle. On six, for example. What must the rise do then?"
+],
+[
+"c07",
+"The rise is the slope, times the step. About six, times a tenth. About six, times a hundredth. Times a thousandth. The rise has no choice. It sinks to zero."
+],
+[
+"c08",
+"In letters, at a place called a. The rise is the fraction, times h. The fraction heads for the slope, a number. h heads for zero. And a number, times zero, is zero."
+],
+[
+"c09",
+"So the heights beside the place close in on the height at the place. That's exactly what we called no break. Where there's a slope, there's no break."
+],
+[
+"c10",
+"Can we read that backwards? No break, so there's a slope? Try the size of x, at zero. A tenth to the side, a tenth up. A hundredth, a hundredth. The rise dies. There's no break."
+],
+[
+"c11",
+"But on the right, the slope is one. On the left, it's minus one. However near we go. They never agree. No slope."
+],
+[
+"c12",
+"No break only asks that the rise shrinks to nothing. A slope asks more. The rise, shared by the step, has to settle on one number, from both sides."
+],
+[
+"d01",
+"The size of x failed because of its corner. Is a corner the only way to fail?"
+],
+[
+"d02",
+"One dot, pinned at zero. A purple line runs from it to a neighbour on the curve. On x squared, we go in, the same zoom across and up. It gets straighter and straighter, and the line settles."
+],
+[
+"d03",
+"Now pull the bottom into a corner. We go in. And in. It looks the same at every size. The line flips between one and minus one. The two sides disagree."
+],
+[
+"d04",
+"Next, bend it into the cube root of x. The cube root of a thousandth is a tenth. So from zero to this dot, it's a tenth up, for a thousandth across. That's a slope of one hundred."
+],
+[
+"d05",
+"Nearer. A millionth across, a hundredth up. Ten thousand. And on the left, both steps are negative. So the slopes are the same."
+],
+[
+"d06",
+"For any step, it's the cube root of h, over h. h is that root three times as a factor. One cancels. So it's one, over the root squared. Above zero on both sides, and it passes every bound."
+],
+[
+"d07",
+"These lines do settle, on one that stands upright. We call that a tangent, too. But it has no step across. So there's no number for its slope."
+],
+[
+"d08",
+"Now square every height. The left arm comes up, since no square is below zero. A thousandth to the right, a hundredth up. Slope ten. To the left, minus ten. Nearer in, a hundred, and minus a hundred."
+],
+[
+"d09",
+"Now it's one over the cube root of h. That keeps the sign of h. So both sides pass every bound, but in opposite directions. Such a sharp point is called a cusp."
+],
+[
+"d10",
+"The fourth one swings. x, times the sine of pi over x. At zero there's a hole, so we fill it, with a dot at zero."
+],
+[
+"d11",
+"The curve is caught between the size of x, and minus the size of x. So it has no break."
+],
+[
+"d12",
+"Its slope from zero? Divide the height by the step. The sine of pi over h. We know that one. It swings between one and minus one for ever, however near we go. It never settles."
+],
+[
+"d13",
+"Can we see such places in the formula? Look where two pieces meet, at size signs, and at roots of zero. Test there. But suspicious doesn't mean guilty."
+],
+[
+"d14",
+"Here, x squared runs up to one. From there on, it's two x minus one. At the seam, both have the height one. And both have the slope two. We go in. No corner."
+],
+[
+"d15",
+"So a slope is one number that both sides agree on. You lose it when the sides disagree, when it passes every bound, or when it never settles. And a break always loses it."
+],
+[
+"e01",
+"Now we know where slopes can live. But opening brackets for every new rule is slow. The throw has two parts, twenty t, and minus five t squared. Would their slopes be enough?"
+],
+[
+"e02",
+"Take any two curves, in two inks. The second one stands on top of the first. At every place, one height is stacked on the other."
+],
+[
+"e03",
+"Now a step, h. The lower curve rises, and lifts everything on it. The upper one adds its own rise. Two blue bars, one on the other, over the same step."
+],
+[
+"e04",
+"Same step below, so the fraction splits in two. One slope, plus the other. Both parts have a slope, so as h goes to zero, each one settles. And the slope of a sum is the sum of the slopes."
+],
+[
+"e05",
+"Now lift a curve by five, everywhere. That's the ball, thrown from a balcony. Each step triangle rides up, unchanged. The five has no rise. So its slope is zero."
+],
+[
+"e06",
+"But after one second, that ball is twenty metres up. Isn't its speed twenty, over one? No. Five of those metres were there before the throw. A slope asks how the height changes. Never where it began."
+],
+[
+"e07",
+"Next, double every height. Every rise doubles. The steps stay. So the slope doubles. A fixed factor sits in every rise, so it steps out in front."
+],
+[
+"e08",
+"And with minus five? Five times as steep, and turned over."
+],
+[
+"e09",
+"Now build the throw. Twenty t is a line, with slope twenty. t squared has the slope two t. Times minus five, that's minus ten t."
+],
+[
+"e10",
+"Lay the two on the lower sheet, and stack them. Twenty, minus ten t. It falls exactly on our line. And we never opened a bracket."
+],
+[
+"f01",
+"With that, one thing is missing for every polynomial. The slopes of the powers. x has one. x squared has two x. And x cubed?"
+],
+[
+"f02",
+"One, two x. So next, three x? At two, that would be six. Let's measure, with a step of zero point zero one. We get about twelve point zero six. That's twice as much."
+],
+[
+"f03",
+"So look at how it grows. First the square. Two strips, and a corner. Shared by h, the strips lose their thickness. Two edges are left, two x. And the corner dies with h."
+],
+[
+"f04",
+"The cube we've seen, too. When its side grows by h, three slabs land on three faces. Three rods fill the gaps. And one tiny cube, the corner."
+],
+[
+"f05",
+"Take a side of two, and a step of zero point one. The slabs hold one point two. The rods, zero point zero six. The corner, zero point zero zero one."
+],
+[
+"f06",
+"Now share by h. Each piece loses one thickness. The slabs turn into faces. Twelve. The rods give zero point six. The corner, zero point zero one."
+],
+[
+"f07",
+"The rods and the corner still have a piece of h in them. So they die with it. Three faces are left, x by x. The slope of x cubed is three x squared."
+],
+[
+"f08",
+"But why does a volume change by an area? Because a cube grows at its surface, as a square grows at its edges. A thin layer is a face, times its thickness. And we've divided by the thickness."
+],
+[
+"f09",
+"For x to the four, there's no solid we can draw. But there are brackets. x plus h, n times. And we've already sorted what comes out of them."
+],
+[
+"f10",
+"One piece takes x every time. That's the old height, and it's taken away. Then n pieces, that take h from one bracket, and x from the others. All the rest hold h at least twice."
+],
+[
+"f11",
+"Share by h. The n pieces lose their one h. The rest still has some left, and dies. So the slope of x to the n is n, times x to the n minus one."
+],
+[
+"f12",
+"That's why the number steps down in front. It counts the factors that can take the small step. And while one of them does, the others stay. They're one fewer."
+],
+[
+"f13",
+"In the cube, lengths had to be above zero. The brackets don't mind. x can be any number. But n counts brackets. So it's one, two, three, and so on."
+],
+[
+"f14",
+"Now the whole machine. x cubed, minus three x, plus two. The slopes are three x squared, minus three, and nothing for the two."
+],
+[
+"f15",
+"When is that zero? At one, and at minus one. And look at the curve. In exactly those two places, it lies level."
+],
+[
+"f16",
+"One more, blind. x to the five, at one. We predict five. Then we measure, with a step of a hundredth. About five point one zero. Five, and a little extra from the pieces that still hold h."
+],
+[
+"g01",
+"One slip is still hanging here. One times one is one. But t times t has the slope two t. What did we do wrong?"
+],
+[
+"g02",
+"It fails again. x squared, times x cubed, is x to the five. Slope, five x to the four. But two x, times three x squared, is six x cubed. That's not even the right power."
+],
+[
+"g03",
+"Go back to the square, with the side t. It takes a small step. Two strips, t by h. And a corner, h by h. Where in this picture is one times one?"
+],
+[
+"g04",
+"Each side grew by h, and h over h is one. So one times one is h times h, divided by h twice. That's the corner alone. The short cut took the smallest piece, and forgot both strips."
+],
+[
+"g05",
+"Now two different rules. The width is f. The height is g. The area is their product. We know the slope of each one. We want the slope of the area."
+],
+[
+"g06",
+"A step of x, by h. The width changes. That gives a strip at the side, g high. The height changes. A strip on top, f wide. And again a corner."
+],
+[
+"g07",
+"Share by h. The side strip turns into the slope of f, times g. The top strip turns into f, times the slope of g."
+],
+[
+"g08",
+"And the corner? That's the change of f, shared by h, times the change of g. The first settles on the slope of f. The second dies. g has a slope, so it has no break. So the corner dies."
+],
+[
+"g09",
+"With numbers. A sheet, three metres wide, and four high. The width grows by two metres a second. The height shrinks by one. Does the area grow, or shrink?"
+],
+[
+"g10",
+"At the side, a strip is put on. Two, times four. Eight. At the top, a strip comes off. One, times three. Three. So it grows, by five square metres a second."
+],
+[
+"g11",
+"Now measure, over a hundredth of a second. Four point nine eight. Not five."
+],
+[
+"g12",
+"The top strip came off along the whole new width, so a little corner too much. That's the zero point zero two. And with a shorter time, it dies as well."
+],
+[
+"g13",
+"So here's the reason. Each side changes while the other one stands there, full size. So each change is multiplied by the other side. Both changes at once, that's a small piece of a small piece."
+],
+[
+"g14",
+"But sides can't be negative. Rules can. So once more, without a picture. The new product, minus the old one. And in between, we take away and add the same piece. f of x, times g of x plus h."
+],
+[
+"g15",
+"Now there are two groups. The change of f, times the new g. And the old f, times the change of g. No step asked for a sign."
+],
+[
+"g16",
+"Share by h, and let h go to zero. The changes turn into the slopes. And the new g turns into g itself. Again because it has no break."
+],
+[
+"g17",
+"So the slope of a product has two parts. The slope of the first, times the second. Plus the first, times the slope of the second."
+],
+[
+"g18",
+"Test it. x squared, times x cubed. Two x, times x cubed, is two x to the four. x squared, times three x squared, is three x to the four. Together five. It fits."
+],
+[
+"g19",
+"And t times t gives t, plus t. The slip can go."
+],
+[
+"h01",
+"Our rule for powers came from counting brackets. But one over x is x to the minus one. Nobody can write down minus one brackets. So our proof is silent. Is the pattern silent, too?"
+],
+[
+"h02",
+"The easy idea first. x has the slope one. So one over x has the slope one over one? But this curve falls. Its slope can't be above zero."
+],
+[
+"h03",
+"Put a rectangle under the curve. The base is x, not zero. The height is one over x. So the area is always one, wherever the dot stands."
+],
+[
+"h04",
+"Now the base grows by h. At the side, something is gained. At the top, something is lost. And since the area stays one, both strips have the same area."
+],
+[
+"h05",
+"The gained strip is h wide, and one over x plus h high. The lost strip is x wide. So the drop is the same area, shared by x. h, over x, times x plus h."
+],
+[
+"h06",
+"Share by h. And it's a drop, so a minus. Minus one, over x times x plus h. Now h goes to zero. Minus one, over x squared."
+],
+[
+"h07",
+"At two, that's minus a quarter, as we found by hand. At one half, it's minus four. Much steeper."
+],
+[
+"h08",
+"Left of zero, the same fractions give the same rule. So the slope is negative on both sides."
+],
+[
+"h09",
+"Yet the right branch stands higher. Did it climb there? No. At zero, the curve is broken. And a slope says nothing across a break."
+],
+[
+"h10",
+"Now let the base be any rule, g. It isn't zero at our place. And it has a slope, so no break. So close by, it isn't zero either."
+],
+[
+"h11",
+"One over the new g, minus one over the old g. We bring them to one bottom. On top stands old minus new. That's the change of g, with a minus."
+],
+[
+"h12",
+"Share by h. The top heads for minus the slope of g. The bottom heads for g times g. So the slope of one over g is minus g prime, over g squared."
+],
+[
+"h13",
+"Why is g there twice? The height is one, shared by the base. So a big base leaves less height to lose. That's the first time."
+],
+[
+"h14",
+"And on a big base, the same extra step is a smaller part of the whole. That's the second time. One over g, times one over g."
+],
+[
+"h15",
+"Now let g be x to the n. Its slope is n, times x to the n minus one. And below stand twice n factors. n minus one of them cancel. n plus one stay below."
+],
+[
+"h16",
+"For one over x cubed, that's minus three, over x to the four. As a power, x to the minus three. The exponent steps in front. Minus three. And above, it's one less. Minus four. The same pattern."
+],
+[
+"h17",
+"So the pattern goes on below zero. What it does between the whole numbers is still open."
+],
+[
+"i01",
+"One kilogram of white sand. We pour in black sand, x kilograms. How big is the black share? The black, over everything. x, over x plus one."
+],
+[
+"i02",
+"At one kilogram of black, the share is one half. Now a little more goes in. The top grows, but the bottom grows too. How fast does the share rise, for each kilogram?"
+],
+[
+"i03",
+"The easy idea is slope over slope. One over one is one. For every x. But then the share would grow by one with each kilogram. And a share can't pass one."
+],
+[
+"i04",
+"Measure. A tenth of a kilogram more. The share goes from zero point five, to about zero point five two four. Shared by the tenth, that's about zero point two four."
+],
+[
+"i05",
+"Let's reckon it out. We make the step in two moves, so that one thing changes at a time. First, we add h of white. The same black, in more sand. The level falls."
+],
+[
+"i06",
+"Only the bottom has changed. That's the slope of one over g, from before, and f stands in front as a factor. So the fall is f, times g prime, over g squared. Here, one quarter."
+],
+[
+"i07",
+"Second move. Swap this h of white for h of black. The amount of sand stays. Only the top grows. The level rises, by f prime, over g. Here, one half."
+],
+[
+"i08",
+"One half up, one quarter down. That leaves one quarter. So the one was wrong. And our measured number, zero point two four, with a step of a hundredth, is zero point two four nine. On its way to a quarter."
+],
+[
+"i09",
+"In letters, f over g is f, times one over g. So the product rule takes it. f prime, times one over g. And f, times minus g prime over g squared."
+],
+[
+"i10",
+"We give both the same bottom, g squared. So the first part gets one more g, above and below. f prime g, minus f g prime, all over g squared."
+],
+[
+"i11",
+"The minus is there because a bigger bottom makes every share smaller. The square came from one over g. And the order counts. Turn the top round, and you get the wrong sign."
+],
+[
+"i12",
+"For the sand, the top is x plus one, minus x. That's one. So the slope is one, over x plus one, squared. Never zero, but smaller and smaller. The share keeps rising, and never gets to one."
+],
+[
+"i13",
+"Do we need this rule at all? No. Product and one over do the same work. It only saves steps. And if the bottom is a plain number, or a single power, simplify first. But zero, it may never be."
+],
+[
+"j01",
+"Back to our two sheets. The lower one holds a function, like any other. So we can ask again. What's the slope of the slopes? And does the answer mean anything?"
+],
+[
+"j02",
+"First, a name. The slope of a place, by time, is called velocity. It has a sign. For the ball, plus means up, and minus means down. An arrow shows it."
+],
+[
+"j03",
+"Now the tangent rolls along the middle sheet. It never tips, because this is a straight line. Minus ten, everywhere. On the lowest sheet, a level line."
+],
+[
+"j04",
+"And the unit? Metres for each second, for each second. Every second, the velocity loses ten. Twenty. Ten. Zero. Minus ten. Minus twenty."
+],
+[
+"j05",
+"This is called acceleration. How fast the velocity changes. On the street, it only means getting faster. Here, getting slower, or turning back, counts as well."
+],
+[
+"j06",
+"Stop at two seconds. The ball is at its highest. Its arrow has no length. So surely the acceleration is zero here, too?"
+],
+[
+"j07",
+"The lowest sheet says minus ten. Look just before. The arrow points up. Just after, it points down. The velocity goes through zero, and doesn't rest there. If it did rest, the ball would hang in the air."
+],
+[
+"j08",
+"We've met this minus ten before, without knowing it. In the film of the throw, one picture every half second. From gap to gap, always two and a half metres less."
+],
+[
+"j09",
+"A gap, shared by half a second, is an average velocity. From t to t plus h, we worked it out. Twenty, minus ten t, minus five h. That's exactly the velocity in the middle, half a step on."
+],
+[
+"j10",
+"The middles are half a second apart as well. So two and a half less, shared by a half, is five less. Shared by a half once more, ten less. Minus ten, for each second."
+],
+[
+"j11",
+"We write f double prime. Or d squared y, by d t squared. Is something squared there? No. It says that d by d t was done twice. Only the seconds in the unit are squared."
+],
+[
+"j12",
+"And we may go on, as long as there's a slope to take. x cubed gives three x squared. Then six x. Then six. Then zero. Each time, one factor fewer."
+],
+[
+"j13",
+"Taking a slope needs a function, and it gives one back. That's why it can be done twice. And each time, we share by the unit once more."
+],
+[
+"k01",
+"Three sheets for one motion. Read together, they should tell us everything. Let's test that on a cart, on a straight rail. To the right is forward."
+],
+[
+"k02",
+"Its place, in metres, is t cubed, minus six t squared, plus nine t. We watch it from zero to four seconds. Two arrows ride along. Velocity in purple, acceleration in plum."
+],
+[
+"k03",
+"Our rules give the velocity at once. Three t squared, minus twelve t, plus nine. Take out the three, and split the rest. t minus one, times t minus three. So it's zero at one, and at three."
+],
+[
+"k04",
+"Let it run. Out to four metres. At one second, it turns. Back to the start. At three seconds, it turns again. And at four seconds, we stop it, at four metres."
+],
+[
+"k05",
+"How far has it rolled? It stands four metres from the start. But let a thread run out behind it. Four, and four, and four. Twelve metres. End minus start hides the way back."
+],
+[
+"k06",
+"Now the acceleration. Six t, minus twelve. Below zero before two seconds, above zero after. So before two seconds, it brakes. Below zero, that means braking. Doesn't it?"
+],
+[
+"k07",
+"Test it, at one and a half seconds. The acceleration is minus three. The velocity is minus two point two five. A tenth of a second later, it's about minus two point five. The cart is getting faster. Backwards."
+],
+[
+"k08",
+"So we need one more word. Speed is the size of the velocity, never mind which way. The velocity goes down here, from minus two to minus three. And the speed goes up."
+],
+[
+"k09",
+"Check it on the formula. Complete the square. Three, times t minus two, squared, minus three. The square shrinks until two seconds, and grows after that. So the velocity falls from nine to minus three, and climbs back to nine."
+],
+[
+"k10",
+"Now drop the sign. What lies below zero folds up. That's the speed. It falls, grows, falls, and grows."
+],
+[
+"k11",
+"Lay the two strips of signs over each other. Velocity, plus, minus, plus. Acceleration, minus, plus. Where the signs match, the ink is full. From one to two, and from three to four."
+],
+[
+"k12",
+"And there, the speed grows. Where the signs differ, it shrinks. Watch the arrows. Same direction, faster. Against each other, slower."
+],
+[
+"k13",
+"Here's why. An acceleration pulls the velocity towards its own side. If the arrow already points there, it gets longer. If it points the other way, it gets shorter, and then turns."
+],
+[
+"k14",
+"So a negative acceleration means one thing only. The velocity is being pushed towards backwards. Rolling forward, that's braking. Rolling backward, that's stepping on it."
+],
+[
+"k15",
+"You know this from a lift. On the way, at an even speed, you feel nothing special. At the start, and at the stop, you feel a push. What you feel is the acceleration, not the speed."
+],
+[
+"l01",
+"In the black sand, nothing moved with time. It had a slope all the same, for each kilogram. So what does a slope say when things come in whole pieces?"
+],
+[
+"l02",
+"A workshop makes q items. That costs a hundred euros, before the first one. Plus five q. Plus a tenth of q squared. For twenty items, that's two hundred and forty euros."
+],
+[
+"l03",
+"What will the next one cost? The easy idea is the average. Two hundred and forty, over twenty. Twelve euros each."
+],
+[
+"l04",
+"So we make it. The cost goes up to two hundred and forty-nine euros ten. The next one costs nine euros ten, not twelve. The average still carries the hundred, that was spent before the first one."
+],
+[
+"l05",
+"Now the slope. Five, plus a fifth of q. At twenty, that's nine euros for each item. So without making anything, the slope nearly tells the price of one more."
+],
+[
+"l06",
+"But items are whole. How can the step go to zero? For real items, it can't."
+],
+[
+"l07",
+"The smooth curve stands in for them, and the price of that is ten cents. It's ten cents everywhere. Next to a price that grows, it counts less and less."
+],
+[
+"l08",
+"Now change the labels. This is a road over a hill. Kilometres across, metres up. Seventy-five x squared, minus twenty-five x cubed. Its slope at one kilometre is a hundred and fifty, minus seventy-five. Seventy-five metres up, for each kilometre."
+],
+[
+"l09",
+"Time was only one case. A slope needs one quantity that depends on another. It tells how much of the first you get, for each one of the second."
+],
+[
+"l10",
+"And where do our rules stop? Each one wants parts that have a slope. If one part has a corner, the rule is silent. But silent doesn't mean no."
+],
+[
+"l11",
+"Take x, times the size of x, at zero. The size of x has no slope there."
+],
+[
+"l12",
+"So we go back to the limit itself. h, times the size of h, over h. That's the size of h, and it goes to zero. So the slope is zero."
+],
+[
+"l13",
+"Sums, products, quotients, and whole powers. Whatever is built from these, we can now take its slope. Roots and waves still have to wait."
+],
+[
+"l14",
+"And something else has to wait. Throw the ball forwards as well. Fifteen metres across, in every second. The height keeps its rule."
+],
+[
+"l15",
+"How far is it from the thrower? A straight thread from here to the ball. That's the long side of a right triangle. Square both sides, add them, and take the root."
+],
+[
+"l16",
+"And how fast does the thread get longer? Now there's a rule, inside another rule. And none of our tools gets in."
+]
+]

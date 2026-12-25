@@ -1,0 +1,510 @@
+[
+[
+"a01",
+"The drone flew in a straight line. So one arrow told us all of its flight. The same walk, in every second."
+],
+[
+"a02",
+"Now a ball is thrown. Here, at the top, it gets neither faster nor slower. And yet something pulls it down, exactly as hard as everywhere else."
+],
+[
+"a03",
+"So what does that pull do up there?"
+],
+[
+"a04",
+"You've felt it yourself. A car takes a bend. The needle stands still at fifty, and still you're pressed against the door."
+],
+[
+"a05",
+"Let's look at our throw. It leaves with fifteen metres a second across, and twenty up. After t seconds, it's fifteen t across, and twenty t, minus five t squared, up."
+],
+[
+"a06",
+"We leave out the air. The ground is level. And we round the pull of the Earth to ten."
+],
+[
+"a07",
+"First, we watch only its height. The upward speed is twenty, minus ten t. After two seconds, that's zero. The ball seems to hang there, at rest."
+],
+[
+"a08",
+"Now we take the cover away. A tenth of a second earlier, it was one and a half metres to the left. A tenth later, it's one and a half metres to the right."
+],
+[
+"a09",
+"It isn't at rest at all. The height alone told us only half. So we want one thing, that says where the ball is, at every moment."
+],
+[
+"a10",
+"Take an arrow, from the thrower's feet to the ball. Let the clock run, and its tip draws the path."
+],
+[
+"a11",
+"One arrow, holding both rules. We write it as r, of t. This r is no radius. It's the arrow to the place."
+],
+[
+"a12",
+"If two rules fit into one arrow, then so do three. Here's a drone, flying round a tower. Three cosine t, three sine t, and four t."
+],
+[
+"a13",
+"From straight above, it's an old friend. The first two numbers draw a circle, with radius three."
+],
+[
+"a14",
+"And the third? From up here, we can't see it. So we tip the camera down."
+],
+[
+"a15",
+"The drone climbs. Four metres in every second. After one turn, that's two pi seconds, it stands above its start, about twenty-five point one three metres up."
+],
+[
+"a16",
+"Beside it, we draw each number by itself, over time. Two waves, and a straight line. At any moment, the three heights together are one place."
+],
+[
+"a17",
+"So a path is nothing strange. It's a few ordinary functions, that share one clock."
+],
+[
+"a18",
+"Is the curve in the air the function, then? No, it's only the trail. A second drone, at twice the pace, leaves the same trail. But it has another timetable."
+],
+[
+"b01",
+"Back to the top of the arch. The ball isn't at rest there. So how fast is it, and which way is it going?"
+],
+[
+"b02",
+"We do what we did for a single number. We look a little later, at two plus h. Two long arrows reach the two places. And between their tips, there's a gap."
+],
+[
+"b03",
+"The gap is an arrow too. Tip minus tail, number by number. Across, it's fifteen h. Up, the forty and the twenty h cancel, and minus five h squared is left."
+],
+[
+"b04",
+"Could this be the answer? For one second, it's fifteen across, and five down. For a tenth, it's only one and a half across. Close the gap, and nothing is left."
+],
+[
+"b05",
+"It shrinks, because we gave it less time. So we share it out over the time. Divide both numbers by h, and we get fifteen across, and minus five h up."
+],
+[
+"b06",
+"Now close the gap again. Five down. Half a metre down. Five hundredths. The arrow swings level, and it settles. Fifteen across, zero up."
+],
+[
+"b07",
+"So the slope of an arrow, is an arrow again. At the top, it lies level, and it's fifteen metres a second long."
+],
+[
+"b08",
+"Why may we work number by number? Because arrows are subtracted that way, and divided that way. So each number heads for its own slope, and the arrow has no choice but to follow."
+],
+[
+"b09",
+"That gives us every moment at once. The slope of fifteen t is fifteen. The slope of the height is twenty, minus ten t. This arrow is the velocity."
+],
+[
+"b10",
+"Its direction is where the ball is heading. Its length is the speed. At the launch, that's twenty-five. After one second, about eighteen point zero three. At the top, fifteen."
+],
+[
+"b11",
+"And why does it lie along the path? The gap ran straight from one point of the path to another. As the two close up, that straight line becomes the direction of the path itself."
+],
+[
+"b12",
+"Now the drone. Slope by slope, that's minus three sine t, three cosine t, and four. We follow it round, and leave a copy at each quarter turn."
+],
+[
+"b13",
+"The arrow keeps turning. But look at its length. The two waves together always give three, because sine squared plus cosine squared is one. Three along the floor, and four up. That's five, at every moment."
+],
+[
+"b14",
+"Isn't it enough to ask, how fast the ball gets away from the thrower? After one second, that's about seventeen point six eight. But the speed is more than eighteen. Whatever goes sideways to our line of sight, that number misses."
+],
+[
+"b15",
+"One case gives no direction. The mark on the rolling wheel, in the instant when it touches the ground. There the velocity is the zero arrow. And that points nowhere."
+],
+[
+"c01",
+"So at the top, the speed is fifteen. A tenth of a second before, it's about fifteen point zero three. A tenth after, the same. The needle hardly stirs."
+],
+[
+"c02",
+"Then let's try the easy idea. The slope of the speed is zero here, so nothing changes. And if nothing changes, the ball flies straight on, for ever."
+],
+[
+"c03",
+"It doesn't. So the speed can't be all that matters. We need to watch the whole arrow."
+],
+[
+"c04",
+"One word first. By the pull, we mean the change it makes to the velocity, in each second. Our ball weighs four newtons, and has zero point four kilograms. Share the force out over the mass, and that's ten."
+],
+[
+"c05",
+"Now draw the velocity at every whole second. An arrow may be carried anywhere. So we take all five, and gather them at one point."
+],
+[
+"c06",
+"Look at their tips. They stand one below the other, on an upright line. Twenty, ten, zero, minus ten, minus twenty. From each to the next, the same step. Ten, straight down."
+],
+[
+"c07",
+"This is the slope of the velocity arrow. It's called the acceleration. Fifteen never changes, so its slope is zero. Twenty, minus ten t, has the slope minus ten."
+],
+[
+"c08",
+"Now go close to the top. The tip slides down, as fast as ever. But the arrow isn't getting shorter, or longer, to speak of. It turns."
+],
+[
+"c09",
+"The closer we come to the top, the less of the change goes into length. And at the top itself, none. There's our answer. All of the pull goes into turning."
+],
+[
+"c10",
+"So an arrow can change in two ways. It can grow. Or it can turn. And a turned arrow is a different arrow, as much as a longer one is."
+],
+[
+"c11",
+"The drone makes that plain. Its speed never changes at all. Let's gather its arrows, seen from above."
+],
+[
+"c12",
+"All equally long. So their tips run round a circle. And the change between two neighbours, is the short straight arrow, from tip to tip."
+],
+[
+"c13",
+"Share it out over the time between them, and let the two close up. The chord turns, until it lies along the rim. And the rim is square to the arrow."
+],
+[
+"c14",
+"Now carry this arrow back to the drone. There, it points at the tower."
+],
+[
+"c15",
+"The slopes say the same. Minus three cosine t, minus three sine t, and zero, because the four never changes. That's the drone's own floor place, turned round. Straight at the axis, level, and three in size."
+],
+[
+"c16",
+"But if it's always pulled inward, why does it never reach the tower? Take the pull away for a tenth of a second. It flies straight on, and ends up about one and a half centimetres too far out."
+],
+[
+"c17",
+"And in the same tenth, the pull brings it in, by about that much. So it's always falling inward. And always moving on, past the place it falls to."
+],
+[
+"d01",
+"At the top of the arch, the pull stood square to the velocity. And the speed held still. For the drone, it's square all the time. And the speed holds still all the time."
+],
+[
+"d02",
+"Is that luck, or a rule? Let's ask how the length of an arrow changes."
+],
+[
+"d03",
+"A length has a root in it. So we take the length squared, and the root is gone. We know how to write that. The arrow, multiplied with itself."
+],
+[
+"d04",
+"For the ball, at each second, that's six hundred and twenty-five. Three hundred and twenty-five. Two hundred and twenty-five. And up again. A valley, with its floor at the top of the flight."
+],
+[
+"d05",
+"Now its slope. Each part is a number times itself. By the product rule, that gives the number times its slope, twice. So altogether, two times, v dot a."
+],
+[
+"d06",
+"Try it on the ball. At the launch, twenty times minus ten, twice. Minus four hundred. Then minus two hundred. Zero. Two hundred. Four hundred. The valley falls, rests, and rises, by the same numbers."
+],
+[
+"d07",
+"And the sign, we can see. On the way up, the two arrows make a blunt angle, and the ball slows down. At the top, a right angle. On the way down, a sharp one, and it gets faster."
+],
+[
+"d08",
+"Now take any arrow, whose length may not change at all. It can point anywhere, so its tip slides about on a sphere."
+],
+[
+"d09",
+"The length squared stays level. So its slope is zero. So the dot product of the arrow, and its own change, is zero. They're square to each other. Always."
+],
+[
+"d10",
+"It has to be so. A move along the arrow would make it longer, or shorter. If that's forbidden, only the sideways moves are left."
+],
+[
+"d11",
+"Yet the straight step, from one tip to the next, does lean inward a little. True. But that's a step over a stretch of time. As the stretch closes, the lean goes to zero."
+],
+[
+"d12",
+"And only a fixed length gives us this. The drone's arrow to its place grows, as it climbs. So its velocity isn't square to it. But look at the shadow on the floor. Its length stays three. And there, it's square."
+],
+[
+"e01",
+"So far, we knew the path, and found the pull. Mostly, it's the other way round. We know the pull, and want the path."
+],
+[
+"e02",
+"Here's a test. Our ball comes over the top, twenty metres up. In that same instant, a second ball is let go beside it, from rest. Which one lands first?"
+],
+[
+"e03",
+"The flying ball has much further to go. Take a guess."
+],
+[
+"e04",
+"Now let them go. After one second, both are fifteen metres up. After one and a half, both at eight point seven five. And they land together, thirty metres apart."
+],
+[
+"e05",
+"Why? Split the pull into its two numbers. Across, zero. So nothing touches the fifteen. Up, minus ten. And that's the same for both balls."
+],
+[
+"e06",
+"So let's build the whole path from that. We want arrows whose slope is zero, and minus ten. That's C across, and D, minus ten t, up. Two free numbers."
+],
+[
+"e07",
+"The pull can't tell us which. The launch can. At time zero, the velocity was fifteen, and twenty. So those are the two."
+],
+[
+"e08",
+"And once more. A slope of fifteen comes from fifteen t. And twenty, minus ten t, comes from twenty t, minus five t squared. We start at the thrower, at zero, so nothing is added."
+],
+[
+"e09",
+"That's our throw. And here's a debt paid. The five t squared is what a steady pull of ten takes away. After one second, five metres. Exactly the gap we once measured, under the tip of the launch arrow."
+],
+[
+"e10",
+"And a second one. We always took the two shadows of the ball as separate. Now we see why. An equation between arrows is one equation for each number. And neither one asks about the other."
+],
+[
+"e11",
+"Even the end comes out. The height is zero again after four seconds. By then, the floor shadow has made sixty metres."
+],
+[
+"e12",
+"And why doesn't it drift out of the picture, towards us? In that direction, the pull is zero, the launch is zero, and the start is zero. So it stays zero."
+],
+[
+"e13",
+"Is it always so tidy? No. Only if each part of the pull depends on its own direction alone. Fast through the air, it doesn't. There, the drag grows faster than the speed. So haste sideways also brakes the way up. Then the two do disturb each other."
+],
+[
+"f01",
+"Back to the drone. We know its place, its velocity, and its pull. But how long is the way it flies, in one turn?"
+],
+[
+"f02",
+"Straight up, from the start to the end, is about twenty-five point one three metres. But the ribbon goes all the way round. It must be longer."
+],
+[
+"f03",
+"No ruler lies along a screw line. But a short piece is nearly straight. In a short time, the velocity hardly changes. So the piece is about as long as the speed, times that time."
+],
+[
+"f04",
+"Lay such links all along, and add them up. Make them shorter. The misses shrink so fast, that even their total dies away. So the length is the integral of the speed."
+],
+[
+"f05",
+"For the drone, that's easy. Five metres in every second, for two pi seconds. Ten pi. About thirty-one point four two metres."
+],
+[
+"f06",
+"Can we check that, without any calculus? Slit the wall of the tower along its height, and lay it flat. The ribbon becomes a straight line. Six pi across, eight pi up. The long side of that is ten pi."
+],
+[
+"f07",
+"The ball is harder. Its speed keeps changing. Fifteen across, and twenty minus ten t up. Square them, add, and take the root."
+],
+[
+"f08",
+"Cut the flight into four pieces, of one second each. In each, take the speed at its middle. About twenty-one point two one, fifteen point eight one, and the same two again. Together, about seventy-four point zero five metres."
+],
+[
+"f09",
+"With forty pieces, about seventy-four point seven one. And they head for seventy-four point seven two. That's the length we once found for this arch, from its shape alone, without any clock."
+],
+[
+"f10",
+"So does the clock matter at all? Let the drone fly at double pace. Ten metres in every second. But it's round in half the time. Again, ten pi."
+],
+[
+"f11",
+"More metres in each second, and fewer seconds. The length belongs to the road, not to the drive. As long as we fly no part of it twice."
+],
+[
+"f12",
+"That gives us a better ruler than time. We can number the road itself, metre by metre."
+],
+[
+"g01",
+"The pull turned our arrow, at the top of the arch. But how sharp is the bend there? For that, we need a number that belongs to the road alone."
+],
+[
+"g02",
+"Start with two round bends. One has a radius of two metres. The other, ten."
+],
+[
+"g03",
+"We only want the turning. So we divide the velocity by the speed. What's left is an arrow of length one, the pure direction. Again, we gather them at one point."
+],
+[
+"g04",
+"Its tip runs on a circle with radius one. So the way of the tip is the angle, in radians. That's how we'll measure the turn."
+],
+[
+"g05",
+"First try. How much does it turn in each second? On the small bend, at three metres a second, it's one point five radians. At six metres a second, it's three."
+],
+[
+"g06",
+"The same road, and two numbers. So that measures the drive, not the road."
+],
+[
+"g07",
+"So don't ask for each second. Ask for each metre. Drive two metres on the small bend. The arrow has turned by one radian. That's one half, for each metre. At any speed."
+],
+[
+"g08",
+"On the big bend, it's one tenth for each metre. And on a straight road, zero. The gentler the road, the smaller the number."
+],
+[
+"g09",
+"This number is called the curvature. And on a circle, we can see where it comes from. Once round, the arrow turns by two pi. And the road is two pi times R long. Divide, and one over R is left."
+],
+[
+"g10",
+"Why take arrows of length one? So that growing can't creep in. An arrow of fixed length moves square to itself. So all of its change points sideways, into the bend."
+],
+[
+"g11",
+"Now the arch. From a tenth of a second before the top, to a tenth after, the ball flies about three metres. And its direction turns by about zero point one three three radians. That's zero point zero four four, for each metre."
+],
+[
+"g12",
+"That's still an average, over a stretch. So shrink the stretch onto the top, and the number settles. That limit is the curvature, at this one place."
+],
+[
+"g13",
+"Which circle has the same number? One, divided by it, is about twenty-two and a half. So slide a circle with that radius under the top. It hugs the arch."
+],
+[
+"g14",
+"And every place has its own best circle. Huge at the launch. Smallest at the top. And huge again, at the landing."
+],
+[
+"g15",
+"One thing we need for all this. The ball may never stop. Where the velocity is zero, there's no direction, and nothing to turn."
+],
+[
+"h01",
+"We know how sharp a bend is, and how fast we go. So how strong must the pull be? On the small bend, at three metres a second, it's four and a half. Now drive at six. Twice as fast. So nine?"
+],
+[
+"h02",
+"It's eighteen. Four times as much. Where does the second doubling come from?"
+],
+[
+"h03",
+"Velocity is speed, times direction. A product. So its change has two pieces. Speed changes, direction stays. And direction changes, speed stays."
+],
+[
+"h04",
+"The first piece lies along the road, and makes us faster, or slower. The second lies across it, and turns us. There are no other ways to change."
+],
+[
+"h05",
+"How big is the second one? The direction turns by the curvature, for each metre. And the speed says, how many metres in each second. So the direction turns by the curvature, times the speed."
+],
+[
+"h06",
+"But the velocity itself is that much longer than one. So the speed comes in once more. Curvature, times speed squared. Or, on a circle, speed squared, over R."
+],
+[
+"h07",
+"There's the second doubling. At twice the speed, the arrow sweeps twice the angle, in the same time. And it's twice as long. So its tip runs an arc four times as long."
+],
+[
+"h08",
+"Nine, over two, is four and a half. Thirty-six, over two, is eighteen."
+],
+[
+"h09",
+"Now the ball, at the launch. The pull is ten, straight down. Drop its shadows. Eight of it lies along the way, backwards. Six lies across."
+],
+[
+"h10",
+"So the pull brakes the ball, and bends its path, both at once. Six is speed squared, six hundred and twenty-five, over R. So the best circle has a radius of about a hundred and four metres."
+],
+[
+"h11",
+"Let the ball climb. The part along the way shrinks. The part across grows. The pull is the same all the time. Only the way has turned under it."
+],
+[
+"h12",
+"And at the top, nothing lies along. All ten stand across. Ten is two hundred and twenty-five, over R. So R is twenty-two and a half, now exactly. That's what the pull does up there. For one instant, it bends the ball round this circle, and does nothing else."
+],
+[
+"h13",
+"And the drone? Along, zero. Across, three. The speed squared is twenty-five. So the curvature is zero point one two, and the radius about eight point three three metres."
+],
+[
+"h14",
+"But the drone's circle, seen from above, had a radius of three! Yes, that's its shadow. The path itself also climbs. That spreads the same turn out over more metres of road."
+],
+[
+"h15",
+"Now you may object. In a car, I'm pressed outward, not inward."
+],
+[
+"h16",
+"You would like to go straight on. That's all. But the car turns, and the door comes into your way. It pushes you inward. The back of the seat does the same, when the car gets faster."
+],
+[
+"i01",
+"Why does a railway line never go from a straight piece right into a round bend? The curvature would jump. And with it, the push from the side. All of it, at once."
+],
+[
+"i02",
+"So a piece is laid in between, whose curvature grows evenly, metre by metre. Then the push grows gently too, up to what the bend needs."
+],
+[
+"i03",
+"Or take a plane, and fly it along our arch, so that only the pull of the Earth is left. Plane and passengers now follow the same thrown path. So the floor doesn't push on anyone. And everything inside floats."
+],
+[
+"i04",
+"A sharp corner breaks the rule. There, the direction jumps. And no pull, however strong, can turn a moving thing in no time."
+],
+[
+"i05",
+"And curvature doesn't see everything. The arch lies in one flat sheet. The drone's path twists out of every flat sheet. That has a number of its own. We leave it here."
+],
+[
+"i06",
+"So, back to the car. The needle at fifty shows only how long the arrow is. The door tells you that it turns."
+],
+[
+"i07",
+"All through this, one number went in, the time. And a whole arrow came out."
+],
+[
+"i08",
+"Now turn that round. How far does a ball fly? That depends on how hard it's thrown. And on the angle. Both at once."
+],
+[
+"i09",
+"Two numbers go in, and one comes out. What is a slope, then?"
+]
+]

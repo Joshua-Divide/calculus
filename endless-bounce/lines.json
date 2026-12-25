@@ -1,0 +1,814 @@
+[
+[
+"a01",
+"We cut an endless region into pieces, a half, a quarter, an eighth, and so on without end. Together, they came to one."
+],
+[
+"a02",
+"A ball does the same with time. It bounces, and every bounce gives back a part of its speed. So there's always one more bounce. Yet after twenty seconds, it lies still. How can something without end be over?"
+],
+[
+"a03",
+"We start it again, slowly. It leaves the floor at twenty metres a second. The pull takes ten of them away, every second. So it's two seconds up, and two seconds down. The first flight lasts four seconds."
+],
+[
+"a04",
+"Each bounce keeps zero point eight of the speed. With less speed to use up, the ball is back sooner, by the same factor. So each flight lasts zero point eight of the one before."
+],
+[
+"a05",
+"We leave out the air. The factor is always the same. And a touch of the floor takes no time at all. Remember that last one. We'll come back to it."
+],
+[
+"a06",
+"Now a wall with two strips. The upper one shows how long each flight lasts. That's a bar. The lower one shows the clock when that flight lands. That's a dot."
+],
+[
+"a07",
+"Four seconds. Three point two. Two point five six. About two point oh five. And the landings. Four. Seven point two. Nine point seven six. About eleven point eight."
+],
+[
+"a08",
+"Where's the last bar? There isn't one. Zero point eight of something is still something. But slide the dots sideways, onto one ruler. They crowd together."
+],
+[
+"a09",
+"The bars first. They seem to head for zero. A doubter puts a fence round zero, zero point one to each side. Is the tenth flight inside? No. It still lasts zero point five four."
+],
+[
+"a10",
+"But from the eighteenth on, every bar is inside. And none comes out again. The doubter asks for zero point zero one. From the twenty-eighth on, all inside."
+],
+[
+"a11",
+"Two lists try to cheat. One, minus one, one, minus one. Put a fence of half-width one half wherever you like. The list jumps out of it, again and again."
+],
+[
+"a12",
+"The second goes one, zero, one half, zero, one quarter, zero. It lands on zero every second time. And it heads for zero all the same, because in the end it stays inside every fence."
+],
+[
+"a13",
+"So this is the promise. Name any tolerance, epsilon, above zero. Then there's a place, capital n, and every later member of the list lies within epsilon of l."
+],
+[
+"a14",
+"It's our promise for far out, with one change. A curve glides. A list hops, from one whole number to the next. When it keeps the promise, we say, it settles on l."
+],
+[
+"a15",
+"Does it ever reach l? It may. It needn't. To settle speaks of staying near, and not of arriving."
+],
+[
+"a16",
+"And why must our bars slip under every fence? Turn the factor over. One over zero point eight is one point two five. That's one, plus a quarter."
+],
+[
+"a17",
+"Open the bracket, n times. It starts with one, plus n quarters, and nothing after that is negative. n quarters pass every number. So one over it gets below every fence."
+],
+[
+"a18",
+"Now the dots. They look as if they head for twenty. A fence of zero point one round twenty catches them, from the twenty-fourth landing on. But that's a table. And tables have lied to us before."
+],
+[
+"b01",
+"To be sure, we need the clock after any number of flights. We could add. Four flights make eleven point eight oh eight seconds. But for fifty, that's slow, and it explains nothing."
+],
+[
+"b02",
+"So look at how the row is made. Each bar is zero point eight of the one before. Let's call the total s, and shrink the whole row by zero point eight."
+],
+[
+"b03",
+"Three point two. Two point five six. Those are the same bars, one place on. Only the last one is new. Push the copy sideways, until equal bars stand under each other."
+],
+[
+"b04",
+"Now take the lower row from the upper. The equal pairs go. Two ends are left. Four, minus about one point six four. That's about two point three six."
+],
+[
+"b05",
+"And on the other side? s, less zero point eight of s, leaves zero point two of s. So we divide by zero point two. Out comes eleven point eight oh eight. The same as by hand."
+],
+[
+"b06",
+"Now with letters. The row starts at one, and each part is r times the one before. The n-th part is r to the n minus one."
+],
+[
+"b07",
+"Times r, and every part moves one place on. Subtract, and everything between cancels. One is left, minus r to the n."
+],
+[
+"b08",
+"Pull out s. That's s, times one minus r. If r isn't one, we may divide. So s is one minus r to the n, over one minus r."
+],
+[
+"b09",
+"And if r is one? Then we'd divide by zero. But then we don't need a rule. The row is n ones, and the total is n."
+],
+[
+"b10",
+"Try it on doubling. One, two, four, up to five hundred and twelve. Ten parts. One minus a thousand and twenty-four, over minus one. One thousand and twenty-three."
+],
+[
+"b11",
+"And fifty flights? Four times one minus zero point eight to the fifty, over zero point two. That's twenty, less about zero point zero zero zero three seconds."
+],
+[
+"c01",
+"After n flights, the clock misses twenty by twenty times zero point eight to the n. That holds for every n. But it isn't all flights. Nobody can finish adding them."
+],
+[
+"c02",
+"Let a machine try. It adds one half, one quarter, one eighth, and it has to press equals when it's done. It never presses. Add them all is an order that nobody can carry out."
+],
+[
+"c03",
+"So an endless sum has no meaning yet. We have to give it one. And it should agree with everything we can really add. We watch, then, instead of waiting."
+],
+[
+"c04",
+"Here's a square with area one. We paint half of it. Then half of the rest. And half of the rest again. Look at the bare corner. It's always as big as the last piece."
+],
+[
+"c05",
+"After ten pieces, one part in a thousand and twenty-four is bare. So a fence of zero point zero zero one round one holds every total, from the tenth on. After n pieces, exactly one half to the n is missing."
+],
+[
+"c06",
+"Now put both strips side by side. The bars go down. One half, one quarter, one eighth. They settle on zero. The dots go up. One half, three quarters, seven eighths. They settle on one."
+],
+[
+"c07",
+"Two lists, two goals. And the sum is the goal of the dots. That's the meaning we choose. An endless sum is called a series. Its sum is the number on which its totals settle."
+],
+[
+"c08",
+"We write it with the sigma sign, and infinity on top. That isn't a last place. It says, take the number on which the totals settle."
+],
+[
+"c09",
+"So it's only almost one? Each total is almost one. But the sum isn't one of the totals. It's the number they settle on. No other number fits every fence. And that's exactly one."
+],
+[
+"c10",
+"Does the meaning fit sums we know? One half, plus one sixth, plus one twelfth. This row folded up like a telescope. After n parts, one, minus one over n plus one. Other bars, other dots. And again they settle on one."
+],
+[
+"c11",
+"Back to the halves, and put a one in front. The whole square, and then its pieces. Now the sum is two. And now we let the factor go. What else can r be?"
+],
+[
+"c12",
+"With r two, the pieces burst out of the square. With minus one half, the dots hop over and under two thirds, closer each time. They settle there."
+],
+[
+"c13",
+"With minus one, the totals go one, zero, one, zero. No goal. And with plus one, they climb past everything."
+],
+[
+"c14",
+"Our rule shows why. One minus r to the n, over one minus r. If r lies between minus one and one, the piece r to the n dies away. What's left is one, over one minus r."
+],
+[
+"d01",
+"We have a meaning. Now we can judge the ball by it. A series where each part is the same share of the one before is called geometric. Let it start with any number, a."
+],
+[
+"d02",
+"One factor a sits in every part, so we pull it out. a, over one minus r. For the ball, that's four, over zero point two. Twenty."
+],
+[
+"d03",
+"But does the ball care about our formula? Look at the time itself. We unroll the rim of the clock into a strip, twenty seconds long. The first flight takes one fifth of it."
+],
+[
+"d04",
+"The second takes one fifth of what's left. Now magnify the rest. It's the same picture. One flight, and a rest that ends at twenty. Magnify again. The same."
+],
+[
+"d05",
+"So there's no last flight. And there's none that reaches past twenty. Every flight there is, is over before the twentieth second."
+],
+[
+"d06",
+"Meanwhile, the tops and the speeds of all the flights still to come sink to zero. So at twenty, the ball is on the floor, with no speed left. Nothing throws it up again. It lies still."
+],
+[
+"d07",
+"We've used one more assumption there. At twenty, the ball has the height and the speed that its flights close in on. A ball that jumps to somewhere else in that instant, we don't allow."
+],
+[
+"d08",
+"Endlessly many things, in a finite time? Cut any twenty seconds in half. Then the rest in half, and so on. Endlessly many pieces. Still twenty seconds. How many pieces there are isn't how long they are."
+],
+[
+"d09",
+"How far did it travel? The first flight is twenty metres up, and twenty down. The next has zero point eight of the time, at zero point eight of the speed. So zero point six four of the way."
+],
+[
+"d10",
+"That's a geometric series again. Forty, over one minus zero point six four. About a hundred and eleven metres, up and down, all together."
+],
+[
+"d11",
+"Now break the condition. One, plus two, plus four, with r two. The formula says one over one minus two. Minus one! And the dots are at one, three, seven, fifteen."
+],
+[
+"d12",
+"The formula never lied. We used it where it had no right to speak. It needs the last part to die away, and here that part doubles. So r must lie between minus one and one. Unless a is zero, and there's nothing to add."
+],
+[
+"d13",
+"One more geometric series, and you've known it for years. Zero point nine nine nine, for ever. That's nine tenths, plus nine hundredths, plus nine thousandths."
+],
+[
+"d14",
+"Zero point nine, over one minus zero point one. Zero point nine, over zero point nine. That's one. Not nearly one. One."
+],
+[
+"d15",
+"There must be a gap, says the doubter. How big? A thousandth? Four nines are already nearer than that. Name any gap, and enough nines jump over it. So there's no gap to name."
+],
+[
+"e01",
+"The first ball stopped, and its flights shrank to nothing. Maybe that's all it takes. So here's a rival. A ball we've made up. Its flights last one second, a half, a third, a quarter."
+],
+[
+"e02",
+"The bars look alike. Both rows go down to zero. After ten flights, the second clock shows about two point nine three. After a hundred, five point one nine. It crawls. Will it stop? What would you say?"
+],
+[
+"e03",
+"Let's pack the bars. A third, and a quarter. The third is more than a quarter. So together, that's more than two quarters. More than one half."
+],
+[
+"e04",
+"The next four go down to one eighth. Four times at least one eighth. Again, more than one half. The next eight are at least a sixteenth each. And again, more than one half."
+],
+[
+"e05",
+"Each packet needs twice as many bars as the last one. But we never run out of bars. So there's always another half second. Name any mark on the clock. Enough halves get there."
+],
+[
+"e06",
+"It takes patience. The clock passes three with flight eleven. Four, with flight thirty-one. Five, with flight eighty-three. And ten, only with flight twelve thousand, three hundred and sixty-seven. But it passes. This ball never comes to rest."
+],
+[
+"e07",
+"My computer stops at some number! Yes, because it rounds. At some point, the next bar is too small for its digits, and it adds nothing. The sum itself goes on."
+],
+[
+"e08",
+"So small steps can still go far, if there are enough of them. Bars that go to zero prove nothing. But the other way round is safe."
+],
+[
+"e09",
+"Say the dots settle on s. Then two neighbouring dots both come close to s. So they come close to each other. And the step from one dot to the next, that's the bar."
+],
+[
+"e10",
+"That gives us a first test. One half, plus two thirds, plus three quarters. These bars head for one, and not for zero. So the dots go up by nearly one each time. They can't settle."
+],
+[
+"f01",
+"A hundred flights told us nothing about the second ball. So which part of a series decides? Take the halves. One half, one quarter, one eighth. Swap the first two for a hundred, and fifty."
+],
+[
+"f02",
+"A hundred and fifty, for three quarters. So all the later dots jump up, by the same hundred and forty-nine and a quarter. Their pattern is untouched. They settle on a hundred and fifty and a quarter, and not on one."
+],
+[
+"f03",
+"Now pull a curtain over the first thousand bars. What's left to the right is called the tail. A changed beginning lifts every later total by one fixed amount. That moves a goal. It can't make one, and it can't destroy one."
+],
+[
+"f04",
+"So the tail alone decides. The first ball stops, and the second doesn't, however they began."
+],
+[
+"f05",
+"What else may we do? Stack two series, bar on bar. The halves settle on one. And one third, one ninth, one twenty-seventh? That's one third, over two thirds. One half."
+],
+[
+"f06",
+"Now look at the stack. Each dot of the stack is one dot plus the other. So the stack settles on one and a half."
+],
+[
+"f07",
+"And if every bar is doubled, every dot is doubled, and so is the sum."
+],
+[
+"f08",
+"But both series must settle first. One plus one plus one runs off upwards. Minus one, minus one, minus one, runs off downwards. Stack them, and you get zero, zero, zero. That settles. It says nothing about the two."
+],
+[
+"f09",
+"May we change the order, too? For finitely many, yes. For endlessly many, be careful. We'll see it go wrong."
+],
+[
+"g01",
+"A third ball. Its flights last one, one quarter, one ninth, one sixteenth. Always one over n squared. There's no fixed factor. No neighbours cancel. We have no formula for its clock."
+],
+[
+"g02",
+"After ten flights, it shows one point five five. After a hundred, about one point six three five. After a thousand, one point six four four. It crawls. But the second ball crawled too, and it passed everything."
+],
+[
+"g03",
+"Every fence so far stood round a goal. Here we don't know the goal. So how could we ever know that the dots settle?"
+],
+[
+"g04",
+"One thing we do know. The dots only climb. Now suppose somebody gives us a ceiling, a height that no dot ever passes. Let's say two."
+],
+[
+"g05",
+"Try to lower it. One point eight. Still fine. One point seven. Still fine. At one point six four, a dot sticks out. Too low. So somewhere, there's a lowest ceiling."
+],
+[
+"g06",
+"Now put a fence below the lowest ceiling, as close as you like. A dot must stand in there. If not, we could have lowered the ceiling further. And the dots only climb. So all the later ones stay in there, too."
+],
+[
+"g07",
+"Any fence, and from some place on, all inside. That's settling. A list that only climbs, and never passes some ceiling, must settle. On its lowest ceiling."
+],
+[
+"g08",
+"But is there always a lowest ceiling? That's where the line itself comes in. Think of fractions alone, whose squares stay below two. They climb towards the root of two. And no fraction stands there."
+],
+[
+"g09",
+"Among fractions, the lowest ceiling is missing. On the full line, it's there. That's what we mean when we say, the line has no holes. We don't prove it. It's the ground we stand on."
+],
+[
+"g10",
+"Here's a list where we can prove the ceiling. Start with the root of two. Add two, and take the root. And again. One point four one four. One point eight four eight. One point nine six two. One point nine nine."
+],
+[
+"g11",
+"It never passes two. If we're below two, then adding two gives less than four. And the root of that is below two again."
+],
+[
+"g12",
+"And it climbs. Below two, x times x is less than two x. And two x is less than x plus two. So x is less than the root of x plus two. The next one is always greater. It climbs, it has a ceiling, it settles."
+],
+[
+"g13",
+"With this, we can pay an old debt. Fences inside fences, closing in on the root of two. We said, there's exactly one number in all of them. Why?"
+],
+[
+"g14",
+"The left ends only climb, and any right end is a ceiling for them. So they settle. The right ends come down to a floor, in the same way. And the width between them dies. So both settle on one number."
+],
+[
+"g15",
+"The ends belong to each fence, so that number lies in all of them. Could there be a second one? Then the fences would have to stay as wide as the gap between the two. But they don't. Exactly one."
+],
+[
+"g16",
+"That also gives us two, to the root of two. We caught it between powers with fractions. Two to the one point four, and two to the one point five. But do those widths die?"
+],
+[
+"g17",
+"If the two exponents are one over n apart, the upper end is two to the one over n, times the lower. And the lower stays under three. So we need that factor to go to one."
+],
+[
+"g18",
+"Suppose it always stayed above one plus some d. Take its n-th power. That's two. But one plus d, to the n, is at least one plus n times d. And that outgrows two. So it can't stay up there. The widths die."
+],
+[
+"h01",
+"Back to the third ball. If two really is a ceiling, it stops. But we only supposed that. We need a reason. And look at the bars. They look like strips."
+],
+[
+"h02",
+"Give every bar the width one. Then its area is its height. Over them runs the curve, one over x squared. From one on, the endless area under it is exactly one. We know that from the film before."
+],
+[
+"h03",
+"Draw each bar to the left of its number. The curve falls. So over each bar's width, it's nowhere lower than the bar. From the second bar on, they all fit under it."
+],
+[
+"h04",
+"So together, those bars are less than one. Add the first bar, one. The total stays below two. There's our ceiling. The third ball stops."
+],
+[
+"h05",
+"The same picture for the second ball, one over n. The area under one over x has no end. The bars fit under it. And that's no help. Under something endless, anything fits."
+],
+[
+"h06",
+"So push each bar one place to the right. Now it starts at its own number, and sticks out above the curve. The bars cover more than something endless. So this total has no end either. That's our second proof."
+],
+[
+"h07",
+"Put the two positions together. Each bar is more than the area right after it, and less than the area right before it. So bars and area differ by no more than one shift. And a shift doesn't decide between finite and endless."
+],
+[
+"h08",
+"It works for any curve that stays above zero, has no breaks, and only falls. At least, from some place on. For the start never decides."
+],
+[
+"h09",
+"So the third sum is one, like the area? No. The area is one. The sum is about one point six four five. They share their fate, and not their number."
+],
+[
+"h10",
+"Now let the exponent slide. One over n to the p. Where does settling end? We ask the area, up to a wall at b. For any p but one, it's this."
+],
+[
+"h11",
+"With p two, or one point five, or one point one, the exponent of b is below zero. So b sits in the bottom of a fraction, and that dies as the wall moves off. The area is finite."
+],
+[
+"h12",
+"With p zero point nine, b stands on top, and grows. Endless. At exactly one, the area is the natural log of b. Endless too. And at zero or below, the bars don't even go to zero."
+],
+[
+"h13",
+"So the sum of one over n to the p settles when p is greater than one. And only then."
+],
+[
+"h14",
+"A new question. We stop the third clock after ten flights. It shows about one point five five. How much is still missing? The tail is caught between areas, too."
+],
+[
+"h15",
+"From a wall at b on, the area under one over x squared is one over b. So the tail is less than the area from ten on, one tenth. And more than the area from eleven on, one eleventh."
+],
+[
+"h16",
+"So the sum lies between about one point six four one, and one point six five. We've added only ten numbers. And we know where endlessly many of them end."
+],
+[
+"h17",
+"By adding alone, we'd need about a thousand flights, to come within zero point zero zero one. But we know the trap. So let's add its middle as well. Then we're off by half its width, at most."
+],
+[
+"h18",
+"At twenty-two flights, half the width is already below zero point zero zero one. Twenty-two, for about a thousand. That's what a good bound can do."
+],
+[
+"i01",
+"Now one over two to the n, plus n. One third, one sixth, one eleventh, one twentieth. We could draw its curve. But nobody gets a formula for the area under it. Still, these bars look familiar."
+],
+[
+"i02",
+"Behind them, we put the halves, as empty frames. One half, one quarter, one eighth. Two to the n, plus n, is more than two to the n. So one over it is less. Every bar stands inside its frame."
+],
+[
+"i03",
+"All the frames together hold one. So the dots of our series climb, under a ceiling of one. They settle. No formula needed."
+],
+[
+"i04",
+"And where? After ten terms, they stand at about zero point six nine six. All the frames still to come hold less than zero point zero zero one. So the sum is near zero point six nine seven."
+],
+[
+"i05",
+"It works upwards, too. The natural log of n, over n. From three on, the log is greater than one. So these bars stick out above one over n. And those frames run past everything. They push our dots ahead of them."
+],
+[
+"i06",
+"Now change one sign. One over two to the n, minus n. Each bar is a little bigger than its frame. Bigger than something finite? That tells us nothing. The test goes silent, and the two rows hardly differ."
+],
+[
+"i07",
+"So ask how many times bigger. Two. Two. One point six. Then about one point three three, one point one nine, one point one. It heads for one, because n is soon nothing beside two to the n."
+],
+[
+"i08",
+"Written out, it's one, over one minus n over two to the n. At the third bar, that small fraction is three eighths. From there it only falls. The top grows by one, and the bottom doubles."
+],
+[
+"i09",
+"So from the third on, every bar is less than twice its frame. Then let's double the frames. Together they hold two, and that's still finite. And the bars stand inside again. It settles."
+],
+[
+"i10",
+"That works in general. Divide the terms of one series by the terms of another. If that ratio settles on a number above zero, the two series share one fate."
+],
+[
+"i11",
+"Why? In the tail, the ratio stays between half that number and twice that number. So each series lies under a fixed multiple of the other. And a fixed multiple makes nothing endless out of something finite."
+],
+[
+"i12",
+"Five over n, against one over n. The ratio is always five. One over n runs away. So five over n runs away, too."
+],
+[
+"i13",
+"And if the ratio goes to zero? Then our terms are far smaller than the others. If the others settle, so do ours. If the others don't, we know nothing."
+],
+[
+"j01",
+"Take the second ball's numbers, and let the signs take turns. One, minus a half, plus a third, minus a quarter. There's no fixed factor. And no ceiling helps, because the dots go up and down."
+],
+[
+"j02",
+"Turn the ruler level, and put a point on zero. A plus is a jump to the right. A minus, a jump to the left. The bars say how far."
+],
+[
+"j03",
+"One to the right. A half back. A third to the right. A quarter back. Each jump is shorter than the last. So the point never leaves the stretch between its last two places."
+],
+[
+"j04",
+"Mark the right ends. One. Zero point eight three. Zero point seven eight. They come down. And the left ends. One half. Zero point five eight. Zero point six two. They go up."
+],
+[
+"j05",
+"The left ends climb, and any right end is their ceiling. So they settle. The right ends settle in the same way. Between them there's one jump, and the jumps go to zero. So both rows close on one number, near zero point six nine three."
+],
+[
+"j06",
+"How far off are we, when we stop? The goal lies between the place we're at, and the next one. So we're off by less than the next jump."
+],
+[
+"j07",
+"After a hundred terms, we stand at about zero point six eight eight two. The next jump would be one over a hundred and one. About zero point zero one. In truth, we're off by half of that."
+],
+[
+"j08",
+"So does a change of sign save every series? Let's break it. To the right, we go one, a half, a third. To the left, a half, a quarter, an eighth."
+],
+[
+"j09",
+"The sizes still go to zero. But not steadily. Now and then, one is bigger than the one before."
+],
+[
+"j10",
+"All the steps to the left make one, together. The steps to the right are the second ball's. They have no end. So the point runs away."
+],
+[
+"j11",
+"So for this argument, the sizes must go to zero. And from some place on, they must never grow. If they do grow now and then, the argument is silent, and the question stays open."
+],
+[
+"k01",
+"Signs that take turns are a tidy case. What if they follow no pattern at all? Take the third ball's sizes. One, one quarter, one ninth. And toss a coin for every sign."
+],
+[
+"k02",
+"Sort the bars into two piles. All the pluses here, all the minuses there. Each pile only climbs. And each is a part of a total that stays below two. So both piles settle."
+],
+[
+"k03",
+"Our series is the plus pile, less the minus pile. Both settle, so their difference settles, too. Whatever the coin said. If the sizes alone have a finite sum, the signs don't matter."
+],
+[
+"k04",
+"Now sort one, minus a half, plus a third, minus a quarter. The minus pile holds a half, a quarter, a sixth. That's half of the second ball's row. Endless."
+],
+[
+"k05",
+"The plus pile holds one, a third, a fifth. Bar by bar, it's bigger than the minus pile. Endless, too. So only the balance between two endless piles held the point at zero point six nine three."
+],
+[
+"k06",
+"So there are two kinds of settling. The first kind settles even by its sizes alone. It settles absolutely. The other kind settles only because its signs cancel. We say, it settles conditionally."
+],
+[
+"k07",
+"A balance can be upset. We take exactly the same numbers, in another order. Two pluses, then one minus. One, plus a third, minus a half. A fifth, plus a seventh, minus a quarter."
+],
+[
+"k08",
+"After one round, about zero point eight three. After two, zero point nine three. After three, zero point nine six. That's not going to zero point six nine three. Where does it head?"
+],
+[
+"k09",
+"Write down the old row. One, minus a half, plus a third, minus a quarter, and so on. And below it, half of the old row, spread out. A half goes under the minus half. Minus a quarter goes under the minus quarter."
+],
+[
+"k10",
+"Now add. Minus a half meets a half. Gone. Minus a quarter meets minus a quarter. That makes minus a half. Minus a sixth meets a sixth. Gone. Minus an eighth meets minus an eighth. Minus a quarter."
+],
+[
+"k11",
+"What stands there now? One, a third, minus a half. A fifth, a seventh, minus a quarter. It's the new row. So after every round, the new total is one old total, plus half of another old total."
+],
+[
+"k12",
+"Both of those settle on zero point six nine three. So the rounds settle on one and a half times that. About one point oh four."
+],
+[
+"k13",
+"Inside a round, one or two more terms are in, and those die away. So all the dots settle there. The same numbers, each used once. And another sum."
+],
+[
+"k14",
+"We can even steer. Say we want five. Take pluses, in their order, until we're above five. That's three thousand and ninety-two of them. Then minuses, until we're below. Then pluses again."
+],
+[
+"k15",
+"Neither pile ever runs out, so we always get across. And we overshoot by one step at most. The steps die. So the dots settle on five. Any other goal would do. For one below zero, we begin with the minuses."
+],
+[
+"k16",
+"You used up the pluses faster! That's true. With finitely many numbers, it would come out even in the end. Here, there is no end at which it must."
+],
+[
+"k17",
+"Now try to steer the third ball's numbers, with any signs. We want five. The plus pile runs dry, below two. We never get there."
+],
+[
+"k18",
+"And from some place on, all the numbers we haven't used yet weigh less than any fence, together. Wherever we put them, they can't move the goal. So a series that settles absolutely has one sum, in every order."
+],
+[
+"l01",
+"The next series has strange bottoms. Ten, over one. A hundred, over one times two. A thousand, over one times two times three. Before we test it, where does such a product come from?"
+],
+[
+"l02",
+"Five blocks, and five places in a row. How many orders are there? Five blocks, five places, twenty-five? Let's count."
+],
+[
+"l03",
+"For the first place, there are five choices. Each of them leaves four for the second. That's twenty. Then three are left. Sixty. Then two. A hundred and twenty. And the last block has no choice."
+],
+[
+"l04",
+"Every choice goes with every later one, so they multiply. Five times four, times three, times two, times one. That's written five, with an exclamation mark, and called five factorial."
+],
+[
+"l05",
+"It grows out of sight. Ten factorial is already three million, six hundred and twenty-eight thousand, eight hundred."
+],
+[
+"l06",
+"Now fill only two of the places. Five times four, twenty ends. But a b, and b a, are the same two blocks. If the order doesn't matter, the ends fold together, two by two. Ten pairs."
+],
+[
+"l07",
+"In general, choose k things out of n. Every choice turns up in k factorial orders. So we divide those out. n factorial, over k factorial, times n minus k, factorial."
+],
+[
+"l08",
+"And that pays another old debt. Five brackets, x plus h. How many paths pick h exactly twice? Choose two brackets of the five. Ten. So there's a ten, in front of x cubed, h squared."
+],
+[
+"l09",
+"With one h, the same rule gives five factorial over four factorial. Five. That's the number of paths we already knew."
+],
+[
+"l10",
+"One odd member. Zero factorial is one. Go down the row. Three factorial is three times two factorial. One factorial is one times zero factorial. So that must be one. And there's one way to order nothing. Do nothing."
+],
+[
+"m01",
+"Now the series. Ten to the n, over n factorial. Ten. Fifty. About a hundred and sixty-seven. The bars climb, up to two thousand, seven hundred and fifty-six. Does that ever settle?"
+],
+[
+"m02",
+"None of our curves runs through factorials. And we don't know a series with them that we could compare it to. So we measure it against itself. Each bar against the one before."
+],
+[
+"m03",
+"Ten to the n plus one, over n plus one factorial. Divide that by ten to the n, over n factorial. Nearly everything cancels. One ten stays on top, and one n plus one, below."
+],
+[
+"m04",
+"So the factors are five, three point three, two point five. Each a little smaller. Between the ninth and the tenth bar, it's exactly one. From there on, the bars fall."
+],
+[
+"m05",
+"From the nineteenth bar on, the factor is one half, or less. So lay a true geometric series over it. It starts at the same height, and halves each time. Our bars stay under it."
+],
+[
+"m06",
+"That geometric series has a finite sum. So our tail settles. And the climb at the beginning doesn't matter. Bars of over two thousand, and still it settles."
+],
+[
+"m07",
+"So here's the test. Take the size of the next term, over the size of this one. If that factor settles on a number below one, the sizes settle. And then the series does, whatever its signs."
+],
+[
+"m08",
+"The reason is always the same. Put a mark between that number and one. From some place on, the factors stay under the mark. And under the mark lies a geometric series that holds the whole tail."
+],
+[
+"m09",
+"Try n squared, over two to the n. Both grow. The bars go one half, one, one and an eighth, one, and then down. The factors are two, one point one three, zero point eight nine, zero point seven eight. They head for one half."
+],
+[
+"m10",
+"From the eighth bar on, they stay under zero point six five. So it settles. On which number? The test doesn't say. That stays open, for now."
+],
+[
+"m11",
+"And if the factors head for a number above one? Then the bars grow, in the end. So they can't go to zero, and nothing settles."
+],
+[
+"m12",
+"But at exactly one? For the second ball, the factor is n, over n plus one. It heads for one. For the third ball, it heads for one as well. One never stops, the other does. So here, the test is silent."
+],
+[
+"m13",
+"But the second ball's factors are always below one! Yes. That isn't enough. They must stay below by a fixed distance. If they creep up to one, they pass every mark we put there. And no geometric series fits over them."
+],
+[
+"n01",
+"One half. One ninth. One eighth. One eighty-first. One over thirty-two. The odd places hold powers of one half, the even places powers of one third. The bars plainly die away."
+],
+[
+"n02",
+"But compare neighbours. Zero point two two. One point one three. Zero point one. Two point five three. It jumps about, and settles on nothing. Neighbours tell us nothing here."
+],
+[
+"n03",
+"So ask each term alone. If it had been made by one steady factor, used n times, what would that factor be? That's the n-th root of the term."
+],
+[
+"n04",
+"Here, the roots are one half, one third, one half, one third. Never more than one half. So every term lies under a power of one half. And that geometric series holds them all. It settles."
+],
+[
+"n05",
+"The root is made for whole powers. n plus three, over two n plus one, all to the n. Comparing neighbours gives a monster. The root takes the power off, in one move."
+],
+[
+"n06",
+"Four thirds. One. About zero point eight six. Far out, it heads for one half, since only the n on top, and the two n below, still count. From the thirteenth on, it's under zero point six. And powers of zero point six hold the tail."
+],
+[
+"n07",
+"When the factors of neighbours have a limit, the root has the same one. We borrow that, without proof. So with factorials, we stay with neighbours. They cancel so well. And at exactly one, the root is silent, too."
+],
+[
+"n08",
+"Now we have a wall full of tests. Which one first? Let six series run through them. n, over n plus one. The bars go to one. Out, at the very first gate."
+],
+[
+"n09",
+"One, over n squared plus three. That's close to a power of n. Smaller than one over n squared, so it settles. Five to the n, over n factorial. A factorial, so ask the neighbours. Five over n plus one goes to zero. It settles."
+],
+[
+"n10",
+"The fourth is our whole power. Take the root. And the fifth. One, minus one over root two, plus one over root three. The sizes alone run away, their exponent is only a half. But they shrink, down to zero, and the signs take turns. It settles."
+],
+[
+"n11",
+"The sixth is one, over n times the natural log of n, from two on. It stops at every gate. Neighbours, one. Root, one. From three on, it's smaller than one over n, and that's endless. No help."
+],
+[
+"n12",
+"And in the end, it's bigger than one over n to the one point one, because the log loses against every power. That one is finite. No help either. It sits right between the two."
+],
+[
+"n13",
+"So we ask its curve. With the log as the new letter, the area is the log of the log of x. Square x, and the log doubles. So the log of the log grows by the log of two. Again and again. It never settles."
+],
+[
+"n14",
+"How do we choose, then? By the race. At ten, n squared is a hundred. Two to the n is a thousand and twenty-four. n factorial is over three million. And n to the n is ten thousand million."
+],
+[
+"n15",
+"Where a term stands in this race tells you what to try. A power of n, compare. A factorial, ask the neighbours. A whole power, take the root. Nearly every test asks one thing. Which series that I know does this tail look like?"
+],
+[
+"n16",
+"Can all tests fail? Yes. Each one is a good reason, and together they're no complete list. Then the totals themselves have to be caught, by hand."
+],
+[
+"o01",
+"You meet these sums where something fades, and is topped up. A medicine, a hundred milligrams every few hours. Say, zero point five seven four of it survives until the next dose."
+],
+[
+"o02",
+"Then after each dose, the amount is the next total of a geometric series. It climbs towards a hundred, over one minus zero point five seven four. About two hundred and thirty-five, and no further. We made that medicine up. It's not advice."
+],
+[
+"o03",
+"And the second ball builds a bridge. Stack blocks over the edge of a table. The balance point of all the blocks above comes right over the edge of the next one. A hair further, and they'd tip."
+],
+[
+"o04",
+"The top block sticks out by half its length. The next adds a quarter. Then a sixth."
+],
+[
+"o05",
+"That's half of one, plus a half, plus a third. Four blocks already carry the top one clear of the table. And because that sum has no end, there's no limit to the reach. If you have enough blocks."
+],
+[
+"o06",
+"And our ball? Take the pin off the third tile. If each touch of the floor took only a thousandth of a second, then endlessly many touches would take for ever. So no real ball bounces endlessly often in twenty seconds. That belongs to our model."
+],
+[
+"o07",
+"One line stays on the wall. One, plus r, plus r squared, and so on. That's one, over one minus r."
+],
+[
+"o08",
+"Now put x in the place of r. On the left stands a polynomial that never ends. Nothing but plus and times. On the right, a function."
+],
+[
+"o09",
+"Could the sine be written like that?"
+]
+]

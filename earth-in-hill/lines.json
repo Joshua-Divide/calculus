@@ -1,0 +1,602 @@
+[
+[
+"a01",
+"Here's our hill. We found its top, a hundred metres up, and the best place on a track across it. But each of those is one single point. The hill itself is still standing there."
+],
+[
+"a02",
+"Now an excavator has to clear it. So somebody must know beforehand. How many cubic metres of earth is that?"
+],
+[
+"a03",
+"And there's a curve we also left behind. The bell. No formula we own gives its area. We could only watch one half fill up, and level off near zero point eight eight six."
+],
+[
+"a04",
+"Both halves together hold about one point seven seven two. Pour that into a bar, one high. Then take the bar's length as the side of a square. The square holds about three point one four."
+],
+[
+"a05",
+"Three point one four. That's what a disc of radius one holds. Is that chance? There isn't a circle anywhere in this curve."
+],
+[
+"a06",
+"We can't explain it yet. So the square and the disc go up into the corner, and wait there. First we have to learn how to measure a hill."
+],
+[
+"a07",
+"What are we given? East is x, and north is y, both in kilometres. And this rule gives the height at every place, z, in metres."
+],
+[
+"a08",
+"We start small. A square building plot. It goes from one to two kilometres east, and from zero to one north. How much earth stands on it, above zero metres?"
+],
+[
+"a09",
+"Under a curve we added thin strips, a width times a height. On a map, the thing that stands on the floor is a post. Its floor is a square tile. So it holds, floor area, times height."
+],
+[
+"a10",
+"The unit first. One metre of earth, on one square kilometre. That's a thousand metres, by a thousand, by one. A million cubic metres. So we count in millions."
+],
+[
+"a11",
+"Now try it with one single post for the whole plot. How high? The lowest corner is in the north-west, at zero metres. The highest is in the south-east. That's the top, a hundred metres."
+],
+[
+"a12",
+"The low post holds nothing. The high one holds a hundred million. The truth is somewhere in between. That helps nobody."
+],
+[
+"a13",
+"So cut the plot into four tiles. On each, one post as high as its lowest place, and one as high as its highest. The low posts hold thirty-five point nine million. The high ones, eighty-five point nine."
+],
+[
+"a14",
+"A hundred tiles. Fifty-nine point four, and sixty-nine point four. Ten thousand tiles. Sixty-four point one, and sixty-five point one."
+],
+[
+"a15",
+"Watch the gap between the two stacks. Fifty. Ten. One. Does it really close, or does it only look like it?"
+],
+[
+"a16",
+"Look at one block of the gap. It reaches from the lowest corner of its tile up to the highest. Walk from one to the other. First south, and the ground rises a little. Then east, and it rises again. So we cut each block in two."
+],
+[
+"a17",
+"Now take one line of tiles, from west to east. Each eastward piece begins at the height where the last one stopped. So slide them together, and they fit on top of each other. One tower. From end to end the ground climbs fifty metres, so that's how high it is."
+],
+[
+"a18",
+"Every line from west to east climbs the same fifty metres. So every line gives such a tower. And the southward pieces do the same, in the other direction. Fifty metres again."
+],
+[
+"a19",
+"So the whole gap fits into two walls, fifty metres high and one tile thick. With n tiles along each side, a wall holds fifty over n. Both together, a hundred over n. Make n large enough, and the gap is smaller than anything you name."
+],
+[
+"a20",
+"So the low stack and the high stack are squeezed onto one single number, near sixty-four point six. That number is the earth on our plot."
+],
+[
+"a21",
+"It gets its own sign. For strips, the sum became one long S. Now we add over a floor, with two directions, so there are two of them. And d A, is the floor area of a tile. It's called the double integral over the floor."
+],
+[
+"a22",
+"Why can we trust it with other roofs? If a roof has no jump, then on a small enough tile, the highest and the lowest place hardly differ. So the gap closes there, too. We only ask that the floor is limited, with a tidy edge, and that the roof has no jump at the edge either."
+],
+[
+"a23",
+"Is it always a volume? No. Let the number on each tile mean, litres of rain for each square metre. Then the sum is an amount of water, in litres."
+],
+[
+"a24",
+"And where a roof lies below zero, its posts hang down. They count as negative, as the strips did."
+],
+[
+"a25",
+"One mix-up to avoid. The roof has an area of its own, the amount of cloth that would cover it. That's another question. We add up what stands beneath."
+],
+[
+"b01",
+"Ten thousand posts, and there was still a gap of a whole million. For strips we had a short cut. Find a function with the right slope, and two of its values are enough. For posts we have nothing like that."
+],
+[
+"b02",
+"So let's turn the posts into something we know. Here are a hundred of them, in ten rows. Each row runs north. Pull one out."
+],
+[
+"b03",
+"All the posts in it stand at the same x. Make them thinner, and they close up into one slice. We put a glass wall along it. And on the glass, the hill leaves an ordinary curve."
+],
+[
+"b04",
+"Along this wall, only y runs. The x stands still, so it's a number for now. We freeze it, as we did with the slopes of the hill."
+],
+[
+"b05",
+"So how large is the slice's face? That's the area under a curve, from zero to one. The first two terms don't contain y, and the stretch is one long. So they stay as they are. And fifty y squared, gives fifty thirds."
+],
+[
+"b06",
+"At one kilometre east, the face is thirty-three point three. That's metres up, times kilometres along. A face, and not yet a volume."
+],
+[
+"b07",
+"Now x may wake up. The wall glides east, and the face grows. Sixty-seven point seven, at one and a half. Eighty-three point three, at two. Each time, the area drops as a dot onto a second graph."
+],
+[
+"b08",
+"Give each slice a small thickness, a step in x. Face times thickness. That's a slab of the hill, like the bread slices of our pyramid. So adding all the slabs, means taking the area under this second graph."
+],
+[
+"b09",
+"From one to two, the first part brings eighty-one and a quarter. The other takes away sixteen and two thirds. That leaves sixty-four, and seven twelfths. About sixty-four point five eight million cubic metres."
+],
+[
+"b10",
+"It lands between our last two stacks, where it has to. And this time there's no gap at all."
+],
+[
+"b11",
+"Written down, it's one integral inside another. The inner one runs along the wall, with x frozen. The outer one moves the wall. We work from the inside out."
+],
+[
+"b12",
+"But who says that the wall must run north? Turn it, so that it runs east, at a fixed y. What do you expect? The same number, or another one?"
+],
+[
+"b13",
+"Now the face is eighty-one and a quarter, minus fifty y squared. We add that up, from zero to one. Sixteen and two thirds go away again. Sixty-four, and seven twelfths."
+],
+[
+"b14",
+"Why must it be the same? Go back to the hundred posts. Add them row by row, going north. Or row by row, going east. They're the same hundred posts. A finite sum doesn't mind the order."
+],
+[
+"b15",
+"And when the tiles shrink? The low and the high stack squeeze both sums, whichever way we add. For a roof without jumps, only one number is left between them. So both ways end there."
+],
+[
+"b16",
+"So is x a letter here, or a number? For the inner sum it's frozen, a number. That's why the face may still contain x. Then the outer sum lets it run, and uses it up. In the final answer, no x is left."
+],
+[
+"c01",
+"Our plot was drawn with a ruler. But the hill ends where its height comes down to zero, and that's a curve. How do we add over a floor like that?"
+],
+[
+"c02",
+"Take one slanted edge first. We look straight down at the plot. A fence crosses it, from the south-west corner to the north-east. The land south of it is ours. The fence is the line, y equals x minus one."
+],
+[
+"c03",
+"From above, the glass wall is a line. Try the old limits, from zero to one. The slice shoots across the fence, and into the neighbour's ground. Wrong floor."
+],
+[
+"c04",
+"So look at where the slice enters our floor, and where it leaves. A dot for each. It enters at y equals zero. It leaves at the fence, where y is x minus one. Those are the limits."
+],
+[
+"c05",
+"Move the wall east. The upper dot climbs along the fence, and the slice gets longer. At one and a half, its face is forty point one. At two, it's eighty-three point three."
+],
+[
+"c06",
+"Add the slices, from one to two. Forty point eight three million. The neighbour's part holds twenty-three point seven five. Together, that's our square again, sixty-four point five eight."
+],
+[
+"c07",
+"Both of us own the same amount of floor. Why do we get so much more earth? Our half lies nearer to the top."
+],
+[
+"c08",
+"Now a mistake worth making. Write the two sums the wrong way round, with the fence's limit on the outside. We add up everything. And at the end, an x is left over in the answer."
+],
+[
+"c09",
+"That x was the place of the wall. But we're finished, and no wall stands anywhere any more. An amount of earth can't depend on it. So the inner limits may contain x. The outer limits must be plain numbers."
+],
+[
+"c10",
+"Now the whole hill. It begins at the stone, where the road starts, at zero metres. Beyond the stone the land goes up again, and that isn't our hill. It ends three kilometres east. So x goes from zero to three."
+],
+[
+"c11",
+"Where's its edge? Where the height is zero. So fifty y squared, equals seventy-five x squared, minus twenty-five x cubed. Divide by fifty, and take the root. Now y is plus or minus x, times the root of three minus x, over two."
+],
+[
+"c12",
+"Let the two dots run along it. They draw a drop. It's pointed at the stone, and round at the far end."
+],
+[
+"c13",
+"Call the half width of a slice w. So the dots stand at minus w, and at w. The height between them is fifty, times w squared, minus y squared. At both dots that's zero, as it should be."
+],
+[
+"c14",
+"And its face? Draw the box round this arch. It's two w wide, and fifty w squared high. The y squared takes away exactly a third of it. Two thirds of a hundred w cubed are left. Two hundred thirds, times w cubed."
+],
+[
+"c15",
+"At one kilometre, that's sixty-six point seven. At two, a hundred and eighty-eight point six. Then the slices shrink again, down to nothing at three."
+],
+[
+"c16",
+"The last sum has a root in it, the root of three minus x. So we give three minus x a new letter, u. The limits change with it. And x cubed becomes three minus u, cubed. That opens into four powers. And each power has an area rule we know."
+],
+[
+"c17",
+"It comes to about two hundred and seventy-four point nine. So the hill holds nearly two hundred and seventy-five million cubic metres. Now the excavator knows."
+],
+[
+"c18",
+"What if a floor has a bite in it, and a slice enters twice? Then cut the floor into pieces, so that in each piece, every slice enters once. And add the results."
+],
+[
+"d01",
+"So far, we could turn the wall as we liked. It made no difference to the work. Here's a floor where it decides everything."
+],
+[
+"d02",
+"A triangle, from above. It goes one across, and at the right edge one up. Its slanted edge is the line, y equals x. Over it lies a roof, e to the x squared. This time they're plain numbers, no kilometres."
+],
+[
+"d03",
+"Let the wall run east, at a fixed y. The slice enters at the slanted edge, where x equals y. It leaves at x equals one. So the inner sum is e to the x squared, over that stretch."
+],
+[
+"d04",
+"Now we'd need a function whose slope is e to the x squared. That's a close relative of the bell. And for it too, it's proven that no formula from our functions will do. The sum stops dead, before we even reach the outer one."
+],
+[
+"d05",
+"There's a lazy cure. Swap the two integral signs, and leave the limits as they were. Now x runs on the outside, from y to one. So a y is left over in the answer. A letter that's gone. The same nonsense as at the fence."
+],
+[
+"d06",
+"So leave the floor where it is, and turn only the wall. Now it runs north, at a fixed x. We read both dots again. In at y equals zero. Out at the slanted edge, at y equals x. And the wall itself glides from zero to one."
+],
+[
+"d07",
+"And look at the roof along this wall. Its rule has no y in it. So the cut is level, and the face is a plain rectangle. It's x wide, and e to the x squared high."
+],
+[
+"d08",
+"So the outer sum is x, times e to the x squared. This x is what we were missing. Take u for x squared. Its slope is two x. So x d x, is half a step of u. And zero and one stay zero and one."
+],
+[
+"d09",
+"That leaves e to the u, which is its own slope. We get half of, e minus one. About zero point eight five nine."
+],
+[
+"d10",
+"It was the same roof and the same floor, both times. Only our way of describing the edge has changed. That's why the limits have to be read off the picture again."
+],
+[
+"d11",
+"Does turning always help? No. But when the inner sum is stuck, it's worth a try. The length of the slice comes in as a new factor, and sometimes that's the one we need."
+],
+[
+"d12",
+"And do the two ways always agree? For a roof without jumps, on a limited floor with its edge, yes. But this roof, over a square, has no bound near one corner. On one side it shoots up without end, on the other it drops without end."
+],
+[
+"d13",
+"Cut it one way, and you get pi over four. Cut it the other way, and you get minus pi over four. There's endlessly much above, and endlessly much below. So the total depends on how you pair them, as in those endless sums where a new order gave a new total."
+],
+[
+"e01",
+"A post was floor area, times height. But the number on a tile doesn't have to be a height at all."
+],
+[
+"e02",
+"Here's a flat metal plate, a triangle. Two metres long, and two metres across at its right side. It gets heavier towards the right. And it has to lie still on one single post. Where must the post stand?"
+],
+[
+"e03",
+"At a place x, its density is x kilograms for each square metre. But how can a point have kilograms for each square metre? A point has no area."
+],
+[
+"e04",
+"So take a tile round one and a half, and shrink it. Its mass gets less. Its area gets less. But mass over area, closes in on one point five. It's like a speed, when the time shrank."
+],
+[
+"e05",
+"Now use it the other way round. A tile there, a tenth of a metre each way, has an area of one hundredth. So it holds about zero point zero one five kilograms. Density, times floor area. That's our post again."
+],
+[
+"e06",
+"So the whole mass is a double integral. A slice that runs north has the same density all along, x. And it's x long, up to the slanted edge. So for each step to the right, it brings x squared."
+],
+[
+"e07",
+"Add that from zero to two. Eight thirds. About two point six seven kilograms."
+],
+[
+"e08",
+"How much is that on average, for each square metre? The density runs from zero to two. So the average should be one. Let's test that. The plate has two square metres. That would make two kilograms. Too light."
+],
+[
+"e09",
+"The plate has more room where it's heavy. So the middle between the ends says nothing. Take the whole mass, and spread it evenly over the whole area. Eight thirds, over two. That's four thirds of a kilogram on each."
+],
+[
+"e10",
+"Now the post. First we put a long knife edge under the plate, and slide it. For an even sheet, we know where it goes, under the middle of the area. That's at four thirds. We try it. And the plate tips to the right."
+],
+[
+"e11",
+"We know the rule from the rod. Distance from the edge, times mass, must add up to zero, left against right. So the edge belongs at the sum of place times mass, over the whole mass."
+],
+[
+"e12",
+"We have to add x times x squared. That's x cubed, and from zero to two it gives four. Four, over eight thirds, is one point five. Slide the edge there. The plate lies still."
+],
+[
+"e13",
+"Now an edge across the other way. Each slice is even along its own length. So it pulls as if all of it sat in its middle, at half of x. Half of x, times x squared, adds up to two. Two over eight thirds, is zero point seven five."
+],
+[
+"e14",
+"One post goes where the two edges cross. Is that enough? Take any slanted edge through this point. The distance from it is so much of the one distance, plus so much of the other. Both add up to zero. So it balances every way."
+],
+[
+"e15",
+"So the balance point has a full name, the centre of mass. It's an average of places, in which the heavy places have more say."
+],
+[
+"e16",
+"Is half of the mass on each side of the edge, then? No. On the left there's about one point one three kilograms. On the right, one point five four. A small mass far out holds a larger one close in."
+],
+[
+"f01",
+"Some floors fight against straight slices. And it can be the simplest floor there is, a disc. A dome stands on it. Its height is four, minus x squared, minus y squared. How much does it hold?"
+],
+[
+"f02",
+"Straight slices first. They enter and leave at minus and plus the root of four, minus x squared. The face comes out as four thirds of that root, cubed. We could go on, by turning the root into an angle. But that's hard work, for such a plain shape."
+],
+[
+"f03",
+"The dome doesn't care about east and north. x squared plus y squared is the distance from the centre, squared. Call that distance r. So the height is four, minus r squared. All the way round a circle, it's the same."
+],
+[
+"f04",
+"So we cut the floor to suit the dome. Circles, at equal steps of r. And rays, at equal steps of the angle theta, in radians. In between lie the tiles."
+],
+[
+"f05",
+"We let theta make one full turn, so every place is counted once. Only the centre has many names, one for each direction. But it's a single point, and a point has no area."
+],
+[
+"f06",
+"Beside it, we draw r and theta on two straight axes. There the grid is plain. A tile is a little rectangle, d r, times d theta. Can we use that for the disc, too?"
+],
+[
+"f07",
+"We test it on something we know. A bare disc, with a radius of three. The little rectangles add up to three, times two pi. That's about eighteen point eight. But the disc has nine pi, about twenty-eight point three. Something's missing."
+],
+[
+"f08",
+"Take two tiles with the same two steps. A tenth in r, and a tenth of a radian. One begins close to the centre, at zero point one. The other, out at two. In the plain grid, they're equal. Now pull them out of the disc. A sliver, and a wide piece."
+],
+[
+"f09",
+"Measure the wide one. Its short side is a tenth. Its long side is an arc, the turn times the radius. Two, times a tenth, that's zero point two. So its area is about zero point zero two."
+],
+[
+"f10",
+"And exactly? It's a large slice of pie, minus a smaller one. A slice has half the radius squared, times the angle. So we get half of, two point one squared minus two squared, times a tenth. Zero point zero two zero five."
+],
+[
+"f11",
+"Now the same with letters. The larger radius squared, minus the smaller one squared, leaves twice r times the step, plus the step squared. Take half of that. It's r plus half a step, times the step. And r plus half a step, is the radius in the middle of the tile."
+],
+[
+"f12",
+"So a tile is exactly its middle radius, times the two steps. Nothing is left over. And as the step in r shrinks, the middle radius becomes r. A round tile has the area, r, d r, d theta."
+],
+[
+"f13",
+"Back to the bare disc. We add up r, from zero to three. That's four and a half. Every direction brings the same, so we multiply by the whole turn, two pi. Nine pi. This time the disc is full."
+],
+[
+"f14",
+"And the dome. Four minus r squared, times r, is four r, minus r cubed. From zero to two, that gives eight, minus four. Times the whole turn, that's eight pi. About twenty-five point one. And no root anywhere."
+],
+[
+"f15",
+"Another way to check it. Cut the dome level instead. At height z, the disc has the radius squared, four minus z. So its area is pi, times four minus z. Added up from zero to four, that's eight pi again."
+],
+[
+"f16",
+"So why the r? The same turn moves a far point further than a near one. The outer tiles really are larger. And the r counts that."
+],
+[
+"f17",
+"The units say so, too. An angle isn't a length. So d r times d theta can't be an area. Only r times d theta is a length, the arc."
+],
+[
+"f18",
+"And a warning. If we'd tested a disc with radius two, the wrong sum would have given four pi. And its area is four pi. The wrong rule would have looked right. One lucky number proves nothing."
+],
+[
+"g01",
+"With round tiles, we can add anything over a wheel. Here are two. A disc, and a hoop. They weigh the same, one kilogram. They're the same size, one metre from the centre to the rim. We let go of both at once. Which one is down first?"
+],
+[
+"g02",
+"The disc. It takes about one point one seconds. The hoop needs one point two six. And it would lose every time. Why?"
+],
+[
+"g03",
+"What do we know? The slope is two metres long, and equally steep all the way. It brings them down by one metre. They start from rest. They're stiff, they roll without slipping, and nothing is lost on the way."
+],
+[
+"g04",
+"So both get the same work. Gravity pulls on one kilogram with about ten newtons, one metre down. That's ten joules. And all of it becomes motion."
+],
+[
+"g05",
+"One fact we take from physics. A moving mass holds half its mass, times its speed squared, in joules. Check it on our ball. Zero point four kilograms, at twenty metres a second. Eighty joules. That's what it cost to lift it twenty metres."
+],
+[
+"g06",
+"But a wheel doesn't have one speed. Every tile goes forward with the wheel, and round with it, both at once. May we count the two apart?"
+],
+[
+"g07",
+"Take two equal tiles, opposite each other. Their forward arrows are the same. Their turning arrows point opposite ways. What each tile really does is the two arrows put together."
+],
+[
+"g08",
+"Speed squared is this arrow, multiplied with itself. That gives forward squared, plus turning squared, plus a mixed part, twice forward times turning. For the second tile, the turning arrow is reversed. So its mixed part is the same with a minus. What one tile gains by it, the other loses."
+],
+[
+"g09",
+"The whole wheel is made of such pairs. So the energy of going forward, and the energy of turning, add up. Nothing else is left."
+],
+[
+"g10",
+"So hold the centre still, and let only the turning go on. A tile twice as far out runs round a circle twice as long, in the same time. That's twice the speed. And four times the energy."
+],
+[
+"g11",
+"So each tile counts with its distance squared, times its mass. Add that over the whole wheel. On the hoop, every distance is one. So the sum is one."
+],
+[
+"g12",
+"On the disc, one kilogram is spread over pi square metres. A thin ring of it is two pi r long, and d r wide. That's its area. Over pi, its mass is two r, d r."
+],
+[
+"g13",
+"Times the distance squared, that's two r cubed. From zero to one, it adds up to one half. So with the same mass, the disc resists turning only half as much."
+],
+[
+"g14",
+"This sum is called the moment of inertia. It says how hard it is to spin a thing up. And it asks how much mass there is, and even more, how far out it sits."
+],
+[
+"g15",
+"Back to the slope. Without slipping, the rim goes round as fast as the centre goes forward, as with our mark on the rolling wheel. So going forward costs half v squared. Turning costs the same again, times one for the hoop. For the disc, times a half."
+],
+[
+"g16",
+"Each has ten joules to spend. The hoop must put half of it into turning. The disc, only a third. The rest goes into getting forward."
+],
+[
+"g17",
+"So for the hoop, v squared is ten. At the bottom it does three point one six metres a second. For the disc, it's forty thirds. That's three point six five."
+],
+[
+"g18",
+"And the times? Halfway along the slope, a wheel has come down half as far. So it has half the energy. The energy grows in step with the way, called s. So v squared is a fixed number, capital C, times s."
+],
+[
+"g19",
+"Now take the rate over time, on both sides. On the left, two v, times the rate of v. On the right, C times v, for v is how fast the way grows. As soon as the wheel moves, v isn't zero, so we may cancel it. The speed grows at a fixed rate, half of C."
+],
+[
+"g20",
+"So the speed grows evenly, from zero. Then on average, it's half the last speed. Two metres, at about one point eight three metres a second. And two metres, at about one point five eight. There are our two times."
+],
+[
+"g21",
+"Would a heavier hoop win? No. With twice the mass, it has twice the energy to spend, and twice the bill to pay. The mass cancels."
+],
+[
+"g22",
+"And a bigger one? Its rim still goes round as fast as the centre goes forward. So its bill is the same. Only one thing is left, how the mass is spread between the centre and the rim. The further out, the more goes into turning."
+],
+[
+"h01",
+"A square and a disc are still waiting in the corner. The bell's area, multiplied by itself, looked like the area of a disc. And now we own a tool that brings an r along by itself."
+],
+[
+"h02",
+"Here's the bell again, e to the minus x squared. We want its whole area, exactly. We call it capital A. To be careful, we take the stretch from minus c to c first. Later we let c grow."
+],
+[
+"h03",
+"Now set up a second bell, at a right angle to the first. One runs along x, the other along y. And over every place on the floor, we put a post. Its height is one bell's height there, times the other's."
+],
+[
+"h04",
+"Multiply two powers of e, and the exponents add. So the height is e to the minus, x squared plus y squared. But that's the distance squared. The height depends on nothing but the distance. So the posts close up into a hill, and it's perfectly round. Here the circle comes in."
+],
+[
+"h05",
+"One hill, and we'll measure it in two ways. First, with straight slices. Put the glass wall in the middle, where x is zero. The first bell is one high there. So the face is the second bell itself, from minus c to c."
+],
+[
+"h06",
+"Now the wall glides out. On it, x is frozen, so the first factor is a fixed number, smaller than one. The face is the same bell, only lower. Its area is the bell's area, times e to the minus x squared."
+],
+[
+"h07",
+"Each face drops its dot. And the dots draw the bell once more, stretched upwards by the bell's area. So what does it all add up to? The bell's area, times the bell's area. The volume is the area, squared."
+],
+[
+"h08",
+"The second way, with round tiles. The height is e to the minus r squared, and every tile brings its r. That's the factor we were missing on the flat curve. For the slope of e to the minus r squared, is minus two r, times the same again. So with the r beside it, we can undo it."
+],
+[
+"h09",
+"From the centre out to the radius c, that gives half of, one minus e to the minus c squared. Then the whole turn, two pi. So the volume is pi, times one minus e to the minus c squared. And as c grows, that last part dies away. It heads for pi."
+],
+[
+"h10",
+"But wait. The slices stood on a square floor. The rings stood on a disc. Those are two different floors."
+],
+[
+"h11",
+"So we trap the square. It holds the disc with radius c. And it lies inside the disc that runs through its corners. That one has the radius c, times the root of two. The hill is above zero everywhere, so the larger floor always holds more."
+],
+[
+"h12",
+"When c is two, the small disc holds three point zero eight four. The square, three point one one two. The large disc, three point one four one. When c is three, all three agree, down to a thousandth."
+],
+[
+"h13",
+"Both discs head for pi. And the square is caught between them. So it has to go there, too."
+],
+[
+"h14",
+"So the whole area times itself, is pi. And the area is positive. So the area under the bell is the root of pi. About one point seven seven two."
+],
+[
+"h15",
+"The hill sinks back into the curve. The square and the disc leave their corner. The square has the bell's area as its side. The disc has the radius one. They hold the same, and now we know why."
+],
+[
+"h16",
+"It was never chance. Multiplying two bells adds the squares of x and y. So the slices give area times area. And the sum of the squares is a distance, so the rings give pi. One hill, one volume."
+],
+[
+"h17",
+"We met another bell, when we asked how chance spreads. Its area we knew only from strips, about two point five zero seven. It's this one, pulled wider by the root of two. So its area is the root of two, times the root of pi. The root of two pi. Two point five zero seven."
+],
+[
+"h18",
+"Chances have to add up to one. So that bell is divided by its whole area. That's why a pi stands in formulas about chance, with no circle in sight."
+],
+[
+"h19",
+"So did we find the missing formula after all? No. We know the whole area, and not the area up to a place. Between minus one and one, there's about eighty-four point three per cent of it. That number still comes from strips."
+],
+[
+"h20",
+"And our excavator? A real hill comes without a rule. So people put a grid on the map, measure a height for each tile, and add up posts. That's where we began."
+],
+[
+"h21",
+"But one thing carried us through the bell. The little r. And we only found it, because we took one kind of tile, and measured it."
+],
+[
+"h22",
+"Now bend the grid in some other way. Every tile has another size, and another shape. Must we measure again, for each new grid?"
+]
+]

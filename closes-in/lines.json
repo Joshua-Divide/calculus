@@ -1,0 +1,718 @@
+[
+[
+"a01",
+"Two tables, side by side. On the left, nine point five, nine point nine five, nine point nine nine five. On the right, zero, zero, zero."
+],
+[
+"a02",
+"The left one is our ball. As the gap h shrinks, its speed closes in on ten. The right one is the wild wave, the sine of pi over h. And that one lied."
+],
+[
+"a03",
+"We slip in one more row. h is zero point three. Out comes about minus zero point eight seven. So between the rows, the wave had been swinging all along."
+],
+[
+"a04",
+"More rows wouldn't have saved us. A table only holds gaps that we picked ourselves. So a promise about closing in has to speak of all the gaps at once."
+],
+[
+"a05",
+"So let's not do the picking ourselves. Let a doubter do it, one who believes nothing. And first, our claim about the ball. As h goes to zero, ten minus five h goes to ten."
+],
+[
+"a06",
+"At h equals zero, there's no average speed. So that one place stays out of the game. We only talk about its neighbours."
+],
+[
+"a07",
+"The doubter lays a level band round the height ten. Half a unit up, half a unit down. Near ten, that means, in here."
+],
+[
+"a08",
+"We answer with a band too. Ours stands upright, round the gap zero. And this is the rule. As long as h stays in our band, the line has to stay in theirs."
+],
+[
+"a09",
+"We try one unit to each side. The line sticks out, above and below. Lost. We try zero point one. Now it stays in. This round is ours."
+],
+[
+"a10",
+"The doubter comes back. Zero point zero five, this time. Our old band fails. But zero point zero one holds. And the next band will be thinner still. So one good answer proves nothing."
+],
+[
+"a11",
+"Then let's answer all of them at once. We know this line. It misses ten by five times what h misses zero."
+],
+[
+"a12",
+"Whatever half-height is asked for, we take a fifth of it as our half-width. Five times a fifth is the whole. So the line can't get out. That wins every round, even those that nobody has played yet."
+],
+[
+"a13",
+"Now the wild wave. The claim says, its limit is zero. The doubter asks for half a unit. We try zero point one. The wave shoots out, up to one. We try zero point zero one. Out again."
+],
+[
+"a14",
+"Could a thinner band do it? No. However near to zero we start, the wave still has endless whole turns ahead of it. And every one of them goes up to one."
+],
+[
+"a15",
+"So there's no answer. The claim is broken. That's the difference between our two tables. One claim can meet every demand. The other fails at a single one."
+],
+[
+"a16",
+"Let's write the promise down. The half-height that's asked for is called epsilon. The half-width that we answer is called delta."
+],
+[
+"a17",
+"It's the small delta, by itself. The triangle in front of a letter meant a change. This one is a distance."
+],
+[
+"a18",
+"Now the promise. For every epsilon above zero, there is a delta above zero. And if h is within delta of zero, but not zero itself, then the speed is within epsilon of ten."
+],
+[
+"a19",
+"In signs, the first half says, the distance from h to zero is less than delta, and more than zero. The second half says, the distance from the speed to ten is less than epsilon."
+],
+[
+"a20",
+"For the ball, our answer was, delta is epsilon over five."
+],
+[
+"a21",
+"Couldn't we choose delta first? Try it. Zero point one, once and for all. The next thinner band breaks it. Delta is an answer. So it comes second, and it may depend on epsilon."
+],
+[
+"a22",
+"None of this needs a ball. Call the input x, the place a, the height L, and the rule f. They drop into the same slots."
+],
+[
+"a23",
+"That's what the word limit means, exactly. It only needs inputs that the rule accepts, as near to the place as we like. Without them, there would be nothing to test."
+],
+[
+"a24",
+"Close has no size of its own. So the one who doubts sets the size. And whoever makes the claim has to meet every size. That covers all the rows of all the tables."
+],
+[
+"a25",
+"Workshops make the same bargain. A drawing says, accurate to a tenth of a millimetre. One side names the error it accepts. The other finds out how carefully to cut."
+],
+[
+"b01",
+"For the ball, a fifth won every round. Where did that come from? Take a fresh line. Three x plus one. As x goes to two, it should go to seven."
+],
+[
+"b02",
+"The obvious answer first. As wide as we're asked. Say, epsilon is zero point three, and so is delta. Then x may stand at two point two. And the line stands at seven point six. That's twice as far off as allowed."
+],
+[
+"b03",
+"So go backwards. Start where the line crosses the edges of their band. Drop straight down. The marks stand a tenth to the left of two, and a tenth to the right."
+],
+[
+"b04",
+"Now close the blue band. The marks close with it. And our half-width is always a third of theirs."
+],
+[
+"b05",
+"Why a third? Ask how far the output is from seven. Three x plus one, minus seven. That's three x minus six. Both have a three in them, so it steps out in front. Three, times x minus two."
+],
+[
+"b06",
+"And x minus two is how far off the input is. So the output is three times as far off. The line stretches every distance, by its slope."
+],
+[
+"b07",
+"Now the proof, in its own order. Take any epsilon above zero. We don't know which one, and that's the point. Answer with a third of it."
+],
+[
+"b08",
+"Let x be closer to two than a third of epsilon. The line makes that three times as long. So the output is closer to seven than epsilon. Promise kept."
+],
+[
+"b09",
+"No round is left out. Epsilon was never a particular number, so nobody can come with one that we forgot."
+],
+[
+"b10",
+"Is a third the only right answer? No. A tenth of epsilon works too. That band lies inside the good one. We need an answer that does the job, not the widest one."
+],
+[
+"b11",
+"And the ball's line had the slope minus five. The minus only makes it fall. A distance has no sign. So every distance grew five times, and our answer was a fifth."
+],
+[
+"c01",
+"One thing is still open. We said that the wild wave has no limit at all. But with our promise, we've only broken the claim zero. What about all the other heights?"
+],
+[
+"c02",
+"First, an easier case. The parking fee, two up to one hour, and four after that. The doubter now keeps one band. Half a unit up, half a unit down. So it's one high. And we may lay it round any height we like."
+],
+[
+"c03",
+"Round two, everything after the hour is out. Round four, everything before it is out. In the middle, round three, both are out."
+],
+[
+"c04",
+"It can't work. The two pieces are two apart, and the band is only one high. And our upright band can be as thin as it likes. It always holds moments from both sides of the hour. So there's no limit here."
+],
+[
+"c05",
+"Now take the same band to the wild wave. In every upright band beside zero, the wave touches one, and it touches minus one. Again, two apart. So no height at all can hold both. Now it's proved. The wave has no limit there."
+],
+[
+"c06",
+"And see how little it took. The promise says, for every epsilon. So one epsilon without an answer is enough to break it."
+],
+[
+"c07",
+"Now the other worry. Could a curve have two limits at one place? One claim says two. A rival says three. And both keep their promise."
+],
+[
+"c08",
+"The doubter asks both for a third of a unit. Now there's daylight between the two bands. Each claim answers with an upright band of its own. Take the narrower one. In there, both promises hold."
+],
+[
+"c09",
+"But one input gives one dot. And that dot would have to stand in both level bands at once. It can't. So there are never two limits."
+],
+[
+"c10",
+"So a rival who says nine point nine nine nine nine nine, instead of ten, can't be right about the ball. It's close to ten. But it's some distance away. And a third of that distance is an epsilon too."
+],
+[
+"c11",
+"In the end, the speeds stay in the band round ten. So they're outside the rival's. The ten isn't nearly right. It's exact."
+],
+[
+"d01",
+"For a line, one number answered every demand. Its slope. But a bent curve has no single slope. Take x squared. As x goes to three, it should go to nine."
+],
+[
+"d02",
+"Epsilon is a tenth. From the edges of the band, we drop down again. The left mark is about zero point zero one six seven away from three. The right one, zero point zero one six six."
+],
+[
+"d03",
+"Not equal. To the right, the curve gets steeper, so it reaches the edge a little sooner. The nearer mark has to decide."
+],
+[
+"d04",
+"But that's one demand. For all of them, ask again how far the output is off. x squared, minus nine. That's a difference of two squares. So it splits. x plus three, times x minus three."
+],
+[
+"d05",
+"x minus three is the distance that we control. x plus three is the stretch. And now the stretch runs. At three, it's six. At four, it's seven. At a hundred, it's a hundred and three."
+],
+[
+"d06",
+"Then why not divide epsilon by x plus three? Because we have to answer before x is chosen. One delta has to serve every x in the band."
+],
+[
+"d07",
+"So we put up a fence. x has to stay within one of three. That's between two and four. In there, x plus three stays under seven. The stretch has a ceiling."
+],
+[
+"d08",
+"So the output is off by less than seven times our distance. Then a seventh of epsilon is enough. For a tenth, that's a little over zero point zero one four two. It fits inside both marks."
+],
+[
+"d09",
+"Does a seventh always do? Try a huge demand. Epsilon is fourteen. A seventh of that is two. So x may stand at four point nine. Its square is twenty-four point zero one. That's off by more than fifteen. Lost."
+],
+[
+"d10",
+"What went wrong? Four point nine is outside our fence. Out there, the stretch is more than seven. So we need both. Our answer is the smaller of the two, one, and a seventh of epsilon."
+],
+[
+"d11",
+"Now it holds for every epsilon. Inside the fence, the stretch is under seven. And our distance is under a seventh of epsilon. Multiply them, and we're under epsilon."
+],
+[
+"d12",
+"And why a fence at one? No special reason. Put it at two, and the stretch stays under eight. That gives another answer, and it's as good as this one."
+],
+[
+"d13",
+"The place does matter, though. At a hundred, the curve stretches about two hundred times. For the same tenth, we'd need a band of only about zero point zero zero zero five."
+],
+[
+"e01",
+"Do we have to work like this for every formula? We had a shortcut. The limit of a sum is the sum of the limits. But we took that from a picture. Does it keep the promise?"
+],
+[
+"e02",
+"Take two rules, near the place two. Three x plus one goes to seven. x squared goes to four. Both keep their promise. So the sum should go to eleven."
+],
+[
+"e03",
+"The doubter asks for zero point two. That's a bar. Above it wait two errors, one from each rule. They're arrows, for an error can go either way."
+],
+[
+"e04",
+"First try. Each rule may use the whole bar. At two point zero three nine, the first one is off by zero point one one seven. The second, by about zero point one five eight. Each of them fits. But end to end, they don't."
+],
+[
+"e05",
+"So cut the bar in half. Each rule gets a tenth, as its own demand. And we may ask that. Each of them promised to meet every epsilon. So it has to meet this one."
+],
+[
+"e06",
+"The line answers with a third of a tenth. x squared gets a fence again, one to each side of two. There, its stretch, x plus two, stays under five. So it answers with a fifth of a tenth, and that's zero point zero two."
+],
+[
+"e07",
+"Two answers. But x can only stand in one place. So lay the two bands over each other, and take the narrower one. In there, both promises hold together."
+],
+[
+"e08",
+"Now x slides through. The arrows shrink, grow, and turn round. Each stays under half of the bar. So end to end, they never get out."
+],
+[
+"e09",
+"And if the errors pull against each other? Take thirteen minus three x, for the first rule. It goes to seven too. Now its arrow turns the other way, and the two fold back on each other. The sum is even less wrong."
+],
+[
+"e10",
+"A detour is never shorter. So the worst case is that both pull the same way. And that one, we've covered."
+],
+[
+"e11",
+"Nothing here was special to these two rules. Take any epsilon, ask each part for half, and answer with the smaller delta. The sum rule isn't only a picture any more. It's proved."
+],
+[
+"e12",
+"Products work the same way. There, epsilon is shared out between the two strips and the corner. For a quotient, we first fence the bottom away from zero. The details, we leave there."
+],
+[
+"f01",
+"Our promise needs a height, L. Now look at one over x squared, near zero. Which height would you name?"
+],
+[
+"f02",
+"Lay a band round fifty. The curve runs up through it, and leaves. Round two hundred. The same. Round a thousand. The same."
+],
+[
+"f03",
+"The reason is in the fraction. It asks, how many pieces of the size x squared fit into one? The smaller the piece, the more of them fit. And we can make it as small as we like."
+],
+[
+"f04",
+"So change the question. Not, does it stay near a height. But, does it get past every bar? Here's a bar at a hundred. Closer to zero than a tenth, the curve is above it."
+],
+[
+"f05",
+"Put the bar at ten thousand. Closer than a hundredth, and it's beaten too. Whichever bar we name, coming close enough beats it."
+],
+[
+"f06",
+"We say, the limit is infinity. But that's not a number the curve gets near to. In the strict sense, there's no limit here. The sentence tells us how it fails. Upwards, past every bar."
+],
+[
+"f07",
+"One over x has a wall at zero too. From the right, it passes every bar. From the left, it falls below every bar. The two sides run opposite ways. So here, we can't even say infinity, for both."
+],
+[
+"f08",
+"With x squared below, the sign was always plus. Without the square, the side decides. So the sign has to be looked up each time."
+],
+[
+"f09",
+"Try x plus one, over x minus two, near two. The top heads for three. The bottom heads for zero. That's what makes a curve run off. The bottom dies, and the top doesn't."
+],
+[
+"f10",
+"At two point one, it's three point one over a tenth. Thirty-one. At one point nine, it's two point nine over minus a tenth. Minus twenty-nine. Up on the right, down on the left."
+],
+[
+"f11",
+"We've called this a wall. The usual name is asymptote. A line that a curve runs along, as it runs away. This one is upright, so it's a vertical asymptote."
+],
+[
+"g01",
+"So far, the output ran away. Now let the input do it. Here's two x, over x plus one. We let x grow, past every bound. It never arrives anywhere. Does the height settle?"
+],
+[
+"g02",
+"At nine, it's one point eight. At ninety-nine, one point nine eight. At nine hundred and ninety-nine, one point nine nine eight."
+],
+[
+"g03",
+"The top grows without end. So does the bottom. And still, the output calms down. From far away, the curve seems to lie on the line at two. Does it?"
+],
+[
+"g04",
+"Don't look. Measure. The gap is two, minus our fraction. Write the two over the same bottom. Then nearly everything cancels, and what's left is two, over x plus one."
+],
+[
+"g05",
+"Zero point two. Zero point zero two. Zero point zero zero two. A fixed amount, shared among more and more. So the gap goes to zero. But it never is zero. The curve isn't on the line, it settles on it."
+],
+[
+"g06",
+"We can see that in the formula, too. Divide the top and the bottom by x. It isn't zero, so the value stays. Now it's two, over one plus one over x. That last piece fades. And two over one is left."
+],
+[
+"g07",
+"So the limit, as x goes to infinity, is two. And the line at two is an asymptote as well. A level one."
+],
+[
+"g08",
+"Is that a line the curve never touches? No. What counts is that the gap goes to zero. We'll soon meet a curve that crosses its line again and again."
+],
+[
+"g09",
+"And if we go the other way, to the left? The curve may settle somewhere else. Take x, over the root of x squared plus one."
+],
+[
+"g10",
+"We take x squared out of the root. A root turns it back into a length, and that's never below zero. So what comes out isn't x, but the size of x. Inside stays one, plus one over x squared."
+],
+[
+"g11",
+"That second root goes to one. For the number in it is a little above one, and its root lies even closer to one. So it stops counting."
+],
+[
+"g12",
+"What's left is x, over its own size. On the right, that's one. On the left, the top is negative and the bottom isn't. So it's minus one. One curve, and two level lines."
+],
+[
+"h01",
+"Endless over endless. That should be one, shouldn't it? Let two bars race. Three x squared, against x squared plus fifty x."
+],
+[
+"h02",
+"At ten, it's three hundred against six hundred. The ratio is a half. At a hundred, the ratio is two. At a thousand, it's about two point eight six. Not one. And still moving."
+],
+[
+"h03",
+"The bars get too long to compare. So measure both in pieces of x squared. Then the top stands still, at three. The bottom is one, plus fifty over x."
+],
+[
+"h04",
+"That extra part is five, then a half, then zero point zero five. Again a fixed amount, shared among more and more. It fades. So the ratio heads for three."
+],
+[
+"h05",
+"So the highest powers decide it. The lower ones are still growing. But measured against the highest, they shrink to nothing."
+],
+[
+"h06",
+"Next guess. Endless minus endless is zero. Take the root of x squared plus six x, and subtract x. At ten, about two point six five. At a hundred, two point nine five six. At a thousand, two point nine nine six. That looks like three."
+],
+[
+"h07",
+"But a table can lie. We need the reason. The root asks for the side of a square, and we know its area. x squared, plus six x."
+],
+[
+"h08",
+"So draw it. A square with the side x. The six x go on as two strips, each three wide. That's nearly a bigger square, with the side x plus three. Only a corner is missing. Three by three. Nine."
+],
+[
+"h09",
+"Now press our area into a true square. It's a bit smaller than the big one. Lay it into the corner. What stays uncovered is a thin L. And its area is that same nine."
+],
+[
+"h10",
+"Unroll the L, as we did before. It's a strip, and it's longer than two x, for it runs along two sides. When x grows, the strip gets longer. Its area stays nine. So it has to get thinner, down to nothing."
+],
+[
+"h11",
+"And that width is all that our root is short of x plus three. Take away the x, and it's all that we're short of three. So the limit is three."
+],
+[
+"h12",
+"Is there a rule, then, for endless over endless? No. x over x squared goes to zero. x squared over x runs past every bar. And ours gave three. It's as with zero over zero. The signs alone don't decide."
+],
+[
+"h13",
+"We've only raced powers here. What if one of them grows by doubling? That race has to wait."
+],
+[
+"i01",
+"Past every bar. Far enough out. These are pictures again. Our promise measures the distance to a place. But infinity isn't a place."
+],
+[
+"i02",
+"Try to lay a band round it. Where would the middle be? There is none. So the band loses one edge. Near a place meant, within a distance. Near infinity means, beyond a bar."
+],
+[
+"i03",
+"One over x squared, at zero. The demand is now a bar. Call its height B. And our answer is still a band. For ten thousand, a hundredth to each side."
+],
+[
+"i04",
+"And for any B above zero? One over the root of B. If x is closer to zero than that, but not zero itself, x squared is less than one over B. Turn both over, and the output is more than B."
+],
+[
+"i05",
+"And a bar at zero, or below? That's beaten anyway. Our output is always positive."
+],
+[
+"i06",
+"Now the other way round. Two x, over x plus one. The demand is a band again, a hundredth round two. And our answer is a post on the input line. The gap was two over x plus one. So beyond a hundred and ninety-nine, it's small enough."
+],
+[
+"i07",
+"Make the band ten times thinner, and the post moves out to one thousand nine hundred and ninety-nine. Every band gets its post."
+],
+[
+"i08",
+"Now put the three promises under each other. For every, there is. That never moves. Only the words for near are different."
+],
+[
+"i09",
+"So is a million near infinity? No single number is. It only ever means, beyond whichever bound you name."
+],
+[
+"j01",
+"Here's x squared, times the sine of pi over x. In it sits our wild wave, with no limit at zero. So the product rule is silent. It needs a limit from both parts. And still, look at the curve. It seems to calm down."
+],
+[
+"j02",
+"The wild part, we can't work out near zero. But we do know one thing. Whatever goes in, a sine stays between minus one and one. Could that be enough?"
+],
+[
+"j03",
+"First, a smaller question. One curve lies below another. Does it stay below, in the limit? Take the level line at zero, and x squared."
+],
+[
+"j04",
+"Beside zero, x squared is always strictly above. But send both walkers in. Both end at the height zero. So below has turned into equal."
+],
+[
+"j05",
+"Could the order even turn round? Say, the lower curve heads for two, and the upper one for one. Lay a band round each, a third of a unit up and down. Then they don't meet."
+],
+[
+"j06",
+"Close enough to the place, each dot has to sit in its own band. But then the lower curve's dot is above the other one's. And it was below, at every input nearby. Impossible."
+],
+[
+"j07",
+"So limits keep the order, in this sense. What's never above, never ends above. But strictly below may become equal."
+],
+[
+"j08",
+"Now the wild curve again. The sine stays between minus one and one. Multiply all of it by x squared. That's never negative, so the order holds. The curve stays between minus x squared, and x squared."
+],
+[
+"j09",
+"It's caught in a corridor. At a tenth, the corridor is zero point zero two wide. At a hundredth, zero point zero zero zero two. The curve still swings without end. But it has less and less room."
+],
+[
+"j10",
+"The doubter lays any band round zero. Both edges of the corridor go to zero. So close enough, both are in the band. And what lies between them can't be outside. The limit is zero."
+],
+[
+"j11",
+"This is called squeezing. And the wild part, we never had to work out."
+],
+[
+"j12",
+"What if the two edges settle on different heights? Then the curve stays between them. But it may swing in there for ever, like our wild wave between one and minus one. The edges have to share one limit."
+],
+[
+"j13",
+"The same trap works far out. Sine of x, over x. The top stays between minus one and one. So the whole lies between minus one over the size of x, and one over the size of x."
+],
+[
+"j14",
+"Both edges go to zero. So the curve settles on the line at zero. And look, it crosses that line at every zero of the sine. Again and again, for ever. It's still an asymptote."
+],
+[
+"k01",
+"All this time, the limit never looked at the place itself. But for most curves, the value there is what the neighbours say. That has no name yet."
+],
+[
+"k02",
+"First try. A curve is unbroken if we can draw it without lifting the pen. Then what about one over x? At zero, the pen has to be lifted. But everywhere the curve has a value, nothing is wrong with it."
+],
+[
+"k03",
+"The pen judges a whole curve at once. We want a test for one place."
+],
+[
+"k04",
+"So here's a gate, at one. And three curves. x plus one. The same line, with a hole at the gate. And the hole again, with a loose dot three above it."
+],
+[
+"k05",
+"The gate asks three things. Is there a dot? Do the walkers from both sides head for one height? And is the dot at that height?"
+],
+[
+"k06",
+"The first curve passes. The second fails at the first question. No dot. The third has a dot, and its walkers agree. But they head for two, and the dot is at five. The gate stays shut."
+],
+[
+"k07",
+"Slide the loose dot down. Four. Three. Two point one. Still shut. For a thin enough band round two point one leaves out two. Then all the near neighbours are outside."
+],
+[
+"k08",
+"At two, the dot closes the ring. And the gate opens."
+],
+[
+"k09",
+"In the promise, one thing changes. The height L is now the value itself, f of a. And the place doesn't have to be left out any more. There, the error is zero."
+],
+[
+"k10",
+"A function like that is called continuous, at a. The neighbours tell you the value. If the input changes a little, so does the output."
+],
+[
+"k11",
+"At the end of a domain, there are neighbours on one side only. Then only that side is asked."
+],
+[
+"k12",
+"We kept saying that the ball never jumps. This is what we meant. At moments near one second, its height is near fifteen metres. As near as you ask."
+],
+[
+"l01",
+"One loose dot has closed a hole. Can one dot mend every break? Here are four broken curves, all from before. And one dot to try."
+],
+[
+"l02",
+"The missing point. Both sides head for two. The dot goes to two. And it's whole."
+],
+[
+"l03",
+"The jump. At two, the dot suits the left side. At four, the right side. At three, neither. It stays broken."
+],
+[
+"l04",
+"The runaway. We put the dot at a hundred. At ten thousand. On the right, the curve climbs past it each time. On the left, it drops away. No height will do."
+],
+[
+"l05",
+"And the endless swing. Anywhere between minus one and one, the curve rushes past the dot, and never stays with it. Higher or lower, it doesn't even get there."
+],
+[
+"l06",
+"One mended, three not. Why? The dot can only stand where the neighbours already agree. So a two-sided limit has to be there first. The missing point has one. The other three each fail to have one, in their own way."
+],
+[
+"l07",
+"So is one over x broken? At zero, it has no value at all. That's why many books call it continuous wherever it's defined. Both ways of speaking agree on what matters. No value at zero can join its two sides."
+],
+[
+"m01",
+"A curve has endlessly many places. We can't put a gate at each of them. Could the formula itself tell us?"
+],
+[
+"m02",
+"Two rules are surely unbroken. A fixed number never changes, so its error is zero. And in the rule x itself, the output is off by as much as the input. So delta is epsilon."
+],
+[
+"m03",
+"Now we feed them into boxes. x and x go into times. Then plus one. Out comes x squared, plus one. And the curve grows without a break."
+],
+[
+"m04",
+"Why without a break? Because of the limit rules. Each part heads for its own value. So the whole heads for the whole's own value. And that's what the gate asks for."
+],
+[
+"m05",
+"So everything made with plus and times is unbroken. Every polynomial, at every place."
+],
+[
+"m06",
+"Then a box that divides. x squared minus four, over x minus two. The rule for quotients holds, as long as the bottom isn't heading for zero. At two, it is. There, a hole opens."
+],
+[
+"m07",
+"And one box can feed the next. x squared plus one, and then the root. Let the input wobble, from three to three point zero one. The middle goes from ten to about ten point zero six. The output, from about three point one six two to three point one seven two."
+],
+[
+"m08",
+"So a small wobble stays small, through both. The second box names how near the middle has to be. The first box can meet any demand. So near inputs give near middles, and near middles give near outputs."
+],
+[
+"m09",
+"That the root, the sine and the cosine are unbroken themselves, we read from their pictures. We don't prove it here."
+],
+[
+"m10",
+"And here's the reward. What's the limit of this root, as x goes to three? The formula is unbroken there. So the limit is the value. Put three in. The root of ten."
+],
+[
+"m11",
+"So was a limit only ever putting the number in? Where a formula is unbroken, yes. But try it with the ball. Ten h minus five h squared, over h. Put in zero, and the bottom is zero. The box refuses."
+],
+[
+"m12",
+"A rate at one instant asks about the very place where its formula has no value. That's why we needed limits at all."
+],
+[
+"n01",
+"x cubed, plus x, equals one. Which x does that? It won't split into factors that we can see. So before we start hunting, is there anything to hunt?"
+],
+[
+"n02",
+"Bring everything to one side. x cubed, plus x, minus one. Now we want zero. At x equals zero, it's minus one. At one, it's one. One dot below the line, one above. The curve between them stays hidden."
+],
+[
+"n03",
+"Made with plus and times, so it's unbroken. Does it have to cross? Let's trap the crossing. Cut the box in half. At a half, the output is minus zero point three seven five. Below. So the change from below to above lies in the right half. We keep that."
+],
+[
+"n04",
+"At zero point seven five, it's about zero point one seven. Above. Keep the left half. At zero point six two five, about minus zero point one three. Below. Keep the right."
+],
+[
+"n05",
+"Every box has one end below, and one above. And each is half as wide as the last. After ten cuts, it's narrower than a thousandth. The boxes close in on one place, about zero point six eight two three. And if an end ever hits zero exactly, we're done."
+],
+[
+"n06",
+"But what's the output, at that place? We never landed on it. Suppose it's above zero."
+],
+[
+"n07",
+"The curve is unbroken. So lay a band round that dot, thin enough to stay above zero. Then all the near neighbours are above zero too. But the boxes get as small as we like. So a whole box fits in among them. And one of its ends is below zero. Impossible."
+],
+[
+"n08",
+"Suppose it's below zero. Then the end that's above makes the same trouble. So only zero is left. The solution exists. And we know it to within a thousandth."
+],
+[
+"n09",
+"That took two assumptions. Break the first one. Let the curve jump. The parking fee, minus three, goes from minus one to one. Cut and cut. The boxes close in on one hour. And there's no zero. Only the jump."
+],
+[
+"n10",
+"Break the second. Take a line with nothing on it but fractions. x squared, minus two, is minus one at one, and two at two. But no fraction has the square two. So the output is never zero. The boxes close in on a hole."
+],
+[
+"n11",
+"So a line without holes is what we need. And that's what we mean by the number line. It's taken as given. There, the cuts always close in on a real place. And being unbroken, the curve has to be zero there."
+],
+[
+"n12",
+"And nothing here is special about zero. Choose any height between the two ends, and subtract it. Then it's the same question again. So, on the way from one height to another, an unbroken curve takes every height between."
+],
+[
+"n13",
+"Is there only one such place? That wasn't promised. A curve may cross, come back, and cross again. We know of at least one."
+],
+[
+"n14",
+"Computers find zeros like this. Cut, look, keep one half. And at every moment, they know how wrong they can still be. At most, the width of the box."
+],
+[
+"n15",
+"The promise has its limits, too. It says that a delta is there. It doesn't say that it's easy to find."
+],
+[
+"n16",
+"But the ball's ten now stands on a promise. At one second, its speed is ten, and no doubter can shake that."
+],
+[
+"n17",
+"That was one moment. What about one point one seconds? And every other? Do we have to play the whole game again, each time?"
+]
+]

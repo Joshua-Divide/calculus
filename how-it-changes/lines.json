@@ -1,0 +1,770 @@
+[
+[
+"a01",
+"An arrow turned. We knew where it started, and a rule for how it changes. That was enough to fix every moment of it."
+],
+[
+"a02",
+"Now throw a ball straight up, at twenty metres a second. In empty space, it turns back at twenty metres. In air, the same throw turns back at about twelve."
+],
+[
+"a03",
+"Nobody hands us the new height rule. All we know is how the air changes the velocity. Is that enough to find the whole flight?"
+],
+[
+"a04",
+"In empty space, one fact gave us everything. Gravity takes ten metres a second from the velocity, in every second. Up counts as plus."
+],
+[
+"a05",
+"Air works against the motion. We choose the simplest air there is. For each metre a second of velocity, it takes away half a metre a second, in every second."
+],
+[
+"a06",
+"For a real ball, that pull grows faster than the velocity does. So this is a choice. We take the tidy air, because we can follow it right to the end."
+],
+[
+"a07",
+"Going up at twenty, gravity says minus ten, and the air says another minus ten. At the top, the ball stands still for an instant. No motion, no pull from the air. Only gravity."
+],
+[
+"a08",
+"Falling at ten, the velocity is minus ten. Gravity still says minus ten. But the air now pushes up, by five. It holds the ball back."
+],
+[
+"a09",
+"One line covers all three. The change of the velocity, v prime, is minus ten, minus half of v. When v is below zero, minus half of it is plus. The air turns round by itself."
+],
+[
+"a10",
+"Read it slowly. The rule gives the change, if we know the velocity. And the velocity is the very thing we don't know."
+],
+[
+"a11",
+"So what are we looking for? Put an old equation beside it. x plus three is five. Its unknown is one number, and two fits."
+],
+[
+"a12",
+"Try a number in the new one. Velocity five, all the time. Then the line lies level, its slope is zero. But the rule asks for minus twelve and a half. The two disagree."
+],
+[
+"a13",
+"Only one number would pass, minus twenty. There, gravity and air cancel. But our ball starts at plus twenty. So one number won't do. What's missing here is a whole curve. A velocity for every moment."
+],
+[
+"a14",
+"So we try on curves. The old one, from empty space. At the start, its slope is minus ten, and the rule asks for minus twenty. At one second, minus ten against minus fifteen. At two seconds, they meet. And then they part again."
+],
+[
+"a15",
+"Meeting at one moment isn't enough. Is there any curve that agrees everywhere? Take a smaller rule. The slope is half the height. y prime is half of y."
+],
+[
+"a16",
+"Try x squared. At two, its slope is four, and half its height is two. They agree at zero and at four, and nowhere else."
+],
+[
+"a17",
+"Now e, to the half x. Its slope is one half, times itself. A dot runs along it, and the two needles move as one, all the way."
+],
+[
+"a18",
+"An equation with a slope in it, whose unknown is a function, is called a differential equation. To test a curve, we take its slope, put the curve into the right side, and compare. They must agree at every place."
+],
+[
+"a19",
+"Couldn't we total the rate, as we did with speed? Then we need the rate at each moment. Here the unknown sits inside its own rate. To know the change, we'd need the answer first."
+],
+[
+"b01",
+"So e to the half x passes. But three times that passes too. A question with two right answers hasn't been asked to the end."
+],
+[
+"b02",
+"Say we want the curve that starts at height two. Our habit is, add a constant. So we lift the curve by one."
+],
+[
+"b03",
+"It starts in the right place. But go to x equal to one. The height is now two point six five, so the rule asks for one point three two. And its slope is still zero point eight two. Lifting changed the heights, and not the slopes."
+],
+[
+"b04",
+"Set it down again, and stretch it to double. Now every height doubles, and every slope doubles with it. The needles stay together."
+],
+[
+"b05",
+"So any number, times e to the half x, obeys the rule. The number may be zero, or below zero. A whole fan of curves."
+],
+[
+"b06",
+"The pin picks one. At x equal to zero, the height is two. Only one curve of the fan goes through there. That pin is called the starting value."
+],
+[
+"b07",
+"Yet with areas, we did add a constant at the end. There, the rate didn't contain the unknown. Lifting the curve disturbed nothing. Here, the height feeds back into the slope."
+],
+[
+"b08",
+"How many pins do we need? Take the ball in empty space, and know only its acceleration, minus ten. It leaves the ground. But one ball starts at twenty, another at ten. Both obey."
+],
+[
+"b09",
+"So we also need the velocity at the start. Then one flight is left. Each slope we undo leaves one number open. For the equations here, the highest slope in them counts the pins."
+],
+[
+"b10",
+"That count is called the order. v prime is order one. h double prime is order two. Whether one pin always gives exactly one curve, we haven't shown. We'll come back to that."
+],
+[
+"c01",
+"We can test a curve. But for the ball, nobody gave us one. And for most rules like this, there is no neat formula at all. So can we see the answer without solving?"
+],
+[
+"c02",
+"At every place in this graph, we ask the rule one question. If the velocity were this much here, how would the curve lean?"
+],
+[
+"c03",
+"At velocity twenty, it says minus twenty. We lay down a short steep mark. At zero, minus ten. At minus twenty, zero, so the mark lies level. At minus thirty, plus five. It leans up."
+],
+[
+"c04",
+"The rule never asked for the time. So at the same velocity, the same mark, at every moment. Each one is copied along its whole level."
+],
+[
+"c05",
+"Now set a dot on the pin, and let the marks lead it. It falls steeply, crosses zero, bends, and creeps along beside minus twenty."
+],
+[
+"c06",
+"That's the story of the flight, with no formula. After the top, the ball falls faster and faster, but gains less and less. It looks as if it never falls faster than twenty. We'll check that."
+],
+[
+"c07",
+"Start at minus thirty instead. Then the ball falls too fast for the air, and it's slowed down, towards the same level. And our first curve can run backwards from its pin. It doesn't begin where we put the pin."
+],
+[
+"c08",
+"Such a picture is called a slope field. The equation gives one slope at each place. A solution is a curve that leans, everywhere it goes, as the marks there do."
+],
+[
+"c09",
+"Which way do we run along a mark? It has no arrowhead. It's only a slope. Forwards means that time goes on."
+],
+[
+"c10",
+"Now a rule that asks for both. The slope is x minus y. At zero, zero, it's level. At two, zero, the slope is two. At zero, two, it's minus two. So the marks change along a level, too."
+],
+[
+"c11",
+"At one, one, the mark is level. Has a dot come to rest there? Let it go. A moment later x is bigger, and the rule asks for a climb. It rises away. A level mark isn't a resting place."
+],
+[
+"c12",
+"And dots from above and from below all bend towards one straight line. y is x minus one. Why there?"
+],
+[
+"c13",
+"Measure a dot's height above that line. The dot climbs by x minus y. The line climbs by one. So the gap changes by x minus y, minus one. And that is the gap itself, with a minus. So it always shrinks."
+],
+[
+"d01",
+"A sketch gives a shape, and no digits. How fast is the ball after exactly one second?"
+],
+[
+"d02",
+"Let a walker do it. It reads the mark where it stands. It walks straight that way for one step. Then it reads again."
+],
+[
+"d03",
+"One step of a whole second. The mark says minus twenty, so from twenty we land at zero. With half steps, first down to ten. There the mark says minus fifteen. Half a second of that, and we land at two and a half."
+],
+[
+"d04",
+"Four steps give about three point four five. Ten, three point nine five. A hundred, four point two three. They climb, and settle near four point two six."
+],
+[
+"d05",
+"Go in on one step. The walker leaves along the tangent. The true curve bends away above it. At the end of the step, there's a thin gap. That gap grows like the step, times itself."
+],
+[
+"d06",
+"Now the next mark is read where the ball isn't. Does that old miss grow? Send two walkers, a little apart. The higher one is pulled down harder, by half the gap. So in a step of h seconds, the gap is multiplied by one, minus half of h."
+],
+[
+"d07",
+"With short steps, that's below one. So an old miss only shrinks. What counts is the new miss in each step. Halve the step, and each new miss is a quarter. But there are twice as many. Together, about half."
+],
+[
+"d08",
+"The list agrees. The misses are four point two six, one point seven six, zero point eight one, zero point three one. Twice the steps, about half the miss."
+],
+[
+"d09",
+"We've met this walk before. The year of interest, cut into ever smaller pieces, was a walker on the rule, slope equals height."
+],
+[
+"d10",
+"Now get greedy, with steps of five seconds. From twenty to minus eighty. Up to seventy. Down to minus a hundred and fifty-five. The true curve creeps quietly to minus twenty. A step that's too long overshoots, and each time it overshoots more."
+],
+[
+"d11",
+"The same factor says why. One minus half of five is minus one and a half. The gap changes its side, and it grows by half, each time."
+],
+[
+"d12",
+"Back to half steps, with a better walker. It sends a scout ahead, for a quarter of a second. From twenty, the scout gets to fifteen. The true curve is at about fifteen point three there. That's nearly the same place."
+],
+[
+"d13",
+"There the mark says minus seventeen and a half. The walker takes this slope for its whole step, from the start. It lands at eleven and a quarter."
+],
+[
+"d14",
+"Why is the middle so good? Its slope is too flat for the first half of the step, and too steep for the second. The two misses are laid on each other, and they nearly cancel. Only a sliver is left."
+],
+[
+"d15",
+"But the scout itself stands a little off. By about the step squared. Its slope is off by half of that, and that works for only one short step. So this miss goes like the step, three times over. That's tiny."
+],
+[
+"d16",
+"And again, the old misses shrink. So halve the step. Each new miss falls to an eighth, and there are twice as many. In total, a quarter is left. The plain walker had half."
+],
+[
+"d17",
+"Two steps with a scout give about four point four one. Ten give four point two six six. That's off by zero point zero zero five. It asked the rule twenty times. The plain walker, with twenty steps, is off by zero point one five."
+],
+[
+"d18",
+"So do smaller steps always help? No. Each step also rounds its number a little. With enough steps, the rounding adds up to more than we win."
+],
+[
+"e01",
+"The walker gives digits, for one pin at a time. For some rules, we can get the curve itself. Take this one. The slope is minus x, over y. It starts at zero, five, and we stay above zero, because we divide by y."
+],
+[
+"e02",
+"From the centre, draw a spoke to three, four. It climbs four for three across. The mark there falls three for four across. Keep that in mind."
+],
+[
+"e03",
+"Try to total the right side over x. There stands a y. And y is the unknown curve. How high is each strip? We can't say."
+],
+[
+"e04",
+"So send the y over to its own slope. Multiply both sides by y. Now, y times y prime, is minus x. The left holds only the curve. The right holds only x."
+],
+[
+"e05",
+"Have we seen y times y prime? When we took the slope of y squared, along the circle, it came out as two y, times y prime. So half of y squared has exactly the slope on our left."
+],
+[
+"e06",
+"Then we undo both sides. On the left, half of y squared. On the right, minus half of x squared. And one open number, C. It comes in here, at this very step."
+],
+[
+"e07",
+"At the pin, x is zero and y is five. So C is twelve and a half. Double everything, and bring the x over. x squared, plus y squared, is twenty-five."
+],
+[
+"e08",
+"It's a circle, and we take its upper half. The marks close up into it. And the spoke stands square on the mark, at every place. Four thirds, times minus three quarters, is minus one."
+],
+[
+"e09",
+"What if we forget the C, and add one at the end? Then at three, the height is five. The rule asks for minus three fifths. But the slope is still minus three quarters. So the C belongs where we undo, not at the end."
+],
+[
+"e10",
+"In many books this looks like a trick. Split d y and d x, and put an integral sign in front of each. What really happens? y prime, times d x, is the step d y. The ruler changes, from x to y. That's the stretched ruler we know. No fraction was torn."
+],
+[
+"e11",
+"One more thing can get lost. In our small rule, slope is half of y, we divide by y. The left becomes the slope of the log of y. So the log of the size of y, is half of x, plus C."
+],
+[
+"e12",
+"Undo the log. Then y is a number, times e to the half x. That's the fan. The number is e to the C, with a plus or a minus. So it's never zero."
+],
+[
+"e13",
+"But the level line, y is zero, obeys the rule too. Slope zero, half of zero. We lost it when we divided. So wherever we divide by a part in y, we check its zeros by hand."
+],
+[
+"e14",
+"When does this road work? When the rule is a part in x, times a part in y. Such a rule is called separable. x minus y is not. Move things as you like, one of them always takes the other along."
+],
+[
+"f01",
+"The rule, slope is half of y, was a toy. Put another number in it, and it describes cells in a dish, and the age of old wood."
+],
+[
+"f02",
+"A hundred cells. Every three hours, they double. Two hundred, four hundred, eight hundred. That's the count at a few moments. What happens in between, it doesn't say."
+],
+[
+"f03",
+"So we assume. There's room and food without end. Then every cell, on average, adds equally much at each moment. And there are so many that single ones don't matter. We may draw a smooth curve."
+],
+[
+"f04",
+"Twice the bar, twice the arrow. So arrow over bar is always the same number. We call it k. y prime is k times y. How big k is, the doubling will tell."
+],
+[
+"f05",
+"We separate. y prime over y is k. The left is the slope of the log of y. So the log climbs along a straight line. And equal steps up in the log, are equal factors in y."
+],
+[
+"f06",
+"It starts at a hundred. So y is a hundred, times e to the k t. After three hours, the factor must be two. So three k is the natural log of two. And k is about zero point two three one, for each hour."
+],
+[
+"f07",
+"Now guess. A thousand cells, zero point two three one an hour. After one hour, one thousand two hundred and thirty-one? No. About one thousand two hundred and sixty. The new cells were already growing within that hour."
+],
+[
+"f08",
+"So k is the rate at this moment. It isn't the percent after an hour."
+],
+[
+"f09",
+"Turn the arrow over. With k below zero, the same picture falls. Half, and half, and half, always in the same time. That time is called the half-life."
+],
+[
+"f10",
+"Living wood keeps taking in a kind of carbon that breaks up by itself. Once the tree is dead, no more comes in. Half of it is gone in about five thousand seven hundred and thirty years. If a quarter is left, that's two halvings. Eleven thousand four hundred and sixty years."
+],
+[
+"f11",
+"After ten halvings, a thousandth is left. Soon it's too little to measure. Does the wood ever hold none? The formula never gets to zero. The wood does, with its last atom. There, a smooth curve is no longer a good picture."
+],
+[
+"f12",
+"So here is why doubling times and half-lives exist at all. Growth over size is the slope of the log. If that never changes, the log goes evenly. And an even walk of the log, is an equal factor in equal time."
+],
+[
+"g01",
+"Now back to the ball. Minus ten, minus half of v. That's nearly the rule we've solved. Only the minus ten is in the way."
+],
+[
+"g02",
+"Does the velocity halve, every so often? From twenty to ten, to five? Halving never gets to zero. But the ball passes zero, and falls. So the velocity isn't what halves."
+],
+[
+"g03",
+"Look at the level, minus twenty. Pull minus one half out in front. In the bracket stands v plus twenty. That's how far v is above the level. The gap."
+],
+[
+"g04",
+"The level stands still. So when v changes, the gap changes by exactly as much. The gap's own slope is minus one half, times the gap. It's the gap that halves."
+],
+[
+"g05",
+"It starts at forty. So the gap is forty, times e to the minus half t. Put the level back, and there's the velocity. Minus twenty, plus forty times e to the minus half t."
+],
+[
+"g06",
+"After one second, that's about four point two six. The very number the walker crept up to. And the gap never gets to zero. So with this air, our ball never falls faster than twenty."
+],
+[
+"g07",
+"When is the top? There, v is zero. So the gap has shrunk from forty to twenty. That's one halving. Two, times the natural log of two. About one point three nine seconds."
+],
+[
+"g08",
+"Now the height. The area under the velocity, filled so far, is the way so far. It lifts the ball. Below the line, the area counts as minus, and the ball comes down."
+],
+[
+"g09",
+"Undo each part. Minus twenty becomes minus twenty t. And e to the minus half t, undone, gets divided by minus one half. So the height is minus twenty t, minus eighty times e to the minus half t, plus C."
+],
+[
+"g10",
+"At the start, the height is zero. So C must be eighty. Pull the eighty out, and we have the height rule nobody handed us. At the top, it gives about twelve point two seven metres."
+],
+[
+"g11",
+"And the landing? There, t stands inside and outside the exponent. No undoing sets it free. So we halve boxes. The height is above zero at three seconds, below zero at four. Halve, and halve again. About three point one nine seconds."
+],
+[
+"g12",
+"Up took one point three nine seconds, and down takes one point eight. On the way down, the air holds the ball back. It lands at eleven point nine metres a second. In empty space, it would have come back with twenty."
+],
+[
+"g13",
+"Now keep the picture, and change the labels. Tea at ninety degrees, in a room of twenty. Each minute, it loses heat in step with the gap to the room. The gap starts at seventy."
+],
+[
+"g14",
+"Say the rate is zero point one a minute. After five minutes, about sixty-two and a half degrees. After ten, about forty-six. A cold glass does the same from below. It creeps up to twenty."
+],
+[
+"g15",
+"So the pattern is, minus k, times y minus the level. The rate looks only at the gap. And measured from the level, it's the plain decay we know."
+],
+[
+"g16",
+"When is the tea at twenty? By this formula, never. But after an hour, it's within a fifth of a degree. And we assumed a room that never warms. By then, that's likely the bigger error."
+],
+[
+"h01",
+"We said, the flight. As if there were only one. But we only found one curve that passes. What if a second one leaves from the same pin?"
+],
+[
+"h02",
+"Take two curves in the ball's field. One starts at twenty, one at ten. Watch the gap between them. Gravity's minus ten is in both rules, so it drops out. The gap changes at minus one half, times the gap."
+],
+[
+"h03",
+"After four seconds, it's one point three five. To the eye, the curves run together. Go in, and there's still a gap. It shrinks by equal factors, so it never gets to zero."
+],
+[
+"h04",
+"Now watch the log of the gap. It walks down a straight line. In any stretch of time, it goes a certain way down, and no further. And zero isn't on this scale, however far down we go."
+],
+[
+"h05",
+"Run the time backwards, and the dot climbs, just as evenly. The gap was never zero before, either. So these two never met, and never left from one pin."
+],
+[
+"h06",
+"What did we use? Only this. At two heights, the slopes differ by at most some fixed multiple of the gap. For the ball, that multiple is one half. For another rule, call it L."
+],
+[
+"h07",
+"Then the gap changes by at most L times itself, up or down. Divide by the gap. The slope of its log stays between minus L and L. So in any finite time, the log goes only a finite way. Zero is out of reach."
+],
+[
+"h08",
+"So for such a rule, unbroken, and with one fixed multiple L in the frame, two different solutions never meet. Not later, and not earlier. One pin, at most one curve."
+],
+[
+"h09",
+"That there is a curve at all, for at least a short time, we take on trust. The proof lies below this course. For the ball, we don't need it. We have the formula."
+],
+[
+"h10",
+"Now a rule without that multiple. The slope is three, times y to the two thirds. Start at zero. Staying at zero obeys, slope zero, rule zero. But x cubed obeys as well."
+],
+[
+"h11",
+"Its slope is three x squared. And x cubed, to the power two thirds, is x squared. Times three, it's the same. Two curves from one pin. The dot could even wait for a while, and then go. This rule doesn't predict."
+],
+[
+"h12",
+"What goes wrong at zero? Compare the slope with the height. At a height of a millionth, the slope is three hundred times as big. At a billionth, three thousand times. It passes every bound. There's no fixed multiple L."
+],
+[
+"h13",
+"And one more surprise. The slope is y squared, starting at one. The solution is one, over one minus x. At zero point nine it's at ten. At zero point nine nine, a hundred. At one, there is nothing. One curve only, but it runs off in a finite time."
+],
+[
+"i01",
+"Often we don't need the whole curve. We ask, where does it settle? And if something gives it a knock, does it come back?"
+],
+[
+"i02",
+"For that, we build a new graph. Take one column of marks, and lay it on its side. Across, there's no time now, but the velocity itself. And up, the change the rule asks for."
+],
+[
+"i03",
+"For the ball, that's a straight line. It crosses zero at minus twenty. To the right of it, the change is below zero, so the velocity goes down, to the left. On the other side, it goes up."
+],
+[
+"i04",
+"From both sides, they come to minus twenty. There, the air holds up exactly as much as gravity pulls down. A level where the change is zero is called a resting level."
+],
+[
+"i05",
+"A second rule. The change is y, times one minus y. It's zero at zero, and zero at one. In between, it's a hill, one quarter high in the middle. Beyond one, it's below zero."
+],
+[
+"i06",
+"Two resting levels. Which one would you trust? Under the hill, dots go right. Beyond one, they go left. At one, they gather."
+],
+[
+"i07",
+"Now knock the dot at one. Push it to zero point nine. The rule says, plus zero point zero nine, and it comes back. Push it to one point one. Minus zero point one one. It comes back again."
+],
+[
+"i08",
+"And the dot at zero? Push it up, by the smallest bit, and it leaves for good. At rest doesn't mean safe. A ball on a hilltop is at rest, too. What the rule does right beside the level decides."
+],
+[
+"i09",
+"Let each dot draw its curve over time. The two levels are straight lines. And no other curve ever touches them. Staying at the level is one solution, and two solutions can't meet."
+],
+[
+"i10",
+"So a dot between two levels is locked in. The change can't switch its sign there, or it would have to pass zero, and there'd be another level. So it goes one way only. And it can't stop short, because there the rule still pushes."
+],
+[
+"j01",
+"One cell weighs about a billionth of a milligram. Let it double on, every three hours. After a hundred and thirty-three doublings, in the seventeenth day, its offspring would outweigh the Earth."
+],
+[
+"j02",
+"We solved the rule correctly. So the rule itself must be wrong. What did it forget? Room."
+],
+[
+"j03",
+"A dish has room for a thousand. We put in a hundred. While there's plenty of room, each adds zero point five an hour. We assume that this shrinks evenly as the dish fills, down to zero when it's full."
+],
+[
+"j04",
+"So the half gets a factor. One, minus y over a thousand. That's the share of the room still free. Half of y, times that share. This rule is called logistic growth."
+],
+[
+"j05",
+"Lay it on its side, and it's the hill from before, stretched. Zero pushes away. A thousand draws in. So we know the end already."
+],
+[
+"j06",
+"Start both rules at a hundred. After two hours, two hundred and thirty-two, against two hundred and seventy-two. After eight hours, eight hundred and fifty-eight, against five thousand four hundred and sixty."
+],
+[
+"j07",
+"When does the dish grow fastest? With few cells, there's little to grow. With many, there's little room. The two always add up to a thousand. And two numbers with a fixed sum have the biggest product when they're equal."
+],
+[
+"j08",
+"So, halfway. At five hundred cells, it grows by a hundred and twenty-five an hour. Up to there, the curve gets steeper. After that, flatter. It turns its bend over."
+],
+[
+"j09",
+"And when is that? We solve. The rule is separable. y prime over y, times one minus y over a thousand, is one half. That fraction comes apart into two. One over y, plus one over a thousand minus y."
+],
+[
+"j10",
+"Undo each one. The first is the log of y. The second is minus the log of a thousand minus y. The minus is there because the room shrinks as y grows. One log minus another, is the log of cells over room."
+],
+[
+"j11",
+"So the log goes evenly, and cells over room grows by equal factors. It starts at a hundred to nine hundred, one ninth. Each hour, it's multiplied by about one point six five."
+],
+[
+"j12",
+"The dish is half full when cells and room are equal. Then the ratio is one. So the factor must be nine. Half of t is the natural log of nine. About four point three nine hours."
+],
+[
+"j13",
+"And turned round for y, it's a thousand, over one, plus nine times e to the minus half t. As t grows, the last part dies away. A thousand is left."
+],
+[
+"j14",
+"Now open an outlet. It takes out so many cells an hour, always the same. The new rate is growth minus outlet. On the hill, the outlet is a level line. Its top is at a hundred and twenty-five."
+],
+[
+"j15",
+"Start with a full dish, and take a hundred and twenty. The line cuts the hill twice, at four hundred and at six hundred. Above six hundred, more goes out than grows. So the dish sinks, and settles at six hundred."
+],
+[
+"j16",
+"Now take a hundred and thirty. The line passes above the hill. No resting level is left. Even at its best, the dish grows five too few an hour. So it runs empty."
+],
+[
+"j17",
+"How long does that take? We separate, and total. For each cell lost, the time is one over the rate of loss. That loss is five at the middle, and more on both sides. Five, plus the square of the distance from five hundred, over two thousand."
+],
+[
+"j18",
+"One over a number plus a square. That's the arctangent. From end to end, it's forty times the arctangent of five. About fifty-five hours. Ten more an hour, and instead of settling, the dish is empty."
+],
+[
+"j19",
+"Do real populations do that? Some do, roughly. Even slowing, and a fixed room, are our assumptions. But see how we got here. We didn't look for a nicer curve. We put what was forgotten into the rule."
+],
+[
+"k01",
+"Here splitting is at its end. y prime, plus y over x, is three x. Move the parts as you like. The y never gets away from the x. We take x above zero."
+],
+[
+"k02",
+"Multiply everything by x. x times y prime, plus y, is three x squared. Now look only at the left. Does it remind you of a rectangle?"
+],
+[
+"k03",
+"It's x wide, and y high. Let both sides grow a little. On top, a strip, x wide, and as thick as the change of y. At the side, a strip, y high. For each step of x, that's x times y prime, plus y."
+],
+[
+"k04",
+"So the whole left side is the growth of one area, x times y. Its slope is three x squared. We know such an area. x cubed, plus C."
+],
+[
+"k05",
+"Divide by x. y is x squared, plus C over x. Test it. Slope, two x, minus C over x squared. y over x is x, plus C over x squared. The C parts cancel. Three x is left. It passes."
+],
+[
+"k06",
+"Will that always do? Try it on the ball. v prime, plus half of v, is minus ten. Multiply by the time, t. The top strip fits, t times v prime. But the side strip should be v, and here stands half of t, times v. The rectangle doesn't close."
+],
+[
+"k07",
+"So we don't guess. We ask. Let the side wall run by itself. The rectangle is m wide, and v high. How must m move, so that both strips fit?"
+],
+[
+"k08",
+"The top strip fits always, m times v prime. The side strip is v high, and as thick as the change of m. It has to be half of m, times v. So m must change at half of itself. We know who does that. e to the half t."
+],
+[
+"k09",
+"So the area, e to the half t, times v, has the slope minus ten, times e to the half t. Undo it. Minus twenty, times e to the half t, plus C. At the start, the area is one times twenty. So C is forty."
+],
+[
+"k10",
+"Divide by m. Minus twenty, plus forty times e to the minus half t. The same curve, by another road."
+],
+[
+"k11",
+"After about one point three nine seconds, v is below zero. The rectangle turns over, below its base. Its area counts as minus. And the strips still fit."
+],
+[
+"k12",
+"In general, y prime, plus p times y, is q. Here p and q are parts in x alone, both unbroken. And y and y prime are never squared, and never multiplied together. We want a factor m, whose slope is p times m. Then the slope of its log is p. So m is e, to the integral of p."
+],
+[
+"k13",
+"Check it on the first one. There, p is one over x. Its integral is the log of x. And e to the log of x, is x. That's why x worked."
+],
+[
+"k14",
+"And which C belongs in that integral? Any. It would only multiply the whole equation by one number, on both sides. And that cancels."
+],
+[
+"l01",
+"So far, somebody told us the rule. Now we find one ourselves. A tank, with two hundred litres of pure water."
+],
+[
+"l02",
+"Each minute, ten litres of salt water come in, with zero point two kilograms of salt in each litre. And ten mixed litres go out. We assume it's stirred perfectly, all the time."
+],
+[
+"l03",
+"A first guess. The new water pushes the old out, like a piston. Ten litres a minute, two hundred litres. So after twenty minutes, all is replaced. That would be forty kilograms of salt."
+],
+[
+"l04",
+"But it mixes. Some of what leaves had only now come in. So after twenty minutes, it's not forty. It'll be about twenty-five."
+],
+[
+"l05",
+"Fill in the line. In. Ten litres, times zero point two. That's two kilograms a minute. Out. Ten of the two hundred litres, so a twentieth of the salt. S prime is two, minus S over twenty."
+],
+[
+"l06",
+"What goes out is as salty as what's inside. So the salt acts on its own change. That's why such an unknown stands on both sides."
+],
+[
+"l07",
+"And this rule, we know. Minus a twentieth, times S minus forty. A gap that shrinks, to the level forty. After ten minutes, about fifteen point seven kilograms. After an hour, thirty-eight."
+],
+[
+"l08",
+"Forty kilograms in two hundred litres. That's zero point two in each litre. The tank ends up as salty as what flows in."
+],
+[
+"l09",
+"Start again with pure water. But now only eight litres go out. The tank fills up, by two litres a minute. After t minutes, it holds two hundred, plus two t."
+],
+[
+"l10",
+"So the share that goes out, eight of so many litres, sinks. From zero point zero four at the start, to zero point zero two five after an hour. The rule now changes with the time. There's no fixed level any more."
+],
+[
+"l11",
+"But the running wall can do it. Bring the S term to the left. The wall must grow, by the share eight over two hundred plus two t. Its log has that slope. So its log is four times the log of two hundred plus two t. And m is two hundred plus two t, to the fourth."
+],
+[
+"l12",
+"So the area, m times S, has the slope two m. Undo it, and let it start at zero, because there's no salt yet. Two hundred plus two t, to the fifth, minus two hundred to the fifth, all over five."
+],
+[
+"l13",
+"Divide by m, and wait for an hour. The tank holds three hundred and twenty litres. And in it, about fifty-seven point nine kilograms of salt."
+],
+[
+"l14",
+"A lake, or a medicine in the blood, is booked the same way. In, minus out. And the air in a room? After you've let in one full room of fresh air, is the old air gone? No. If it mixes, about thirty-seven percent is still there."
+],
+[
+"m01",
+"One more rule that we find ourselves. And this time, the bend is in it. A chain hangs from two pins. It looks like a parabola. Is it one?"
+],
+[
+"m02",
+"Every metre of it is equally heavy. It bends freely, and it doesn't stretch. It hangs at rest. We want its curve."
+],
+[
+"m03",
+"Cut out a piece, from the lowest point to some place on the right. Three things hold it still. A level pull at the bottom end. A slanted pull at the upper end. And its own weight, downwards."
+],
+[
+"m04",
+"One fact about pulls. A slanted pull does the same as two pulls together, one level, one upright. They are the short sides of a right triangle, and the slanted pull is the long one. Scales show it. We take it from there, for now."
+],
+[
+"m05",
+"At rest, the pulls cancel, sideways and upward, each for itself. So sideways, the slanted pull has exactly the level pull of the bottom. And upward, it has exactly the weight."
+],
+[
+"m06",
+"And a chain can only pull along itself. So this triangle leans exactly as the chain does. Up over across is the slope. The slope is the weight, over the level pull."
+],
+[
+"m07",
+"Now choose a handy unit of length. So long, that one unit of chain weighs as much as the level pull. Then a piece of length s has the weight s times that pull. And the slope at its end is s. The length itself."
+],
+[
+"m08",
+"Move the cut outwards. The length grows, and the slope with it. For each step across, a steep chain gains more length than a level one. We have that from the length of a curve. The root of one, plus the slope squared."
+],
+[
+"m09",
+"So the slope of the slope is that root. y double prime, is the root of one, plus y prime squared. That's the rule of the chain. And at the bottom, height one, slope zero."
+],
+[
+"m10",
+"Put the parabola on trial. One, plus half of x squared. Its second slope is one, everywhere. At x equal to one, its slope is one. So the rule asks for the root of two, one point four one. It fails."
+],
+[
+"m11",
+"We need a curve that bends more as it gets steeper. We've met one. Half of e to the x, plus e to the minus x. The cosh of x. At zero, it's one, and it lies level. That fits both pins."
+],
+[
+"m12",
+"Its slope is the sinh. And its second slope is the cosh again. Now the root. One, plus sinh squared, is cosh squared. So the root is the cosh. The two needles move as one."
+],
+[
+"m13",
+"And its length, from the bottom? We total that same root, the cosh. That gives the sinh. And the sinh is the slope. Slope equals length, as the chain asked for."
+],
+[
+"m14",
+"But we only guessed the cosh. Couldn't another curve fit, too? The slope alone obeys a rule of the good kind. For that, one pin allows only one curve. And then the slope and the starting height fix the curve. So a guess that passes is the answer."
+],
+[
+"m15",
+"Lay the two over each other. At one, one point five four, against one point five. At two, three point seven six, against three. Near the bottom you'd hardly tell. Further out, the chain is steeper."
+],
+[
+"m16",
+"So where does a parabola hang? Under a bridge. There, the heavy road is spread evenly along the ground, and the cable is light. So the weight below goes with the width, not with the length. Then the slope is x, and that's the parabola."
+],
+[
+"m17",
+"One word in the rule, length or width, and it's another curve. The curve is only as right as its rule. The cells forgot the room. Our first throw forgot the air."
+],
+[
+"m18",
+"And where there's no formula, there's still the walker. When a computer predicts the weather, it asks a rule, takes a small step, and asks again. With better scouts than ours."
+],
+[
+"m19",
+"For the ball in air, the velocity itself decided how it changes. Now hang a ball between springs, pull it aside, and let go. Here, the place decides how the velocity changes."
+],
+[
+"m20",
+"It comes back. It runs through the middle, and out on the other side. And back again. Why doesn't it stop?"
+]
+]

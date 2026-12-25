@@ -1,0 +1,490 @@
+[
+[
+"a01",
+"Here's a tower. Nobody can climb it, and no tape reaches its top. But the sun is out, so it throws a shadow. Thirty-six metres long."
+],
+[
+"a02",
+"Beside it stands a stick. One metre high. Its shadow is one and a half metres long."
+],
+[
+"a03",
+"The stick, we can measure. The tower, we can't. Can the small one tell us about the big one?"
+],
+[
+"a04",
+"To compare a small pair with a big pair, we need one number for each pair. Let's find it on two cars. One goes a hundred and fifty kilometres, in two hours. The other, two hundred and ten, in three."
+],
+[
+"a05",
+"Which one is faster? The second went further. But it also took longer. So neither number decides alone."
+],
+[
+"a06",
+"So share the way out evenly. The first is cut in two, a piece for each hour. Seventy-five kilometres. The second is cut in three. Seventy. So the first car is faster."
+],
+[
+"a07",
+"Did the first car really go seventy-five in each hour? We don't know. It may have stopped, and then hurried. Seventy-five is the pace of an even car, that needs the same time."
+],
+[
+"a08",
+"Follow the even car. One hour, seventy-five kilometres. Two hours, a hundred and fifty. Three hours, two hundred and twenty-five. Both numbers grow. But one divided by the other stays seventy-five."
+],
+[
+"a09",
+"One amount, divided by another that isn't zero, is called a ratio. It says how much there is, for each one."
+],
+[
+"a10",
+"So the way is always seventy-five, times the hours. Call the hours x, and the way y. Then y is seventy-five x. And for any steady ratio k, y is k times x."
+],
+[
+"a11",
+"The units come along. Seventy-five kilometres per hour, times three hours. The hours cancel. Kilometres are left."
+],
+[
+"a12",
+"Is every rule like that? Take our thrown ball. After one second, it's fifteen metres high. After two, twenty. After three, fifteen again."
+],
+[
+"a13",
+"Divide each height by the whole time since the throw. Fifteen. Ten. Five. The ratio doesn't hold still. So no single number, times the time, gives this height."
+],
+[
+"a14",
+"There's a trap in ratios. A car drives thirty kilometres out, at thirty kilometres an hour. And the same road back, at ninety. What was its pace, for the whole trip? Sixty, the middle?"
+],
+[
+"a15",
+"Look at the time. The way out takes an hour. That's three pieces of twenty minutes. The way back takes only one such piece. So the car is slow for much longer than it's fast."
+],
+[
+"a16",
+"Sixty kilometres, shared over four pieces. That's fifteen for each. And three pieces make an hour. So its pace was forty-five. When the times differ, the middle is wrong."
+],
+[
+"a17",
+"A ratio brings every pair down to one. That's why a short trip and a long one can be compared. Now, back to a short stick, and a tall tower."
+],
+[
+"b01",
+"The tower, its shadow, and the ray over its top, make a triangle. The stick, its shadow, and its ray, make another."
+],
+[
+"b02",
+"They look alike. But what exactly is alike? Not the lengths. It must be the corners. So how do we measure a corner?"
+],
+[
+"b03",
+"Two arms leave one point. One lies still. The other opens a little. How far apart are they now?"
+],
+[
+"b04",
+"Try a ruler, from end to end. Now make both arms longer. The gap grows. But the two directions are the same as before. So the gap is the wrong measure."
+],
+[
+"b05",
+"Then measure the turn. The arm turns by a quarter. By a half. All the way round. A long arm, or a short one, the turn is the same."
+],
+[
+"b06",
+"Such a turn is called an angle. We cut the full turn into three hundred and sixty small steps, and call each one a degree."
+],
+[
+"b07",
+"Why three hundred and sixty? It's a choice. The number is easy to cut into equal parts. The turn is real. The number of steps is ours."
+],
+[
+"b08",
+"A quarter turn is ninety degrees. It's called a right angle, and it gets a small square. Half a turn is a hundred and eighty. Then the two arms make one straight line."
+],
+[
+"b09",
+"Now take a triangle, on flat paper. It has three corners. Its base lies level. Make a copy, and turn the copy by half a turn, round the middle of the left side."
+],
+[
+"b10",
+"Half a turn makes every direction point backwards. So the copy's base lies level again, only higher up. Lines that run the same way, and never meet, are called parallel."
+],
+[
+"b11",
+"And the copy has carried a corner along. The left corner of the base now sits up here, right beside the top corner."
+],
+[
+"b12",
+"Do the same on the right side. Another copy, another half turn. Now the third corner sits up here, too."
+],
+[
+"b13",
+"Three corners, side by side. And the two level edges make one straight line. That's half a turn. So together, the three corners of a triangle make a hundred and eighty degrees."
+],
+[
+"b14",
+"Pull the triangle about. Flat. Tall. Leaning. Each corner changes. But the three of them always fill the half turn."
+],
+[
+"b15",
+"It works because turning a corner moves it, but doesn't change it. And because the paper is flat. On a ball, a triangle can have two right angles at its base. With the top corner, that's more than half a turn."
+],
+[
+"c01",
+"The stick's triangle is small, and the tower's is big. But how do we say how big a triangle is? We count squares. And here, the slanted sides cut the squares into scraps."
+],
+[
+"c02",
+"This one has a base of six metres. And a height of four. The height goes straight down from the top. It meets the base at a right angle."
+],
+[
+"c03",
+"Put a rectangle round it. Six by four, that's twenty-four squares. The height cuts it into two smaller rectangles."
+],
+[
+"c04",
+"Look at the left one. The slanted side runs through it, from corner to corner. Turn one half by half a turn, and it covers the other. So our triangle takes exactly half."
+],
+[
+"c05",
+"On the right, it's the same. So altogether, the triangle takes half of the rectangle. Twelve square metres."
+],
+[
+"c06",
+"Now in letters. The base is b. The height is h. Careful, this h is a height. It isn't the small step from the last two films."
+],
+[
+"c07",
+"The height stands somewhere along the base. Say, at a distance p from the left end. Then the left part is half of p times h. And the right part, half of b minus p, times h."
+],
+[
+"c08",
+"In both, there's one half h. Take it out in front. Inside, p plus b, minus p. The two p cancel. One half b times h is left."
+],
+[
+"c09",
+"The p is gone. So it doesn't matter where the top stands. Slide it along, always at the same height. The triangle leans over. But its area stays twelve."
+],
+[
+"c10",
+"And if the top slides out, past the end of the base? Now the height stands outside. Does the rule still hold?"
+],
+[
+"c11",
+"Take the big triangle, all the way to the foot of the height. It's eight wide, so its area is sixteen. That's too much. The small one, out here, is two wide. That's four. Take it away. Twelve again."
+],
+[
+"c12",
+"And which side is the base? Any side you like. Only, the height must stand at a right angle to it."
+],
+[
+"d01",
+"Back to the sun, and the whole setup. The ground is level. The stick and the tower stand upright. So both triangles have a right angle at the foot."
+],
+[
+"d02",
+"The sun is very far away. So here, its rays run as good as parallel. That means, at the tip of each shadow, the ray meets the ground at the same angle."
+],
+[
+"d03",
+"So two corners agree. And all three make half a turn. So the third must agree, too. Same corners. Is that enough, to get from one metre to a tower?"
+],
+[
+"d04",
+"Here's a quick guess. The stick's shadow is half a metre longer than the stick. So maybe the tower's shadow is half a metre longer than the tower. That would be thirty-five and a half metres."
+],
+[
+"d05",
+"Test it. Put a second stick on top of the first. Two metres. If the guess were right, the shadow would be two and a half. But it's three. So adding fails."
+],
+[
+"d06",
+"So what does happen when a triangle grows? Take one small tile. Three copies, standing. And one more, turned by half a turn. Together they fill the same shape, with every side twice as long."
+],
+[
+"d07",
+"Nine tiles fill it with every side three times as long. And in each corner of the big one, there's a corner of the small one. So growing doesn't change the corners."
+],
+[
+"d08",
+"What about one and a half times? Fill both with the same finer tile. Two along each side of this one, three along each side of that one. So each side goes from two to three. All by the same factor."
+],
+[
+"d09",
+"And for a factor that's no fraction? Finer and finer tiles come as close as you like. That it holds exactly, too, we take on trust here."
+],
+[
+"d10",
+"So, a grown triangle has the same corners. We need it the other way round. If two triangles have the same corners, is one of them the other, grown?"
+],
+[
+"d11",
+"Let the small one grow, until the two bases match. At both ends, the sides now set off in the same directions as in the big one. So they must meet in the same point. It's the same triangle."
+],
+[
+"d12",
+"That's special. A square and a long rectangle have the same four corners, too, all right angles. But growing never turns one into the other. Only in triangles do the corners fix the shape."
+],
+[
+"d13",
+"Two shapes like this are called similar. Every side is multiplied by the same factor, and the corners stay."
+],
+[
+"d14",
+"Now the tower. The stick's shadow is one and a half metres. The tower's is thirty-six. How often does the one fit into the other? Twenty-four times."
+],
+[
+"d15",
+"So let the stick's triangle grow, twenty-four times. Its shadow reaches thirty-six. And the stick goes up with it. One metre, times twenty-four. The tower is twenty-four metres high."
+],
+[
+"d16",
+"In ratios, height over shadow is the same in both. One over one and a half. Twenty-four over thirty-six. Both are two thirds. That's what the stick knows."
+],
+[
+"d17",
+"But it only knows this if the corners agree. If the ground slopes under the tower, or if the tower leans, its triangle has other corners. Then the stick tells us something false."
+],
+[
+"e01",
+"We know the shadow, and the height. How long is the ray between them? It's twenty-four times the ray at the stick. But that one, we don't know, either."
+],
+[
+"e02",
+"So take easy numbers first. Three across, and four up, with a right angle between. Round the corner, that's a way of seven. How long is the straight way?"
+],
+[
+"e03",
+"Swing it down onto a ruler. It's clearly shorter than seven. But how long exactly? A ruler only says about. We want a reason."
+],
+[
+"e04",
+"Call the two sides at the right angle a and b. And the long side c. Now lay four copies into a square frame. Each edge of the frame is a plus b."
+],
+[
+"e05",
+"In the middle, a tilted patch stays open. Each of its sides is a long side, c. But is it really a square? Look closely, at one of its corners."
+],
+[
+"e06",
+"Three angles sit here, on one straight edge. Two of them are the two sharp corners of our triangle. Together, those make a quarter turn, because the right angle takes the other quarter. So a quarter is left for the patch. It is a square. Its area is c squared."
+],
+[
+"e07",
+"Now slide the triangles. None of them has to turn. Long side meets long side. Two and two, they make rectangles."
+],
+[
+"e08",
+"And two square holes are open. One is a wide. The other is b wide. It's the same frame, and the same four triangles. So what's left over must be the same area."
+],
+[
+"e09",
+"So a squared, plus b squared, is c squared. This rule is called Pythagoras."
+],
+[
+"e10",
+"Try it. Nine, plus sixteen, is twenty-five. A length is never negative, so c is the root of that. Five. The straight way isn't seven. It's exactly five."
+],
+[
+"e11",
+"Does it need the right angle? Put the two sides on a hinge. Close it, and the long side gets shorter. Open it, and it gets longer. But nine plus sixteen is still twenty-five. So the rule holds only at the right angle."
+],
+[
+"e12",
+"Now the ray at the stick. One squared, plus one and a half squared. That's three point two five. Its root is about one point eight. And the tower's ray is twenty-four times as long. About forty-three point three metres."
+],
+[
+"e13",
+"The same triangle hides in our thrown ball. Seen from the side, it goes fifteen metres across in the first second. And its height was twenty t, minus five t squared."
+],
+[
+"e14",
+"Suppose nothing pulled it down. Then, we assume, only the twenty t would be left. After one second, that's twenty metres up. Fifteen across, twenty up. That's three and four, five times as big."
+],
+[
+"e15",
+"So the straight way is five times five. Twenty-five metres. And Pythagoras agrees. Two hundred and twenty-five, plus four hundred, is six hundred and twenty-five."
+],
+[
+"e16",
+"The real ball is lower. Fifteen metres up. That's five below the tip. Why the pull takes away exactly this much, has to wait for a later film."
+],
+[
+"f01",
+"Triangles let us cut them, and slide the pieces. But what about a circle? It has no straight side for a ruler. And no corner, where a square would fit."
+],
+[
+"f02",
+"A circle is all the points at one distance from a centre. That distance is the radius, r. Straight across, through the centre, it's two r. We'll call that its width."
+],
+[
+"f03",
+"How long is the way round? Let it roll. Three wheels, small, middle, big. Each has a mark, touching the floor. They roll one full turn, without slipping. So each one lays its rim down, as a straight track."
+],
+[
+"f04",
+"Now measure each track with the width of its own wheel. One, two, three, and a bit. The next one. Three, and a bit. The biggest. Three, and a bit."
+],
+[
+"f05",
+"Why the same, for every circle? Put thin triangles round the centre, as many in the small one as in the big one. Grow the small set, and it lies on the big one. So the outlines grow just as the widths do. And with more and more triangles, the outline hugs the rim."
+],
+[
+"f06",
+"So this ratio is one number, for all circles. The way round, divided by the way across. It has its own name. Pi."
+],
+[
+"f07",
+"It's about three point one four one five nine. Our wheels only showed us three, and a bit. The other digits, we take on trust for now."
+],
+[
+"f08",
+"So the way round is pi, times the width. That's two pi r."
+],
+[
+"f09",
+"And the area inside? Cut the disc into eight wedges. Lay them side by side, one pointing up, one pointing down. That makes a bumpy block."
+],
+[
+"f10",
+"If the radius is one metre, the bumps are about eight centimetres deep. With sixteen wedges, about two. With sixty-four, about one millimetre."
+],
+[
+"f11",
+"So the block comes closer and closer to a rectangle. Its height is r. And its width is half of the way round, because half of the rim lies on top, and half below. That's pi r. So its area is pi r, times r. Pi r squared."
+],
+[
+"f12",
+"But it's never quite a rectangle! That's right. It comes as close as we ask. That such a chase gives an exact area, we still owe you. A later film pays that debt."
+],
+[
+"f13",
+"Here's a check. A disc with radius one sits in a square, two by two. Its area is four. Inside the disc sits a tilted square. That's four triangles of one half, so two. The disc lies between them. And pi does, too."
+],
+[
+"f14",
+"Two rules, and they're easy to mix up. Two pi r is a length, in metres. Pi r squared is an area, in square metres. Make the radius twice as long. The way round doubles. But the area becomes four times as big."
+],
+[
+"g01",
+"Now we can count the squares on any floor, even a round one. But a room has a height, too. How much fits into it?"
+],
+[
+"g02",
+"We count cubes. One metre wide, one metre deep, one metre high. That's a cubic metre. This floor has three by two squares. So six cubes make one layer."
+],
+[
+"g03",
+"Three more layers. Now it's four metres high, and holds twenty-four cubes. The floor, times the height."
+],
+[
+"g04",
+"The floor can have another shape. In a layer one metre high, each square metre of floor still carries one cubic metre. So take a triangle with an area of three, and pull it straight up by four. Twelve."
+],
+[
+"g05",
+"A disc, pulled straight up, is called a cylinder. With a radius of one, the floor is pi. Times four, that's about twelve point five seven cubic metres."
+],
+[
+"g06",
+"It works because every layer is the same. Look at a cone, on the same disc, and as high. Its layers shrink on the way up. Floor times height would give the whole cylinder. Far too much. To add up layers that change, we need something new. That's one of the two great jobs of this course."
+],
+[
+"g07",
+"One more thing to see here. A cube, with the edge x. Now each edge grows a little, by h, and this time it is the small step. What gets added? Three slabs, each x by x by h."
+],
+[
+"g08",
+"Between them, three bars, each x by h by h. And one tiny corner, h by h by h."
+],
+[
+"g09",
+"So x plus h, cubed, is x cubed, plus three x squared h, plus three x h squared, plus h cubed. In the last film, we found these pieces as paths through three brackets. Here you can hold them."
+],
+[
+"h01",
+"The tower gave us one number, its height. But the ball flies across, and up. If I say, the ball is at fifteen metres, where is it? A whole line of places fits. One number is too few."
+],
+[
+"h02",
+"So take a number line, lying flat. And a second one, on top of it. Turn that one up by a right angle, round the zero they share."
+],
+[
+"h03",
+"From three, on the flat line, go straight up. From two, on the upright line, go straight across. They meet in one place. Its address is three, two. Across comes first, then up."
+],
+[
+"h04",
+"Swap the numbers. Two, three. The dot jumps. That's another place. So the order counts."
+],
+[
+"h05",
+"Left of zero, and below zero, the numbers are negative. Drag the dot around. Each time it crosses one of the lines, one sign flips. Let it go here. Two to the left, and one up. Minus two, one."
+],
+[
+"h06",
+"In the last film, two numbers in round brackets were a stretch on one line. Now they're a place. The brackets look the same. What we're talking about tells you which one is meant."
+],
+[
+"h07",
+"Now the ball, one frame each second. Zero, zero. Fifteen, fifteen. Thirty, twenty. Forty-five, fifteen. Sixty, zero. Five addresses, and its flight stands on the screen."
+],
+[
+"h08",
+"We know the second one. That's the place from before, five metres below the tip of our triangle."
+],
+[
+"h09",
+"Must both lines have the same scale? No. One could even carry hours, and the other kilometres. But then, a length or an angle in the picture means nothing by itself. Here, both carry metres, in equal steps. So we can measure."
+],
+[
+"i01",
+"Two dots. One at one, two. The other at four, six. How far apart are they? No ruler this time. The four numbers are all we use."
+],
+[
+"i02",
+"The flat line is called x, the upright one y. From one to four, that's three across. From two to six, that's four up."
+],
+[
+"i03",
+"Across and up meet at a right angle. So the straight way is the long side. Nine, plus sixteen, is twenty-five. The distance is five."
+],
+[
+"i04",
+"In letters, the distance is d. The change in x, squared, plus the change in y, squared, is d squared. The small numbers only tell us which dot is meant."
+],
+[
+"i05",
+"And if we start from the other dot? Then the changes are minus three, and minus four. But squared, they're nine and sixteen again. The sign goes. So the distance is the same, both ways."
+],
+[
+"i06",
+"Where was the ball, after one second? At fifteen, fifteen. So its distance from the start is the root of two hundred and twenty-five, twice. That's the root of four hundred and fifty. About twenty-one point two one metres."
+],
+[
+"i07",
+"Now pin one end at zero, zero. The other end may wander. And a lamp lights up, wherever the distance is exactly five."
+],
+[
+"i08",
+"At three, four, it lights. At minus four, three. At five, zero. And at four, four? Sixteen plus sixteen is thirty-two, not twenty-five. It stays dark."
+],
+[
+"i09",
+"More lamps. And more. They close into a circle. It had to be one, because a circle is all the points at one distance. So this equation draws it. x squared, plus y squared, is twenty-five."
+],
+[
+"i10",
+"Move the pin to another place, a, b. The circle comes along. Now the steps are x minus a, and y minus b. And any radius r will do."
+],
+[
+"i11",
+"It's how a screen is measured. A sixty-five inch screen has sixty-five inches from corner to corner. And on a small, flat piece of ground, a map finds the way between two dots like this. Not across the whole round Earth. There, it fails."
+],
+[
+"i12",
+"But look what happened to the circle. We only had an equation. Each pair of numbers that fits it became a dot. And the dots made a picture."
+],
+[
+"i13",
+"So what would our ball draw? Its height is twenty t, minus five t squared. What picture comes out, if the flat line carries seconds, instead of metres?"
+]
+]

@@ -1,0 +1,614 @@
+[
+[
+"a01",
+"Take a wire, bent to a ring. Stretch a flat sheet across it. Or hang a deep bag from it."
+],
+[
+"a02",
+"The bag has far more surface. Yet the total spin through the bag, and through the flat sheet, is the same. How can that be?"
+],
+[
+"a03",
+"We know spin on a flat map. Walk once round a tiny tile, add up how much the flow runs along with you, and share it by the tile's area."
+],
+[
+"a04",
+"But a map has only one way to lie. In space, the tile can tip. So which tilt do we ask about?"
+],
+[
+"a05",
+"Here's a flow that turns. Every arrow is minus y, x, zero. So it runs round an upright line, the same at every height."
+],
+[
+"a06",
+"Three inputs now, x, y and z. All three are red."
+],
+[
+"a07",
+"We hang a small cross into it, on an axle, with a small loop round it. A meter shows the walk round the loop, for each unit of its area."
+],
+[
+"a08",
+"Axle upright. The meter says two, as it did on the map. Now tip it by sixty degrees. It falls to one. Lay the axle flat. Zero."
+],
+[
+"a09",
+"Two, then half of it, then nothing. We've seen that before. A shadow behaves like this, when an arrow of length two is tipped."
+],
+[
+"a10",
+"So is there an arrow behind it? Let's not guess. We cut the slanted loop out, and make it a tiny triangle."
+],
+[
+"a11",
+"Set the triangle across a corner, where three walls meet. On each wall, it cuts off a flat triangle."
+],
+[
+"a12",
+"Send a walker round each of the three flat ones. Along each corner edge, two of them pass. The same edge, the same flow, in opposite directions. So those shares cancel."
+],
+[
+"a13",
+"What's left? The three long sides. And they are the rim of the slanted triangle. So one tilted walk is three flat walks together."
+],
+[
+"a14",
+"And a flat walk, we know. It's nearly the flat spin on that wall, times the area there. What it misses is a vanishing share of that area, so it's gone as the corner shrinks."
+],
+[
+"a15",
+"Now look at those three areas. Light from straight ahead throws the slanted triangle onto each wall. The flat triangles are its shadows."
+],
+[
+"a16",
+"Those three shadows are the three numbers of its tile arrow. The arrow that stands square on it, as long as its area. If it leans the other way, a shadow counts with a minus."
+],
+[
+"a17",
+"So the tilted walk is spin times shadow, on the first wall. Plus spin times shadow, on the second. Plus the same on the third. Multiply and add. That's a dot product."
+],
+[
+"a18",
+"So there really is an arrow. Its three parts are the three flat spins. We keep the name from the map, and call it the curl."
+],
+[
+"a19",
+"Here are its parts. The floor, we have already. There, the flow has the part P along x, and Q along y. The slope of Q along x, minus the slope of P along y."
+],
+[
+"a20",
+"That walk goes from x towards y, and a screw turned that way climbs along z. So it's the third part."
+],
+[
+"a21",
+"For the next wall, move every letter on by one. x becomes y, y becomes z. P becomes Q, and Q becomes R. The slope of R along y, minus the slope of Q along z. A screw turned from y to z climbs along x. That's the first part."
+],
+[
+"a22",
+"One more click. The slope of P along z, minus the slope of R along x. That's the second part. Three walls, one rule."
+],
+[
+"a23",
+"Try it on our turning flow. R is zero, and nothing changes along z. So the first two parts are zero. The third is one, minus minus one. Two. The arrow is zero, zero, two."
+],
+[
+"a24",
+"Does that arrow point where the flow goes? No. The flow runs level, and its curl stands straight up. It's an axle, not a stream."
+],
+[
+"a25",
+"Now a flow whose axle we can't see. z, x, y. Each arrow takes the three numbers of the place where it stands, and moves them on by one."
+],
+[
+"a26",
+"We turn the axle about, and hunt for the highest reading. It climbs, and climbs, and stops at about one point seven three. There, the axle lies along the diagonal of the box."
+],
+[
+"a27",
+"And the rule? One, one, one. That's the diagonal, and its length is the square root of three. Of course that's the highest. No shadow is longer than its arrow."
+],
+[
+"a28",
+"And the cross? It's pushed by two pairs of blades, and turns at their average. So at half the reading. About zero point eight seven radians a second."
+],
+[
+"b01",
+"So every tilt has its spin. Then so does every tile on a bent sheet. Let's go back to our ring, and add them up."
+],
+[
+"b02",
+"The ring has radius one, and the turning flow runs round it. First, a flat sheet, cut into tiles. On every tile, a thread runs round."
+],
+[
+"b03",
+"Along the wire, the arrows have length one, and point along. So the walk is the length of the ring. Two pi."
+],
+[
+"b04",
+"And inside, every tile has spin two. Two, times the area pi. Two pi as well. That's Green's theorem, seen from the side."
+],
+[
+"b05",
+"Now blow the sheet up, into a dome. The tiles tip, and the area grows to twice what it was. So, twice the area. Twice the spin?"
+],
+[
+"b06",
+"Watch the threads. Two tiles share this edge. One walks it up, the other walks it down. It's bent now. But it's still one edge, with one flow."
+],
+[
+"b07",
+"All over the dome, the inner pairs go out. And what remains is the wire. The same wire as before. Two pi."
+],
+[
+"b08",
+"Where did the extra area go? Ask the tiles. Each takes only the shadow of the curl on its axle. Up here, a tile lies level. It takes nearly all."
+],
+[
+"b09",
+"Down near the wire, the tiles stand steep. The curl runs almost along them, and they take next to nothing."
+],
+[
+"b10",
+"Turn it round. Let the light fall from above, and each tile throws its shadow on the floor. The shadows together fill the disc, once. Two, times pi."
+],
+[
+"b11",
+"Can we count it with real, flat tiles? Build the dome from flat triangles, with a rim of eight corners. The spin through them adds up to about five point six six. That's below two pi, which is about six point two eight."
+],
+[
+"b12",
+"But walk round this rim, with its eight corners. Five point six six again, to the last digit. In this even flow, no flat tile misses anything. Only the rim isn't round yet."
+],
+[
+"b13",
+"Thirty-two corners. Six point two four. A hundred. Six point two eight. Each time, rim and tiles agree. And together they close in on two pi."
+],
+[
+"b14",
+"In other flows, a tile slips a little too. The flow changes across it, and the tile itself is bent. And there are so many tiles. Don't the slips pile up?"
+],
+[
+"b15",
+"Cut every side in half. That makes four times as many tiles. On a smooth example, each slip is only about an eighth as large. Four eighths. The pile sinks to half."
+],
+[
+"b16",
+"The reason is the one we know from flat tiles. A slip is a vanishing share of its tile, and all tiles together have only the sheet's area. That it stays so on every smooth bent sheet, we take on trust."
+],
+[
+"b17",
+"Now the sentence. On the left, the walk round the rim. P times the small step in x. Q times the small step in y. And R times the small step in z."
+],
+[
+"b18",
+"On the right, the sheet. At every tile, the curl, dot, the side arrow, times the small piece of area. Added up over the whole sheet."
+],
+[
+"b19",
+"This is Stokes' theorem. The walk round the rim is the curl that goes through the sheet."
+],
+[
+"b20",
+"It needs three things. The flow has continuous slopes, everywhere on the sheet. The sheet is made of smooth pieces. And it has two sides. We choose one, and walk the rim the way a screw turns, when it moves along the side arrows."
+],
+[
+"b21",
+"Is that something new, or Green again? It's the same reason. Green is the case where the sheet lies in the map. Then every side arrow points straight up, and only the third part of the curl counts."
+],
+[
+"c01",
+"Disc and dome gave the same. So if the rim alone decides, the sheet is ours to choose. Let's be rough with it."
+],
+[
+"c02",
+"Pull it down into a deep bag. Push a dent into it. Drag it to one side. The area runs up and down. The spin through it doesn't move. Two pi."
+],
+[
+"c03",
+"That's our bag, from the beginning. No tile of it could decide the total. Every inner edge was crossed out by its neighbour."
+],
+[
+"c04",
+"We can use that. The current in a cable can be measured without cutting it. A ring is clipped round the cable."
+],
+[
+"c05",
+"Round a steady current, there's a magnetic field, and its curl is found only where the current flows. That's a law of nature, not mathematics. So the walk along the ring tells how much current goes through any sheet across it. Flat or bulging."
+],
+[
+"c06",
+"Back to the bag. This time, we move the rim. Draw the wire together, like the neck of a sack. Smaller. And smaller."
+],
+[
+"c07",
+"There's less and less wire to walk along, and the flow on it stays finite. So the counter falls. The neck is shut. No rim is left, and the total is zero."
+],
+[
+"c08",
+"So through a closed bag, the curl always adds up to zero. For every flow with continuous slopes on the whole bag. What goes in on one side, comes out on the other."
+],
+[
+"c09",
+"And it fits. Take two sheets with one rim. Turn one of them over, and it counts with a minus. Together they are a closed bag. Zero. So the two must have been equal."
+],
+[
+"c10",
+"Now a field without any curl. Gravity, as it really is, round one small heavy body. It pulls straight in, and it weakens with the square of the distance."
+],
+[
+"c11",
+"We choose our units, so that at distance one, the pull is one. Is there a hill under these arrows? Let's try the height one over r. Here r is the distance from the body."
+],
+[
+"c12",
+"How does it change along x? First, how does r change? r squared is x squared, plus y squared, plus z squared. Take the slope on both sides. Two r, times the slope of r, is two x. So the slope of r is x over r."
+],
+[
+"c13",
+"And one over r has the slope minus one over r squared. Rates in a chain multiply. Together, minus x, over r cubed."
+],
+[
+"c14",
+"y and z go the same way. So the steepest way up is minus x, minus y, minus z, all over r cubed. That points straight in. And x, y, z is r long. So its length is r over r cubed. One over r squared. That's our pull."
+],
+[
+"c15",
+"So gravity has a hill. On a hill, a small round trip ends at the height where it began, and gains nothing. On every tile, at every tilt. That's what curl zero means."
+],
+[
+"c16",
+"But suppose we knew only that. No curl, wherever there is a field. In the middle, there is no field, because we'd divide by zero. Now lay a big loop round that empty place."
+],
+[
+"c17",
+"A flat sheet over the loop would hit the empty place. So let it bulge past. Now every tile has a field, and every tile gives zero. So the loop gives zero. In space, there's room to go round a point."
+],
+[
+"c18",
+"May a sheet ever pass over a place without a field? No. There, a tile can't be filled. Its walk has no partner that cancels it."
+],
+[
+"c19",
+"And if a whole line is missing? You know the flow that swirls round the middle, and weakens outward. In space, its empty place becomes an upright line, without end."
+],
+[
+"c20",
+"Its curl is zero everywhere else. But lay a loop round the line. Bulge the sheet up, or down, or sideways. The line always goes through it. So nothing forces a zero, and the loop keeps its two pi."
+],
+[
+"d01",
+"So an edge knows a total. Could it know more? Could an edge settle every single place inside?"
+],
+[
+"d02",
+"Here's a square metal plate, the same stuff everywhere. One edge is held at a hundred degrees. The other three, at zero."
+],
+[
+"d03",
+"Nothing heats it from inside, and nothing gets out through its two faces. Heat runs down the slope, from warm to cool, and twice the slope sends twice the heat. That rule comes from physics."
+],
+[
+"d04",
+"We want to know when a place gets warmer. And where it stops. The first guess. It gets warmer where it's steep, because heat streams in."
+],
+[
+"d05",
+"But look at an even slope. As much heat arrives from above, as leaves below. It streams, and the warmth stays as it was. So steepness is the wrong thing to ask."
+],
+[
+"d06",
+"Then ask the neighbours. Four of them, one step h away. Here's a bowl, x squared plus y squared, and we stand at its lowest point. Each neighbour stands h squared higher."
+],
+[
+"d07",
+"So their average is above us. From every side, heat runs in. This place gets warmer, though it's perfectly level here."
+],
+[
+"d08",
+"Now a pass. x squared, minus y squared. Two neighbours are higher by h squared. Two are lower, by the same. On average, no difference. Two streams come in, and two go out. Nothing changes."
+],
+[
+"d09",
+"So what counts is, how far does the neighbours' average lie above me? The bend can tell us. Take the two neighbours along x. A straight slope lifts one as much as it lowers the other. So the slope drops out."
+],
+[
+"d10",
+"But the bend lifts them both. Each by half the bend, times h squared. So together, by the bend along x, times h squared."
+],
+[
+"d11",
+"The two along y do the same with their bend. Four neighbours share it all. So the average lies above us by the two bends together, times h squared, over four."
+],
+[
+"d12",
+"For most warm plates, that's not quite exact. But what's left over dies faster than h squared. So for a tiny step, the two bends decide."
+],
+[
+"d13",
+"And we've met this sum before, from the other side. Heat's stream is the gradient, turned round. What pours out of a spot is the divergence of that stream."
+],
+[
+"d14",
+"So the parts are minus the slope along x, and minus the slope along y. Their divergence is minus both bends. That's what pours out. So the two bends, with a plus, count what runs in more than out."
+],
+[
+"d15",
+"The divergence of the gradient. It's called the Laplacian. Above zero, the place gets warmer. Below zero, it cools. At zero, it rests."
+],
+[
+"d16",
+"Now, where does the whole plate stop? For that, we let a grid stand in for it. Each place trades warmth only with its four neighbours. So nobody asks the four corners, and they stay empty."
+],
+[
+"d17",
+"At every tick, each place goes half the way to its neighbours' average. That's our own rule for the grid. The finer the grid, the nearer it comes to the plate."
+],
+[
+"d18",
+"We run two of them, side by side. One starts cold inside, at zero. The other hot, at a hundred. The edges are the same."
+],
+[
+"d19",
+"Tick. Tick. The cold one creeps up. The hot one sinks. And both come to rest. In the same picture. The start is forgotten. The edge isn't."
+],
+[
+"d20",
+"Must it be so, or were we lucky? For the grid, we can prove it. At rest, each place is exactly the average of its four neighbours."
+],
+[
+"d21",
+"Suppose there were two resting pictures, with the same edge. Take one from the other. On the edge, the difference is zero. And inside, each place is still the average of its neighbours, because both pictures were."
+],
+[
+"d22",
+"Now find its highest place, and say it lies inside. None of its neighbours is higher, and their average is just as high. So all four must be just as high. And their neighbours. And theirs. Until we reach the edge. And there, it's zero."
+],
+[
+"d23",
+"So the highest is zero. The lowest is too, for the same reason. There's no difference at all. The edge leaves only one picture."
+],
+[
+"d24",
+"So what does it say in the very middle? Take four such grids. In each, a different edge is hot. Lay them on top of each other, and add."
+],
+[
+"d25",
+"Now every edge stands at a hundred. A plain hundred everywhere is at rest there. And only one picture can be. So the four add up to a hundred, at every place."
+],
+[
+"d26",
+"But the four are one grid, in four quarter turns. And a turn leaves the middle where it is. So each gives it the same share. A quarter of a hundred. Twenty-five degrees."
+],
+[
+"d27",
+"Then we make the grid finer. Half the spacing, and let it settle. Half again. The pictures close in on one, the plate's. That the plate itself has only this one can be proved too. We take that on trust."
+],
+[
+"d28",
+"Do we know now how fast it cools? Not from this. A rule for change in time and place together is a subject of its own. We stop here."
+],
+[
+"e01",
+"Let's count. Five times now, an edge has answered for a whole inside. Five results, five formulas, five names. Do we have to remember five things?"
+],
+[
+"e02",
+"We've met them one at a time. We never put them side by side. So, five empty places. And one thing, that moves along the row."
+],
+[
+"e03",
+"It starts as a stretch of time. The ball flies up, from zero to one second. We cut the time into pieces. In each, the ball's height changes, end minus start."
+],
+[
+"e04",
+"Every moment inside ends one piece and starts the next. Plus and minus. They go out in pairs, and two ends stay. Fifteen, minus zero, metres."
+],
+[
+"e05",
+"Now the stretch bends. It's a path, on a hill of energy. The same pairs go out. Two ends stay. For the one who lifts our ball to the top, eighty, minus zero, joules."
+],
+[
+"e06",
+"The path grows wide, and becomes a patch of tiles. Now the inner edges go out in pairs, and what stays is a rim. Eight inside, and eight round the rim."
+],
+[
+"e07",
+"The patch bulges. A sheet, on its wire. The spin through the sheet, two pi. The walk along the wire, two pi."
+],
+[
+"e08",
+"And now the sheet closes. Its rim draws together to a point, and it's gone. There's nothing left to walk along. So is it over?"
+],
+[
+"e09",
+"Cut a window into it, and look inside. There's room. Fill it with boxes. Their shared walls go out, in pairs. And what stays is a skin."
+],
+[
+"e10",
+"It's the very sheet we came with. A moment ago, it was the region. Now, it's the edge."
+],
+[
+"e11",
+"In numbers. The dome, closed by its floor, in a stream that rises with height. What's added inside is two pi, over three. And what goes out through the skin is the same."
+],
+[
+"e12",
+"Now all five at once. One line of light goes over the row. The points inside go out. The edges inside. The walls inside. And five edges are left."
+],
+[
+"e13",
+"And what did we add up inside? Velocity, over time. The slope, along a path. Spin, in a patch. Spin, through a sheet. And what pours out, in a solid."
+],
+[
+"e14",
+"Let the five formulas fade. One sentence is left. What the small pieces change inside, added up, is what shows at the edge."
+],
+[
+"e15",
+"Why does it hold each time? Two reasons, and we know them both. Everything inside that divides two pieces belongs to both of them, with opposite signs. So it goes out."
+],
+[
+"e16",
+"And each piece misses only a vanishing share of its own size, while all the pieces together are only as large as the region. So the misses die faster than the pieces grow in number. For lengths, for areas, and for volumes."
+],
+[
+"e17",
+"Is it more than a likeness? Yes. There is one theorem, for any number of directions, and these are its cases. Its language is a course of its own, so we leave it out. Its reason, you have seen."
+],
+[
+"e18",
+"But the reason has to have something to stand on. So let's break each one, once, and see what was missing."
+],
+[
+"e19",
+"Time first. One over x squared, from minus one to one. The two ends say minus two. But the curve lies above the line everywhere, and its area grows past every bound. What was missing? A curve without a break inside."
+],
+[
+"e20",
+"A path. Once round a circle, in the turning field. The start and the end are the same place. So, zero? The work is two pi. What was missing? A hill under the arrows."
+],
+[
+"e21",
+"A patch. In the swirl that weakens outward, every tile has spin zero. The rim says two pi. What was missing? A field at every place inside."
+],
+[
+"e22",
+"A solid. One source, in a single point. Everywhere else, nothing is added. Yet through the skin goes four pi. The same gap, now in space."
+],
+[
+"e23",
+"And the sheet. Its break is the strangest. Take a band, give it a half twist, and close it to a ring. We lay it round the missing line, without touching it."
+],
+[
+"e24",
+"The flow is fine on all of it. Every tile gives zero. Now follow its rim. Once round, and we're on the other side of the band. Round again, and only now does it close."
+],
+[
+"e25",
+"The rim is one single thread, and it goes round the line twice. Four pi. Not zero."
+],
+[
+"e26",
+"Go to the place where the band joins itself. Along this edge, both threads run the same way. They don't cancel, they double. What was missing? Two sides."
+],
+[
+"e27",
+"Five breaks. Each time, something was missing that the cancelling stands on. And then, inside and edge no longer agree."
+],
+[
+"f01",
+"If the edge carries everything, here's an odd question. What does the edge's own edge carry?"
+],
+[
+"f02",
+"A tile has a rim. A closed thread. Look for its ends. We go round, and round. There are none."
+],
+[
+"f03",
+"Now lay the tile on a hill. The climb along its rim is end minus start, and they're the same place. So, zero. On every tile, however small, and at every tilt. That's why a gradient never spins."
+],
+[
+"f04",
+"A box has a skin. Look for its rim. Here's one edge of the box. Two walls meet in it."
+],
+[
+"f05",
+"Send a thread round each wall. Along the edge, one goes up, the other goes down. They cancel. And so on all twelve edges. A skin has no rim."
+],
+[
+"f06",
+"The curl that goes out through one wall is the walk round that wall. And all those walks together are zero. So no curl ever pours out of a box, however small. The divergence of a curl is zero."
+],
+[
+"f07",
+"Do the letters agree? A gradient has the parts, slope along x, and slope along y. Its spin is the slope of the second along x, minus the slope of the first along y."
+],
+[
+"f08",
+"Those are the two mixed slopes of one height. We saw with four posts that they agree, as long as they're continuous. So their difference is zero."
+],
+[
+"f09",
+"And the divergence of a curl? Six terms. Two with R, two with Q, two with P. Each pair is one mixed slope, once with a plus and once with a minus. All three pairs go."
+],
+[
+"f10",
+"Does it work backwards? No spin anywhere, so there's a hill? We built one like that. Each place got the work of coming there from a fixed pin. That worked because no loop brought a gain."
+],
+[
+"f11",
+"Where every loop can be filled, the hill is there. Round a missing line it isn't. You go once round, and come back one floor higher. So it's the holes that decide."
+],
+[
+"f12",
+"Now go down to the smallest region there is, that has an edge. A short stretch of time. Its edge is two moments."
+],
+[
+"f13",
+"Do you know this strip? It's our ball, filmed on a phone. Two frames light up. One at half a second, one at one second."
+],
+[
+"f14",
+"Eight point seven five metres. And fifteen. All that happened between them shows here, as one difference. Six point two five."
+],
+[
+"f15",
+"Lay all the gaps tip to tail, half second by half second. Up, up, up, up. And down, down, down, down. Eight gaps, and the sum is zero. The ball is on the ground again."
+],
+[
+"f16",
+"And with that, we're back at the first picture of all. The film stops. The ball hangs in the air, sharp and still, at fifteen metres. How fast is it rising?"
+],
+[
+"f17",
+"One frame has no answer. And a phone doesn't have frames as close together as we'd like. But the places in its frames fit a rule. Twenty t, minus five t squared. And the rule has a height for every moment."
+],
+[
+"f18",
+"So our two frames are two points on its curve. Six point two five metres, in half a second. The line through them climbs twelve and a half metres a second."
+],
+[
+"f19",
+"Now the first point moves in on the second. A tenth of a second before, ten and a half. A hundredth, ten point zero five."
+],
+[
+"f20",
+"The line settles into the tangent. Ten metres a second. That's how fast it's rising, in this one picture."
+],
+[
+"f21",
+"The ten slides down, into a second graph. Upward velocity, over time. Every other moment brings its own. Twenty at the start. Zero at the top."
+],
+[
+"f22",
+"Now cover up the places. Keep only the velocities. Where is the ball, after one second? That was the other question."
+],
+[
+"f23",
+"We have to know where it started. On the ground. Then in every small bit of time, it moves by nearly its velocity, times that bit. So we add up thin strips, and make them thinner."
+],
+[
+"f24",
+"The area fills up, from zero to one second. Fifteen. It rises out of the graph, and becomes the post under the ball. Fifteen metres high."
+],
+[
+"f25",
+"So are the two questions the same? Not quite. They undo each other. Velocities are what the places change by. And places are what the velocities add up to, once you know the start."
+],
+[
+"f26",
+"We asked this with one direction. Then with two, and with three. The pieces became tiles, and boxes. The edge became a rim, and a skin. The question stayed."
+],
+[
+"f27",
+"Look at the frames once more. Each held a place, and never a velocity. The velocity came out of the places close by. And the places came back, out of the velocities."
+],
+[
+"f28",
+"What changes inside, is what shows at the edge. Here, the course ends."
+],
+[
+"f29",
+"And the film runs on."
+]
+]

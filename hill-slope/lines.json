@@ -1,0 +1,762 @@
+[
+[
+"a01",
+"Throw the ball once more. How far does it fly? That hangs on how fast it leaves, and on how steeply."
+],
+[
+"a02",
+"So two numbers go in, and one comes out. A bit faster, and it lands further on. A bit steeper, and here it lands shorter. What is a slope then?"
+],
+[
+"a03",
+"There's another place where two numbers go in. And there, we can stand on the answer. A hillside."
+],
+[
+"a04",
+"A needle turns. Pointing east, the ground climbs. Pointing north, it drops. Somewhere between, it's level."
+],
+[
+"a05",
+"One place, and a different answer for every direction. So does the slope here mean anything at all? We leave the needle turning, and first ask what we're standing on."
+],
+[
+"a06",
+"We know this road. A stone marks its start. At x kilometres east, it stands seventy-five x squared, minus twenty-five x cubed, metres above the stone."
+],
+[
+"a07",
+"But land is wider than a road. Let the ground fall away from the road, in the same way on both sides. By fifty metres, times the square of how many kilometres we are off the road. It's a made-up hill, with tidy numbers."
+],
+[
+"a08",
+"So we need a second number. How far north of the road are we? The letter for that would be y. But y is taken. All this time, it was the height."
+],
+[
+"a09",
+"So we say it aloud. From now on, y changes its job. It leaves the upright line, lies down on the floor, and points north. It's an input now, so it turns red."
+],
+[
+"a10",
+"And the height gets a new letter. z, in blue. So z is seventy-five x squared, minus twenty-five x cubed, minus fifty y squared."
+],
+[
+"a11",
+"Put a pin into the map. One east, on the road itself. Seventy-five, minus twenty-five, minus nothing. Fifty metres."
+],
+[
+"a12",
+"Now move it one kilometre north. That takes away another fifty. Zero. This place lies level with the stone, and here our needle stands."
+],
+[
+"a13",
+"From the stone itself, one north. Only the last part is left. Minus fifty. We're below the stone."
+],
+[
+"a14",
+"The rule may use both numbers. But for each place, it gives one height, and only one. That's a function of two inputs. z is f of x and y."
+],
+[
+"a15",
+"Where does it hold? Our map runs from half a kilometre west of the stone, to three east, and one and a half to each side. Beyond that, the rule still gives numbers. But we don't claim any land there."
+],
+[
+"a16",
+"Some rules draw their own border. The square root of four, minus x squared, minus y squared. Further than two from the middle, more than four is taken away. A root of less than zero gives nothing here."
+],
+[
+"a17",
+"But isn't that only two functions, one for each input, added up? For our land, yes. One part knows only x. The other knows only y."
+],
+[
+"a18",
+"For the throw, no. Let the speed be v, and the angle theta. The ball flies for v sine theta over five seconds, and goes v cosine theta across in each one. Multiply, and sine times cosine is half the sine of the doubled angle. So it lands at v squared over ten, times the sine of two theta."
+],
+[
+"a19",
+"At our old angle, take the speed from twenty-five to thirty. The landing spot moves from sixty metres to eighty-six point four. Now throw straight up. The same extra speed moves it by nothing at all."
+],
+[
+"a20",
+"In a sum of two separate parts, the same extra speed would always bring the same extra metres. Here, what one input does depends on the other. So both go into one box together."
+],
+[
+"b01",
+"A pin gives us one height at a time. With one input, we drew a curve, and saw them all at once. But our sheet of paper has no line left for the second input."
+],
+[
+"b02",
+"Try it on flat paper all the same. First the road, where y is zero. Then half a kilometre north. The same curve, twelve and a half metres lower."
+],
+[
+"b03",
+"Then one kilometre north. Fifty lower. Now there are three curves in one frame, and nothing says which one belongs where. The paper has forgotten y."
+],
+[
+"b04",
+"When marks on a wall forgot the time, we pulled them apart sideways. So pull these apart too, back into the depth. Each one to its own y."
+],
+[
+"b05",
+"Now everything has a place. The floor is the map, x to the east, y to the north, in kilometres. And the height stands up from it, in metres."
+],
+[
+"b06",
+"One post, slowly. From the stone, one east. One north. Then up, by what the box says. Here that's zero, a post with no height."
+],
+[
+"b07",
+"At one east and none north, it's fifty. At two and none, a hundred. At two and one, fifty again. At none and one, it hangs fifty down. Each tip says, here, this high."
+],
+[
+"b08",
+"Now a post at every half kilometre. A bed of nails. Then at every tenth. A brush."
+],
+[
+"b09",
+"Our rule makes no jumps, so between two posts there's always another, of nearly the same height. The tips close up into a sheet."
+],
+[
+"b10",
+"The posts may go. One stays, and travels. Its foot is on the map, its tip on the sheet. One height over every place. That's called a surface."
+],
+[
+"b11",
+"How do we read it? Lower a wall of glass, standing along y is one. Where it cuts the sheet, there's a curve we know. The road, lowered by fifty."
+],
+[
+"b12",
+"Another wall, along x is one. There the first two parts are fixed, at fifty. The cut is fifty, minus fifty y squared. An arch."
+],
+[
+"b13",
+"Slide the walls. The whole sheet is made of its slices, side by side. Hold one input still, and what's left is an ordinary curve."
+],
+[
+"b14",
+"But is the hill really that steep? No. The floor is in kilometres, the height in metres. Our drawing is pulled upwards. A hundred metres, over two kilometres, is a gentle swell."
+],
+[
+"b15",
+"And could the sheet fold back over itself? Not this one. Then one place would have two heights, and the box gives only one."
+],
+[
+"c01",
+"Our drawing hides the back of the hill. And it changes, whenever we walk round it. A hiker unfolds a flat piece of paper, and sees it all. How?"
+],
+[
+"c02",
+"Take flat sheets of glass, all level. We hang them twenty metres apart. The first one, at eighty."
+],
+[
+"c03",
+"It cuts the hill in a closed loop, round the top. All places on this loop are eighty metres high. So let it fall to the map, and write eighty beside it."
+],
+[
+"c04",
+"Then sixty. Forty. Twenty. Each loop is wider. And twenty has a second piece, a short arc at the west edge. There the ground climbs again, to nearly twenty-two metres."
+],
+[
+"c05",
+"Now we rise, until we look straight down. And the hill has turned into its own map."
+],
+[
+"c06",
+"A light walks from the line twenty to the line forty. It climbs twenty metres. Another follows the line forty, all the way round. It never climbs at all."
+],
+[
+"c07",
+"A line like this joins places of the same height. It's called a level curve. On a map, a contour."
+],
+[
+"c08",
+"What do crowded lines tell us? Measure along the road. West of the top, from twenty to forty, takes about zero point two nine kilometres."
+],
+[
+"c09",
+"On the east side, only zero point one one. The same twenty metres, in less than half the way. So it's steeper there. Where the lines crowd, the ground is steep."
+],
+[
+"c10",
+"That works only because the steps in height are all equal. And crowded doesn't mean high. Round the top itself, there's plenty of space."
+],
+[
+"c11",
+"Weather maps use the same trick. Their lines join places with the same air pressure. Where they crowd, the pressure changes fast, and the wind is strong."
+],
+[
+"c12",
+"One more sheet, at zero. Its curve runs through our place, one and one, and round the whole hill. And at the stone, it crosses itself."
+],
+[
+"c13",
+"Go down to the stone and look. Along the road, the ground rises both ways. To the north and to the south, it falls. That's a pass."
+],
+[
+"c14",
+"So may level curves cross? Two different heights, never. The crossing would have to be two heights at once. But one height may meet itself, as it does here."
+],
+[
+"d01",
+"The top looks like a dome. The stone sits in a shape we had no word for. Close to it, the cube is tiny, and only the two squares count. One with a plus, one with a minus."
+],
+[
+"d02",
+"So which shapes can two squares make? Take bare x squared, and y squared, and a switch for each sign. All three directions get the same scale now."
+],
+[
+"d03",
+"Both plus. Each wall cuts a parabola that opens upwards. And at one height, x squared plus y squared is fixed. That's a circle. A bowl."
+],
+[
+"d04",
+"Turn both signs. Every height goes over to its opposite. A dome."
+],
+[
+"d05",
+"Now give x squared its plus back. One wall cuts a valley, the other an arch. Between them, the sheet has to twist. This is called a saddle."
+],
+[
+"d06",
+"That's our stone. And its level curve at zero? There, x squared equals y squared. So y is x, or minus x. Two lines that cross."
+],
+[
+"d07",
+"So is a saddle a top, or a valley? Both. A top in one direction, a bottom in the other. That will matter, when we hunt for tops."
+],
+[
+"d08",
+"Now take y away. z is x squared. Isn't that only a curve again? Test a point. Two, seven, four. Four is two squared, so it belongs. And the seven? It was free."
+],
+[
+"d09",
+"So the same parabola stands at every y. It slides along, and leaves a trough."
+],
+[
+"d10",
+"Next, the root of x squared plus y squared. That's the distance from the middle. One out, one high. Two out, two high. A cone. Zoom in on its tip, and it stays sharp."
+],
+[
+"d11",
+"Last, a closed skin. x squared over nine, plus y squared over four, plus z squared, is one. It reaches three this way, two that way, one up. And every wall along an axis cuts an oval. A flattened ball."
+],
+[
+"d12",
+"But over one place, it has a top and a bottom. So it's not the graph of one function. And each of these shapes we knew by its slices. The surface is all of them, side by side."
+],
+[
+"e01",
+"Two inputs used up the floor, and the height took the last direction. But the warmth in a room depends on three numbers. How far east, how far north, how high."
+],
+[
+"e02",
+"So for this chapter, z is an input too, and turns red. Here's an invented rule. The temperature is forty, minus x squared, minus y squared, minus z squared. In degrees, and in metres from the heater."
+],
+[
+"e03",
+"Can we draw its graph? East, north and up are all taken. A post for the answer would need a fourth direction, and there isn't one."
+],
+[
+"e04",
+"So we write the answer at the point itself. One east, two north, two up. One, and four, and four, that's nine. Forty minus nine is thirty-one degrees."
+],
+[
+"e05",
+"Now do that everywhere. Numbers and numbers. All we see is fog."
+],
+[
+"e06",
+"But the map had a trick. Light only the places with one value. Thirty-six degrees. There the three squares add up to four. So all these points are two metres from the heater. The skin of a ball."
+],
+[
+"e07",
+"Turn the dial down to thirty-one. The skin swells to three metres. And it passes our thermometer, at the moment the dial shows its number."
+],
+[
+"e08",
+"Leave them all as thin shells, one inside the other. That's a contour map of a room. At forty degrees, only the heater's own point is left. Above that, nothing."
+],
+[
+"e09",
+"Why did that work? Level curves never needed the height. They mark inputs, and for those there was room. One condition takes one freedom away. Two inputs leave a curve. Three leave a surface."
+],
+[
+"e10",
+"And with a thousand inputs? The rules in this film stay the same. Only the picture stops. So we draw two, and calculate with as many as we like."
+],
+[
+"f01",
+"We want slopes on our land. And a slope is a limit. A limit is where the outputs head, whatever sits at the place itself."
+],
+[
+"f02",
+"On a line, we could come near from two sides. On a map, there are endlessly many roads in."
+],
+[
+"f03",
+"Does that change anything? Here's a rule. x times y, over x squared plus y squared. At the middle, it says zero over zero. So we leave that point out, and ask which height the sheet heads for."
+],
+[
+"f04",
+"A light comes in along the x axis. There, y is zero, so the top of the fraction is zero. Its height is zero, at every step. Along the other axis, the same."
+],
+[
+"f05",
+"It's tempting to write it down. The limit is zero."
+],
+[
+"f06",
+"Now a third light, along the diagonal, where y equals x. On top, x squared. Below, two x squared. One half. At every step, however near."
+],
+[
+"f07",
+"On the other diagonal, minus one half. Where y is two x, it's two over five. Zero point four. Every road brings its own number."
+],
+[
+"f08",
+"Now draw the sheet. It's a fan of level spokes. Two hills, and two valleys, round the ring. Each spoke runs in at its own height."
+],
+[
+"f09",
+"Does it settle, if we go closer? Zoom in ten times. It looks exactly the same."
+],
+[
+"f10",
+"A limit has to be one number, for every way of coming near. Two roads with two numbers, and there is no limit."
+],
+[
+"f11",
+"Then let's test all straight lines! If they agree, we're done. Are we? Here's another rule. x squared y, over x to the fourth, plus y squared."
+],
+[
+"f12",
+"On the diagonal, at a tenth, the height is about zero point one. At a hundredth, zero point zero one. It heads for zero."
+],
+[
+"f13",
+"On any other line, y is m times x. An x squared cancels everywhere. Left on top is m times x, and that goes to zero. Below stands x squared plus m squared, and that goes to m squared. So the height goes to zero. On the two axes, it's zero anyway."
+],
+[
+"f14",
+"Every straight line says zero. And now a light comes in along a parabola. y is x squared. On top, x to the fourth. Below, two of them. One half, all the way in."
+],
+[
+"f15",
+"So must we test all roads? To say no, two roads are enough. To say yes, testing never ends."
+],
+[
+"g01",
+"We need a reason that doesn't care about roads at all. Take a new rule. x squared y, over x squared plus y squared. Again, the middle is left out."
+],
+[
+"g02",
+"Look at its parts. x squared, over x squared plus y squared. That's one piece, out of a sum of two squares. A share. So it lies between zero and one, wherever we stand."
+],
+[
+"g03",
+"So the output is a share of y. In size, it can't be more than y itself."
+],
+[
+"g04",
+"And y is one leg of a right triangle. Its long side is d, our distance from the middle. A leg is never longer than the long side."
+],
+[
+"g05",
+"So the output is never further from zero than d. And d never asks which road we took."
+],
+[
+"g06",
+"Build it. Round the middle, a disc with radius d. Over it hangs a lid at height d. Under it, another at minus d. The sheet over the disc lies between them."
+],
+[
+"g07",
+"Now the disc shrinks, and the lids close with it. Lights run in on lines, on parabolas, in spirals. All of them are caught. The height is squeezed to zero."
+],
+[
+"g08",
+"And there's the word unbroken, continuous. It carries over as it was. The limit is there, and it's the value at the point. Only that now, every road has to agree."
+],
+[
+"g09",
+"Our land passes at once. x and y have no breaks. And sums and products of such rules have none."
+],
+[
+"g10",
+"So do we need such a trick each time? No. If all the parts are unbroken there, and nothing below a line goes to zero, we put the numbers in. Otherwise, we need a fence like this one, or another reason."
+],
+[
+"h01",
+"Back to our place, one east and one north. The needle gives another answer in every direction. So start with the two easiest. Due east, and due north."
+],
+[
+"h02",
+"We walk a tenth of a kilometre east, and rise about seven and a half metres. That's seventy-four point seven five for each kilometre. With a hundredth, it's seventy-four point nine nine seven five."
+],
+[
+"h03",
+"Now a tenth north. We lose ten and a half metres. That's minus a hundred and five for each kilometre. One place, two walks. One number can't serve both."
+],
+[
+"h04",
+"We lower a glass wall through our place, running east. On it, there's only one curve. And y is one, everywhere on this wall."
+],
+[
+"h05",
+"Swing it to the front. Seventy-five x squared, minus twenty-five x cubed, minus fifty. The y is frozen, so it turns grey. This is an ordinary curve."
+],
+[
+"h06",
+"And its slope we can find. A hundred and fifty x, minus seventy-five x squared. The fifty stands still, so it adds nothing. At one, that's seventy-five. We lay a purple rod on the hill, with that slope."
+],
+[
+"h07",
+"The other wall runs north. Now x is frozen, at one. Fifty, minus fifty y squared. Its slope is minus a hundred y. At one, minus a hundred. The second rod."
+],
+[
+"h08",
+"So nothing new had to be invented. With one input held still, only one is left. And for one input, we know what a slope is."
+],
+[
+"h09",
+"Does a frozen letter always vanish? No. Take x squared y. The y stays, as the five would stay in five x squared. The slope eastward is two x y. Only when it stands alone, it adds nothing, like a loose fifty."
+],
+[
+"h10",
+"But is that honest? Who walks exactly east? It isn't the whole answer. It's two true answers, out of endlessly many."
+],
+[
+"i01",
+"Seventy-five, and minus a hundred. They belong to one place. Go somewhere else, and there are other numbers."
+],
+[
+"i02",
+"On the road at one, it's seventy-five and zero. At the top, both are zero. At two and a half, it's minus ninety-three point seven five eastward."
+],
+[
+"i03",
+"So each of the two slopes is again a rule with two inputs. Eastward, a hundred and fifty x, minus seventy-five x squared. Northward, minus a hundred y."
+],
+[
+"i04",
+"We need a way to write them, and it has to say what moved. The d becomes round. We say, partial z by partial x. The round d is a warning. Something here is being held still."
+],
+[
+"i05",
+"There's a shorter form. f, with a small x below it. The small letter names the one that moves. For the other slope, a small y."
+],
+[
+"i06",
+"What does it count in? Metres of height, for each kilometre of map. For the throw, the two slopes don't even have the same unit."
+],
+[
+"i07",
+"First the speed moves, and the angle is held. v squared over ten has the slope v over five. Times the sine of two theta. That's five, times zero point nine six. Four point eight metres, for each metre per second."
+],
+[
+"i08",
+"Then the angle moves. The sine turns into the cosine, and the two inside comes out in front. So v squared over five, times the cosine of two theta. That's minus thirty-five metres, for each radian."
+],
+[
+"i09",
+"A radian is a big turn. One degree is only pi over a hundred and eighty of it. So we lose about zero point six one metres, for each degree. Past forty-five degrees, a steeper throw falls short."
+],
+[
+"i10",
+"Does the warning matter? Take x times y, at one and two. Hold y, and the slope is two. Now let y go along, and walk where y is two x. The height is two x squared, and its slope at one is four."
+],
+[
+"i11",
+"The same place, the same small step in x, and another number. Because this time, y wasn't held. How much for one more x, means nothing, until we say what the others do."
+],
+[
+"i12",
+"Then can I cancel the partial x, as I did with d x? No. Partial z, standing alone, doesn't say what was held. So the whole sign stays together."
+],
+[
+"j01",
+"The slopes change from place to place. So they have slopes themselves. But now each one can change in two directions."
+],
+[
+"j02",
+"To see it clearly, take the sheet z is x times y. On it lies one short rod, pointing east."
+],
+[
+"j03",
+"First, move the rod east, the way it points. On our land, it tips as the road bends. That's the old slope of the slope, now along a slice. We write a small x twice."
+],
+[
+"j04",
+"On x times y, it doesn't tip at all. With y held, the height is a fixed number times x. A straight line. Northward, the same. Zero, and zero. So is this sheet flat?"
+],
+[
+"j05",
+"Now let the rod point east, but carry it north. At y is zero, it lies level. At one, it has slope one. At two, slope two. It turns, like the steps of a winding stair."
+],
+[
+"j06",
+"That's the twist. First the slope with x. Then, how that slope changes with y. We write a small x, then a small y. Here, the twist is one."
+],
+[
+"j07",
+"Now lay all the rods down together. Every one is dead straight. Side by side, they make a twisted sheet."
+],
+[
+"j08",
+"So twist isn't bending. Along both axes, this sheet runs straight. And still, it isn't flat. On the diagonal, it even curves."
+],
+[
+"j09",
+"And our land? Carry its rod north. Seventy-five on the road. Seventy-five one kilometre further. It keeps its tilt. There, the twist is zero."
+],
+[
+"j10",
+"Two slopes, and two directions for each to change in. Two times two is four. Two of them measure the bend along a slice. Two measure the twist between slices."
+],
+[
+"k01",
+"There were two twists. East first and then north, or north first and then east. They ask two quite different things. Try x squared y."
+],
+[
+"k02",
+"Slope with x. Two x y. How does that change with y? By two x. Now the other order. Slope with y. x squared. How does that change with x? By two x. The same. Why?"
+],
+[
+"k03",
+"Let's look for one quantity that both orders lead to. At one and one, lay a small square on the map. Its sides are a tenth. At each corner stands a post."
+],
+[
+"k04",
+"At the near corner, one. To the east, one point two one. To the north, one point one. At the far corner, one point three three one."
+],
+[
+"k05",
+"East first. Along the lower edge, going east brings zero point two one. Along the upper edge, zero point two three one. So how much did the eastward rise grow, by going north? Zero point zero two one."
+],
+[
+"k06",
+"North first. Along the left edge, going north brings zero point one. Along the right edge, zero point one two one. The difference is zero point zero two one. The same number again."
+],
+[
+"k07",
+"No accident. Look at the four posts. The far corner counts plus. The two at the sides, minus. The near one, plus. Both ways ask for this one sum. Only the brackets sit differently."
+],
+[
+"k08",
+"Now divide by both steps. A tenth times a tenth is a hundredth. That gives two point one. Shrink the square, and it closes in on two."
+],
+[
+"k09",
+"But why must that be a twist? Take the lower and the upper edge together. Between them runs a bar. It's the upper height, minus the lower height."
+],
+[
+"k10",
+"We move it east. It grows from zero point one, to zero point one two one. And only x changes. So somewhere on the way, its slope is exactly the average. We know that from the road. Its growth is the step, times this slope."
+],
+[
+"k11",
+"And the slope of a difference is a difference of slopes. The eastward slope above, minus the eastward slope below. That is a change of one slope, going north. So we use the same theorem once more, northwards."
+],
+[
+"k12",
+"Out comes how the eastward slope changes with y, at some place inside the square, times both steps. So the four posts, divided by the area, are exactly a twist, somewhere in the square."
+],
+[
+"k13",
+"Start with the left and the right edge instead, and we get the other twist, at some other place inside. Now the square closes. Both places slide to the corner. If the twists don't jump there, both must become the same number."
+],
+[
+"k14",
+"And if they do jump? Then it can go wrong. x y, times x squared minus y squared, over x squared plus y squared. At the middle, we set it to zero."
+],
+[
+"k15",
+"From the middle, lay a rectangle. h wide, k high. Three of its corners lie on the axes, and there the rule is zero. So only the far post counts. We divide it by h times k. What stays is h squared minus k squared, over h squared plus k squared."
+],
+[
+"k16",
+"Close the width first, and only the k parts are left. Minus one. Close the height first, and it's plus one. Two orders, two answers. Close to the middle, these twists never settle on one number."
+],
+[
+"k17",
+"Must we check this each time? For rules built from powers, sines and exponentials, no. Their slopes are made of the same things, and those don't jump, where nothing below a line is zero."
+],
+[
+"l01",
+"Back on our hill, two rods are waiting. Seventy-five, and minus a hundred. Close in, a curve became a line. What does a hill become?"
+],
+[
+"l02",
+"A flat sheet floats above. Let it land on one rod only. It still swings about it, like a door."
+],
+[
+"l03",
+"The second rod stops it. Two crossed directions fix a flat sheet. If any flat sheet fits here, it's this one."
+],
+[
+"l04",
+"How high is it? We start at our height, zero. A step h to the east changes it by seventy-five h. Then a step k to the north, by minus a hundred k."
+],
+[
+"l05",
+"But the second step begins somewhere else. Is it still minus a hundred there? On a flat sheet, yes. Its slopes are the same everywhere. So the two changes add."
+],
+[
+"l06",
+"Written with the places, z is zero, plus seventy-five, times x minus one, minus a hundred, times y minus one. It's the tangent line's rule, with one more part. The sheet is called the tangent plane."
+],
+[
+"l07",
+"Test it. A tenth east, and a tenth north. The sheet says minus two and a half metres. The hill, minus three point zero two five."
+],
+[
+"l08",
+"A hundredth each way. The sheet says minus zero point two five. The hill, minus zero point two five five. Ten times nearer, and the gap is about a hundred times smaller."
+],
+[
+"l09",
+"Go in closer still. The bend of the hill fades. Its contours straighten, and lie evenly spaced. That's the map of a flat slope. Hill and sheet fall together."
+],
+[
+"l10",
+"So do two rods always give a sheet that fits? No. They only name the one candidate. What happens between the rods, nobody has checked."
+],
+[
+"m01",
+"Here's a rule that sets the trap. x times y, over the root of x squared plus y squared. That's the distance, below. And at the middle, it's zero."
+],
+[
+"m02",
+"On both axes, one of the letters is zero, so the height is zero. Both rods lie flat. The only candidate is the floor itself. It looks fine."
+],
+[
+"m03",
+"Now a light goes out along the diagonal. A tenth east, a tenth north. It has gone about zero point one four one. And the surface stands zero point zero seven one above the floor. That's half of its way."
+],
+[
+"m04",
+"Zoom in ten times. The gap is ten times smaller. But so is the way. Again, half. A hundred times. Half. This slanted ridge never lies down."
+],
+[
+"m05",
+"So a small gap isn't enough. Every gap gets small. It must be small even compared with the way we went. That was already the test for the tangent. Now the way is the distance, in any direction."
+],
+[
+"m06",
+"How does our land do? A step h east, and k north. We open the brackets, and take away the flat sheet. What's left is minus twenty-five h cubed, minus fifty k squared."
+],
+[
+"m07",
+"Neither h nor k is longer than the distance d. And below one, a cube is smaller than a square. So the gap is at most seventy-five d squared. Divide by the way, d. Seventy-five d. That dies out, on every road at once."
+],
+[
+"m08",
+"Draw both, over the distance. How big is the gap, compared with the way? For our land, it goes to zero. For the ridge, on the diagonal, it stays at a half."
+],
+[
+"m09",
+"When it goes to zero on every road, the function is called differentiable at that place. That means, one flat sheet really fits."
+],
+[
+"m10",
+"Then what were the two slopes of the ridge worth? They're true. Along two lines. They say nothing about the ground between."
+],
+[
+"m11",
+"The same goes wrong at the tip of a cone, and at a cliff. No flat sheet fits there, however close we go."
+],
+[
+"n01",
+"With our land, we were lucky. We could write out the whole gap. For most rules, we can't. Is there a sign we could read off the formula?"
+],
+[
+"n02",
+"Take a slanted step, h east and k north. It crosses the walls of glass at an angle. There's no slice we know along it."
+],
+[
+"n03",
+"So we don't walk it that way. First east, then north. The end is the same, and so is the total change in height. But now each leg lies on a slice."
+],
+[
+"n04",
+"And on a slice, we know something. Somewhere on the leg, the slope is exactly the average. So the change along it is this slope, times the length of the leg. A dot marks the place on each."
+],
+[
+"n05",
+"The flat sheet does nearly the same. It uses the same h and the same k. But it takes both slopes at our own place. So the whole gap comes from slopes, taken a little way off."
+],
+[
+"n06",
+"So the gap is, what the first slope is off, times h, plus what the second is off, times k. Compare it with the way. Neither leg is longer than the slanted step. So gap over way is at most the two errors together."
+],
+[
+"n07",
+"Now shrink the step. The dots slide home. And if the slopes don't jump at our place, both errors go to zero. So the gap dies out, faster than the way. The sheet fits."
+],
+[
+"n08",
+"That's the sign. Both slopes exist all around the place, and are continuous there. Then the function is differentiable. No roads to test."
+],
+[
+"n09",
+"And the ridge? There, the slope eastward is one, at every place on the line to the north. On the line to the east, it's zero. Right up to the middle. It jumps there, and the promise is off."
+],
+[
+"n10",
+"And if the slopes do jump, is it always bad? Then we don't know. The test is enough, but it isn't needed. A few functions fail it, and a flat sheet fits all the same. For those, we go back to the gap."
+],
+[
+"o01",
+"Now we know when to trust the flat sheet. What does it give us? Take a tin. Its radius is three centimetres, its height ten. But each of them may really be a tenth more than we measured."
+],
+[
+"o02",
+"We want the volume. Pi, times the radius squared, times the height. We write a capital H, since the small one is a step. Which of the two errors does more harm?"
+],
+[
+"o03",
+"Both are a tenth. So surely both count the same?"
+],
+[
+"o04",
+"Let only the radius grow. A thin coat goes round the wall. H is held, so the slope is two pi r, times H. About a hundred and eighty-eight and a half. Times a tenth, that's about eighteen point eight five cubic centimetres."
+],
+[
+"o05",
+"Now only the height. A thin disc on top. Here r is held, and the slope is pi r squared. Times a tenth, about two point eight three."
+],
+[
+"o06",
+"The radius does more than six times the harm. So if you can measure only one of them better, take the radius."
+],
+[
+"o07",
+"And both together? Coat plus disc, about twenty-one point seven. The true growth is about twenty-two point two. About half a cubic centimetre is missing. That's mostly the coat's own thickening, and a thin ring at the rim, where both changed. Small times small."
+],
+[
+"o08",
+"So near a place, a smooth function is almost a flat sheet. And on a flat sheet, changes add. Slope times step, plus slope times step."
+],
+[
+"o09",
+"Back to the throw. Half a metre per second too fast. Half of four point eight is plus two point four metres. And two degrees too steep. About minus one point two."
+],
+[
+"o10",
+"Together, the sheet says sixty-one point two metres. The true landing is sixty-one point zero. The two errors partly undo each other."
+],
+[
+"o11",
+"May we use it for big changes? Double both sizes of the tin. The sheet says, eight hundred and forty-eight more. The truth is one thousand nine hundred and seventy-nine. By then, the slopes themselves have changed."
+],
+[
+"o12",
+"So does the slope of a hill mean anything? One number, no. But where the ground is smooth, one flat sheet does, and two numbers hold it."
+],
+[
+"o13",
+"And on it, the needle still turns. East, seventy-five. North, minus a hundred. Those two we can read."
+],
+[
+"o14",
+"And all the directions between?"
+]
+]

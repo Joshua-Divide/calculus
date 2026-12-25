@@ -1,0 +1,810 @@
+[
+[
+"a01",
+"Here's our ball again, at the top of its flight. It climbs at zero. And still it flies, fifteen metres a second across."
+],
+[
+"a02",
+"Two numbers, for one motion. Can we make them one thing? A thing we can add, and multiply?"
+],
+[
+"a03",
+"We start with something you can feel. A pull. A ring, two ropes, and a scale that holds against them."
+],
+[
+"a04",
+"One rope pulls with three newtons, the other with four. Both to the right. The scale shows seven."
+],
+[
+"a05",
+"Now one of them swings round, and pulls to the left. The same three, the same four. The scale shows one."
+],
+[
+"a06",
+"And in between? We stop at a right angle. Three and four. What does the scale show now?"
+],
+[
+"a07",
+"Five. So the size of a pull isn't enough. We have to know which way it goes."
+],
+[
+"a08",
+"Leave the ropes for a moment, and take a walk. Three to the right, one up. We draw it as an arrow, from the start to the end."
+],
+[
+"a09",
+"Now carry the arrow somewhere else, without turning it. It's still three across, and one up. It says how we moved. It doesn't say where we were."
+],
+[
+"a10",
+"So we may hang a second arrow on its tip. One across, two up. Where do both walks together end?"
+],
+[
+"a11",
+"Four across, and three up. The steps across have been added, and the steps up have been added. Each kind for itself."
+],
+[
+"a12",
+"Now the other order. First the second arrow, then the first. We go round the other side, and end on the same tip. It has to be so. One plus three is three plus one."
+],
+[
+"a13",
+"An arrow like this is called a vector. Its numbers are its components."
+],
+[
+"a14",
+"But isn't four, three, a place on the plane? The same two numbers can name either. A place is where you are. A vector is how you moved. The arrow that starts at zero joins the two."
+],
+[
+"a15",
+"Back to the ring. One pull is three across, and nothing up. The other is nothing across, and four up. Added like walks, that's three across and four up."
+],
+[
+"a16",
+"That's the long side of a right triangle. Nine and sixteen are twenty-five. So its length is five. The scale was right."
+],
+[
+"a17",
+"That pulls add like walks is not something arithmetic could tell us. We had to look at the scale. But it holds, for every pair of ropes."
+],
+[
+"b01",
+"We can join two moves. Can we also double one? Hang the same arrow on its own tip. Six across, two up. The same line, and twice as long."
+],
+[
+"b02",
+"So two times an arrow doubles both of its numbers. Half of it halves both. The tip slides along the line, and the direction stays."
+],
+[
+"b03",
+"And past zero, to minus one? Three back, and one down. The arrow has turned round."
+],
+[
+"b04",
+"Hang it on the first one, and it brings us home. What's left is zero, zero. An arrow with no length."
+],
+[
+"b05",
+"Now a real question. Here's a place, called A, and here's another, called B. From home, we know the way to each. But what's the way from A to B?"
+],
+[
+"b06",
+"Try adding them. We land at four across, three up. That's nowhere near."
+],
+[
+"b07",
+"So walk what we know. From A, go back home. Then go out to B. Back home is minus the first arrow. Then comes the second."
+],
+[
+"b08",
+"Join the two moves. Three back and one forward, is minus two across. One down and two up, is one up. That's the arrow from A to B."
+],
+[
+"b09",
+"B minus A. Where we end, minus where we start. It's the rule for every change, only twice. Once across, and once up."
+],
+[
+"b10",
+"Turned round, A minus B, gives two across and one down. The same line, walked the other way."
+],
+[
+"c01",
+"Two winds. One blows four across and three up, in metres a second. The other, eight across and six up. What do they share?"
+],
+[
+"c02",
+"The first has the length five. The second, sixty-four and thirty-six, that's a hundred. So it's ten long. We write a length with two bars, as before, for how far from zero."
+],
+[
+"c03",
+"Cut the first into five equal parts, and the second into ten. Keep one part of each. They cover each other."
+],
+[
+"c04",
+"Zero point eight across, zero point six up. Its length is one. Zero point six four, plus zero point three six."
+],
+[
+"c05",
+"Why did the direction survive? We divided both numbers by the same length. The whole triangle shrinks, and its corners stay."
+],
+[
+"c06",
+"So each arrow comes apart in two. How much, times which way. Ten, times the short arrow, gives us the strong wind back."
+],
+[
+"c07",
+"Turn the short arrow through all directions. Its tip runs round the circle of radius one. Our old wheel. So every direction is one point on it, with a cosine across and a sine up."
+],
+[
+"c08",
+"Only one arrow has no direction. Zero, zero. We'd have to divide by its length, and that's zero."
+],
+[
+"d01",
+"A crate on a level floor. A rope pulls it, with a steady ten newtons. We drag it three metres. How much work does the rope do?"
+],
+[
+"d02",
+"When we pulled a spring, work was force times way. That would be ten times three. Thirty. But there, the force lay along the way."
+],
+[
+"d03",
+"Turn the rope straight up. It still pulls with ten newtons. And the crate doesn't move along the floor at all. Then thirty can't be right."
+],
+[
+"d04",
+"Back to a slant. Sixty degrees, between the rope and the floor. Pulls join like walks. So we may swap this one for two others. One along the floor, and one straight up."
+],
+[
+"d05",
+"The upright one has no share in the way. We've seen that. Only the one along the floor counts. As long as the crate doesn't lift off."
+],
+[
+"d06",
+"It's the shadow of the rope, dropped straight down onto the floor. Ten is the long side, and the shadow lies next to the angle. So it's ten times the cosine of sixty. Five newtons."
+],
+[
+"d07",
+"Five newtons, times three metres. Fifteen newton metres, or joules."
+],
+[
+"d08",
+"Lean the rope further. The shadow shrinks. Upright, there's no shadow, and no work."
+],
+[
+"d09",
+"And past upright? At a hundred and twenty degrees, the shadow points backwards. Minus five. Times three, that's minus fifteen. This pull takes away from the motion."
+],
+[
+"d10",
+"Now swap the jobs. Let the way throw its shadow onto the rope. Three times the cosine of sixty is one and a half. Times ten. Fifteen again."
+],
+[
+"d11",
+"So here's one number, made from two arrows. The length of the first, times the length of the second, times the cosine of the angle between them. We write it with a dot. u dot v."
+],
+[
+"d12",
+"Bracket it one way, and it's the shadow of u, times v. Bracket it the other way, and it's u, times the shadow of v. One product. So the order doesn't matter."
+],
+[
+"d13",
+"So is this number the shadow? Not quite. It's the shadow, times the length it falls on. If that length is one, then it's the shadow itself."
+],
+[
+"d14",
+"And we've met it before. In the triangle without a right angle, the correction was two a b, times the cosine. That was twice this number."
+],
+[
+"e01",
+"Ropes come with an angle. Arrows usually come as numbers. Four across, three up. And, three across, four up. What's their dot?"
+],
+[
+"e02",
+"Both are five long. But we don't know the angle, so we have no cosine. Must we go and measure it?"
+],
+[
+"e03",
+"Draw the line of v on, far out. It'll catch the shadow. Now turn the whole page, until that line lies level."
+],
+[
+"e04",
+"The shadow of u falls here. How long is it? We don't know. But we know how to walk u. Four across, then three up. So let each leg throw its own shadow."
+],
+[
+"e05",
+"How much does \"across\" lean along this line? v is three across, on a length of five. So the cosine of that angle is three fifths. Zero point six."
+],
+[
+"e06",
+"In the same way, \"up\" leans along it by four fifths. Zero point eight."
+],
+[
+"e07",
+"So the leg of four throws four times zero point six. That's two point four. The leg of three throws three times zero point eight. Two point four again."
+],
+[
+"e08",
+"End to end, they fill the shadow of u. Four point eight. No angle was measured."
+],
+[
+"e09",
+"And the shadow, times the length of v. Four point eight times five is twenty-four."
+],
+[
+"e10",
+"But look what the five does. It goes into both pieces first. Zero point six times five was three. Zero point eight times five was four. So it's four times three, plus three times four."
+],
+[
+"e11",
+"Across times across, plus up times up. That's all we need."
+],
+[
+"e12",
+"Does it survive a leg that runs backwards? Take three back, and four up. The first shadow is minus one point eight. The second is three point two. That leaves one point four."
+],
+[
+"e13",
+"Times five is seven. And the rule says, minus nine, plus sixteen. Seven. The signs look after themselves."
+],
+[
+"e14",
+"We can see it in the algebra, too. An arrow is so much of \"across\", plus so much of \"up\". When walks are joined, their shadows join. And either arrow may cast the shadow. So the product opens like two brackets."
+],
+[
+"e15",
+"Four pieces. Across with up stands square. So those two are zero. Across with across lies along, with length one, and so does up with up. Only the matching pairs are left."
+],
+[
+"e16",
+"That needs axes that stand square, with the same unit on both. On a crooked grid, the mixed pieces would stay."
+],
+[
+"e17",
+"One more check, from another side. The gap between the two tips is one across, one down. Its square is two. And the hinge rule says, twenty-five, plus twenty-five, minus twice twenty-four. Two."
+],
+[
+"e18",
+"So two arrows go in, and what comes out is no arrow. It's one number. That's why it's called the dot product, and not the dot arrow."
+],
+[
+"f01",
+"Turn the question round. Now we know the numbers, and we want the angle. Is this corner sharp, square, or blunt?"
+],
+[
+"f02",
+"Let the second arrow turn. The bar shrinks. At three back, four up, we get minus twelve, plus twelve. Zero."
+],
+[
+"f03",
+"And a square corner snaps in. When there's no shadow, the arrows stand at a right angle."
+],
+[
+"f04",
+"Turn on. Four back, three up. Minus sixteen, plus nine. Minus seven. Now the corner is blunt."
+],
+[
+"f05",
+"So the sign alone tells us. Plus is sharp, zero is square, minus is blunt. Lengths are never negative. So the sign can only come from the cosine. And up to half a turn, the cosine is zero at ninety degrees only."
+],
+[
+"f06",
+"And the angle itself? Divide by both lengths, and only the cosine is left. For twenty-four, that's twenty-four over twenty-five. Zero point nine six."
+],
+[
+"f07",
+"Which angle has this cosine? Ask the arccosine. About sixteen point two six degrees. For minus seven, it's about a hundred and six point two six."
+],
+[
+"f08",
+"An old rule comes back. Two lines stood square when their slopes multiplied to minus one. Write each slope as an arrow. One across, and the slope up."
+],
+[
+"f09",
+"Their dot product is one, plus m times n. Square means zero. So m times n is minus one. The same rule. But an upright arrow has no slope, and the dot product still works."
+],
+[
+"f10",
+"And if one of them is the zero arrow? Then the number is zero, but there's no angle. We agree to call it square to everything. That saves us an exception."
+],
+[
+"g01",
+"The dot product counts what lies along. The part that stands across, we threw away each time. What is it good for?"
+],
+[
+"g02",
+"Take our first two arrows again. Three across, one up. One across, two up. They span a tile. How big is it?"
+],
+[
+"g03",
+"Side times side? That's about seven point zero seven. But fold the two arrows together. The sides stay as long as they were, and the tile is gone. So that rule fails."
+],
+[
+"g04",
+"Then count. Draw a box around it. Four wide, three high. Twelve. Now take away what isn't tile."
+],
+[
+"g05",
+"Two triangles of one and a half. Two of one. And two little squares of one. That's seven. Five are left for the tile."
+],
+[
+"g06",
+"With letters, the same pieces go. The first arrow is a across, b up. The second is c across, d up. What's left is a times d, minus b times c."
+],
+[
+"g07",
+"With our numbers, three times two, minus one times one. Five. But that drawing needs both arrows to point right and up. Is there a way that always works?"
+],
+[
+"g08",
+"Hold the first arrow. Slide the far side of the tile along its own line. The base stays, and the height stays. So the area stays, too."
+],
+[
+"g09",
+"We stop when the second arrow stands upright. We've taken away one third of the first. So it's nothing across, and five thirds up."
+],
+[
+"g10",
+"Now the measuring is easy. Straight across, the tile is three wide. And everywhere, it's five thirds high. Three times five thirds. Five."
+],
+[
+"g11",
+"In letters, we take away c over a, times the first arrow. The second keeps d, minus b c over a. Times the width, a, it's a d minus b c. The same, wherever the second arrow points."
+],
+[
+"g12",
+"And if the first arrow is upright? Then we can't slide it so. We'd divide by zero. But then the tile is b high, and c wide. And with a at zero, the rule says the same size."
+],
+[
+"g13",
+"Now swing the second arrow across the first. The tile gets thin. It goes flat. Zero. Then it opens on the other side, and the rule says minus five."
+],
+[
+"g14",
+"An area below zero? The size is the area, five. The sign tells us the turn. Plus, if the second arrow lies to the left of the first. Minus, if it lies to the right."
+],
+[
+"g15",
+"This number has a name. It's the determinant of the two arrows."
+],
+[
+"g16",
+"Put both numbers side by side. For four, three, and three, four, the dot product was twenty-four. The determinant is sixteen minus nine. Seven."
+],
+[
+"g17",
+"The tile is base, times straight height. And that height is a sine. So one number took the cosine, the other takes the sine, of the same angle."
+],
+[
+"g18",
+"Then their squares must add up. Twenty-four squared, and seven squared, make six hundred and twenty-five. That's five times five, squared. What lies along, and what stands across. Together, they hold everything."
+],
+[
+"h01",
+"All this happened on a flat sheet. Now look straight down on it. Here's a drone, above the point two across, three up."
+],
+[
+"h02",
+"And here's another one. You can't see it? It's exactly above the first."
+],
+[
+"h03",
+"Tip the sheet, until it lies there like a floor. And the one dot comes apart. One drone is low, the other is high."
+],
+[
+"h04",
+"So we have to change something. What used to be up the page, now runs away from us, into the room. That's still y, but it isn't up any more. So it turns red, like x."
+],
+[
+"h05",
+"And out of the floor, a third axis grows. We call it z. That's up now, and up stays blue."
+],
+[
+"h06",
+"How do we get to the high drone? Two to the right. Three into the room. And six up. Two, three, six."
+],
+[
+"h07",
+"A dot in space could be anywhere on our line of sight. So from now on, every point gets a post, down to the floor. The foot says where. The post says how high."
+],
+[
+"h08",
+"And the order? Go up first, then into the room, then right. We run along other edges of the same box. There are six orders, and all of them end in this corner."
+],
+[
+"h09",
+"Could we save the third number? No. Whatever we mix from steps on the floor, we stay on the floor. Up can't be made from the other two. So it needs a number of its own."
+],
+[
+"i01",
+"Along the edges, it's two, three, and six metres. A drone doesn't follow edges. How long is the straight way?"
+],
+[
+"i02",
+"We only know right triangles that are flat. So find one. On the floor, there's one. Two and three. Four plus nine is thirteen. So the floor way is the root of thirteen."
+],
+[
+"i03",
+"We leave the root as it is. Because now this line becomes the ground of a second triangle. And its other side is the post. Six."
+],
+[
+"i04",
+"The post stands square on the floor. So it's square to every line in it. We may use Pythagoras again. Thirteen, plus thirty-six, is forty-nine. The straight way is seven."
+],
+[
+"i05",
+"Why no cube root, in three dimensions? Because both triangles were flat. And flat triangles work with squares."
+],
+[
+"i06",
+"From any place to any other, use the changes. From one, one, two, to three, four, eight. The changes are two, three, six. So again, it's seven."
+],
+[
+"i07",
+"Now all the points that are seven away from zero. x squared, plus y squared, plus z squared, is forty-nine. The points close up into the skin of a ball. That's called a sphere."
+],
+[
+"i08",
+"And our arrows? They get a third number. Adding, doubling, and turning round go on as before, number by number. Three legs in place of two."
+],
+[
+"i09",
+"The dot product, too. The third leg throws a third shadow on the line. So there's a third pair. Up times up. And no new mixed pairs, because up stands square on the floor."
+],
+[
+"i10",
+"Two arrows from one point always lie in one flat sheet. So their shadow, and their angle, mean what they meant before."
+],
+[
+"i11",
+"Try it. Two, three, six, and three, minus six, two. That's six, minus eighteen, plus twelve. Zero. From here, you'd never guess. So swing round, until we face the sheet."
+],
+[
+"j01",
+"Up to now, our tiles lay flat. Here's one that doesn't. A roof tile. One edge goes two to the right, and one up. The other goes three into the room, and one up."
+],
+[
+"j02",
+"Its area isn't enough any more. We also want to say how it's tilted. Both, in one thing. How do you tell somebody the tilt of a roof?"
+],
+[
+"j03",
+"Try an arrow that lies in the tile. But which? There's this one, and this one, and this one. Endlessly many, and none is better than the others."
+],
+[
+"j04",
+"So stand an arrow on the tile. Like a mast on a deck. Lean it, until its corner with the first edge is square. And lean it again, until its corner with the second is square, too."
+],
+[
+"j05",
+"Now it's stuck. There's only this one line. Look at the tile from its edge. It's a thin stroke, and the mast stands straight on it."
+],
+[
+"j06",
+"Is it square to the other arrows in the tile as well? Take any one of them. Draw parallels to the two edges. They cut off so much of u, and so much of v."
+],
+[
+"j07",
+"So the arrow is some of u, plus some of v. With the mast, each piece gives zero. And zero plus zero is zero. So the mast is square to the whole sheet."
+],
+[
+"j08",
+"So the mast's line holds the tilt. And its length is still free. We let it carry the area. Make the tile twice as wide, and the mast doubles."
+],
+[
+"j09",
+"Close the edges. The tile shrinks to nothing, and the mast shrinks with it. If both edges lie on one line, there's no tile, and no mast."
+],
+[
+"j10",
+"One choice is left. Up, or down? Both are square to the tile."
+],
+[
+"j11",
+"Take an ordinary screw. Turn it from the first edge to the second, the short way round. The way it moves is our side."
+],
+[
+"j12",
+"Swap the two edges, and the screw turns the other way. The mast flips over. The screw is a choice. We make it once, and keep it."
+],
+[
+"j13",
+"This mast is called the cross product. u cross v."
+],
+[
+"j14",
+"The dot product gives a number, what lies along. The cross product gives an arrow, and its length is what stands across. On a flat page, there'd be no room for it. It needs the third direction."
+],
+[
+"k01",
+"We know what the mast has to do. But of its three numbers, we don't know a single one. What we have is the two edges. Two, zero, one. And zero, three, one."
+],
+[
+"k02",
+"Try the easy thing. Multiply what matches, and don't add. Zero, zero, one. An arrow straight up."
+],
+[
+"k03",
+"Hold it against the first edge. The dot product is one. Not zero. So it isn't square to the tile. That fails."
+],
+[
+"k04",
+"Then ask for one number at a time. How far does the mast go up? Shine a light on the tile, from straight above, and look at the floor."
+],
+[
+"k05",
+"In the shadow, the heights are gone. Two, zero. And zero, three. That's a flat tile, so the determinant gives its area. Six. Seen from above, the second edge lies to the left of the first. So it's plus."
+],
+[
+"k06",
+"Six is the shadow. Is it also how far the mast goes up? Here's how we can see it. Draw the sheet of the tile on, until it meets the floor. That line is the crease, like a hinge."
+],
+[
+"k07",
+"Look along the crease. The tile is a thin stroke now. Lay it flat. The shadow is as big as the tile. And the mast stands upright, as long as the area says. So they're equal."
+],
+[
+"k08",
+"Now raise it. Along the crease, nothing in the shadow gets shorter. Across the crease, everything shrinks, by the cosine of the tilt."
+],
+[
+"k09",
+"And the mast? It stands square on the tile, so it leans over by the same angle. Its upright part shrinks by the same cosine."
+],
+[
+"k10",
+"They began equal, and they shrink together. So they're always the same number. At our tilt, six. Edge-on, zero. Tipped past that, we see the tile from its back, and the mast points down. Both turn minus. So six is the third number."
+],
+[
+"k11",
+"There's nothing special about up. Shine the light along x, onto a wall. Now the x numbers fall away."
+],
+[
+"k12",
+"On the wall lie zero, one, and three, one. Zero times one, minus one times three. Minus three. From this side, the second edge lies to the right. That's the first number."
+],
+[
+"k13",
+"Then along y, onto the other wall. Here we read z first, then x. The names go round in a ring, x to y, y to z, and z back to x. That keeps our screw turning the right way."
+],
+[
+"k14",
+"So we read one, two, and one, zero. One times zero, minus two times one. Minus two. That's the second number."
+],
+[
+"k15",
+"There it is. Minus three, minus two, six."
+],
+[
+"k16",
+"Is it square? With the first edge, minus six, plus zero, plus six. Zero. With the second, zero, minus six, plus six. Zero."
+],
+[
+"k17",
+"Is it long enough? Nine, plus four, plus thirty-six, is forty-nine. So it's seven long. Then the tile should have seven square metres."
+],
+[
+"k18",
+"We can check that without the mast. Along and across, squared, make up both lengths, squared. That's five times ten. Fifty. Along is the dot product of the edges, one. So for across, forty-nine is left. Its root is seven."
+],
+[
+"k19",
+"So the squares of the three shadows add up to the square of the tile. It sounds like magic. But they're the three numbers of one arrow, and lengths follow the right triangle."
+],
+[
+"l01",
+"Two arrows gave us an area. Now add a third one. The arrow to our drone, one, one, two. It rises out of the tile, and the three of them span a slanted box."
+],
+[
+"l02",
+"How much does it hold? First turn the view, until the tile lies level. We look at its edge. The mast is upright now, and the third arrow leans."
+],
+[
+"l03",
+"Area, times the length of the third arrow? Swing that arrow down onto the tile. It's as long as before. And the box is flat. So that's wrong."
+],
+[
+"l04",
+"Cut the box into thin sheets, like a pack of cards. Then push the pack upright. No card has changed, so it holds as much as before. Now it's floor, times height. The straight height."
+],
+[
+"l05",
+"And the straight height is a shadow. The shadow of the third arrow, on the mast. We know how to get that. The dot product, divided by the length of the mast."
+],
+[
+"l06",
+"Minus three, minus two, plus twelve. That's seven. Over the length, seven. So the height is one metre. Times the floor, seven. The box holds seven cubic metres."
+],
+[
+"l07",
+"But see what happened. We divided by the mast's length to get the height. Then we multiplied by the area. That's the same seven. So both can go. The dot product alone is the volume."
+],
+[
+"l08",
+"Now let the third arrow sink, to two, three, two. Minus six, minus six, plus twelve. Zero. The box is flat. The arrow lies in the sheet of the other two."
+],
+[
+"l09",
+"That's a useful test. If the number is zero, the three arrows lie in one flat sheet. However you join them, you never get out of it."
+],
+[
+"l10",
+"Below the tile, the number turns minus. The size is still the volume. The sign says the box hangs on the other side. So this is a determinant again, with three arrows in place of two."
+],
+[
+"m01",
+"Now the drone starts to move, straight ahead. Can we write down its line? On a flat page, we'd take a start, and a slope. So much up, for each step across."
+],
+[
+"m02",
+"But here, across which way? To the right, or into the room? One slope isn't enough. So we take a whole arrow. Its walk, for each second."
+],
+[
+"m03",
+"It starts at one, one, two. In each second, it goes two to the right, and one up. After one second, it's at three, one, three. After two, at five, one, four."
+],
+[
+"m04",
+"Half a second gives half a walk. And let the clock run backwards. A second before the start, it was at minus one, one, one. All the times together make the whole line."
+],
+[
+"m05",
+"So a place on the line is the start, plus t times the walk. In numbers, one plus two t. One. And two plus t. Three small rules, with one clock."
+],
+[
+"m06",
+"Is that the only way to write it? No. Start somewhere else on the line, or fly at another pace. Another formula, and the same trail."
+],
+[
+"m07",
+"Here comes a second drone. It flies at height five, straight into the room, three to the right. With its own clock, called s. Look from above. The two trails cross. Do they meet?"
+],
+[
+"m08",
+"Why a second clock? Because we ask about the trails. They may cross in one point, even if the drones pass it at different times."
+],
+[
+"m09",
+"Now come down, and look from the side. At the crossing, one flies at three metres, the other at five. There's a gap of two metres."
+],
+[
+"m10",
+"The numbers say it, too. To agree to the right, t has to be one. To agree into the room, s has to be one. Then both clocks are used up. And the heights are three, and five."
+],
+[
+"m11",
+"Two lines that aren't parallel, and never meet. On a flat page, that can't happen. In space, there's room to pass."
+],
+[
+"m12",
+"Lower the second trail to three metres. Now they do meet, at three, one, three. And a trail with a walk of twice ours? It has the same direction. So it runs beside ours, or lies on it."
+],
+[
+"m13",
+"Every point needs one number, the clock. That's why a line has one dimension, even up here."
+],
+[
+"n01",
+"The tile is only a piece of the roof. The roof goes on. For a line, one direction was enough. But a roof holds endlessly many. Do we need them all?"
+],
+[
+"n02",
+"Take everything away but the mast. Now shoot out arrows, in all directions. And keep only those that stand square to it."
+],
+[
+"n03",
+"They fill a flat sheet. And our tile lies in it. So one arrow, that isn't even in the roof, says which arrows are."
+],
+[
+"n04",
+"And square, that's a dot product of zero. The mast is minus three, minus two, six. So for a point x, y, z on the roof, minus three x, minus two y, plus six z, is zero."
+],
+[
+"n05",
+"That's a test for any point. Two, three, two. Minus six, minus six, plus twelve. Zero. It's on the roof. One, one, one, leaves one. So it isn't."
+],
+[
+"n06",
+"Solve it for z. The height is one half of x, plus one third of y. So a step to the right lifts us by one half. A step into the room, by one third. A roof has two slopes."
+],
+[
+"n07",
+"Not every roof goes through zero. Take three points on another one. One, one, two. Three, one, three. And one, four, three."
+],
+[
+"n08",
+"Where we end, minus where we start, gives two arrows in it. Two, zero, one. Zero, three, one. Those are our edges. So we already know the mast."
+],
+[
+"n09",
+"This time, the arrow in the roof runs from the first point to x, y, z. That's the arrow that has to be square to the mast. Work it out, and the same left side is seven, not zero."
+],
+[
+"n10",
+"The same left side means the same mast, so the same tilt. Only the number on the right has changed. So the second roof runs parallel to the first, through the drone."
+],
+[
+"n11",
+"It only works if the three points aren't on one line. Otherwise the two arrows lie along each other, there's no tile, and no mast. The roof could still turn round that line."
+],
+[
+"n12",
+"On a flat page, one equation like this gave a line. Why a sheet here? Because one equation takes away one freedom. Two minus one leaves a line. Three minus one leaves a sheet."
+],
+[
+"o01",
+"So here's our roof, through zero. And above it, at one, one, two, hangs the drone. How far is it to the roof?"
+],
+[
+"o02",
+"First idea. Lower a weight, straight down. Its place is one, one, two minus t. In each second, it sinks one metre."
+],
+[
+"o03",
+"When does it touch? Put its place into the roof's test. Minus three, minus two, plus six times two minus t. That's seven, minus six t. It's zero when t is seven sixths."
+],
+[
+"o04",
+"So after about one point one seven metres, it lies on the roof. That's how any line meets any roof. Put the walk into the test, and solve for the clock."
+],
+[
+"o05",
+"But is that the shortest way? Let a bubble grow around the drone. It touches the roof before it reaches our weight. And somewhere else."
+],
+[
+"o06",
+"Turn, until we see the roof from its edge. The shortest way stands square on it. Any other way is the long side of a right triangle, with this one as a leg. So it's longer."
+],
+[
+"o07",
+"Square to the roof. That's the direction of the mast. So drop the shadow of the drone's arrow onto the mast. The dot product is seven. Over the length of the mast, seven. That's one."
+],
+[
+"o08",
+"Did we have to start at zero? Take another point of the roof, two, three, two. From there to the drone, it's minus one, minus two, zero. Three plus four. Seven again. Any point of the roof will do."
+],
+[
+"o09",
+"The size is the distance. And the sign says on which side we are. So the drone is exactly one metre from the roof."
+],
+[
+"o10",
+"Walk it, to be sure. From the drone, go back by one seventh of the mast. That's ten sevenths, nine sevenths, eight sevenths. In the test, minus thirty, minus eighteen, and plus forty-eight, all over seven. Zero. We're on the roof."
+],
+[
+"o11",
+"You may remember this one metre. It was the height of the slanted box. Seven cubic metres, over a floor of seven square metres."
+],
+[
+"o12",
+"Now the drone flies off, two to the right and one up, in each second. When does it hit the roof? Put it in. The t drops out. Seven is zero? Never. Its walk is square to the mast. So it runs beside the roof, always one metre away."
+],
+[
+"o13",
+"A solar panel is a tile like ours. It catches only the light that its shadow would take. Turn it away from the sun by sixty degrees, and it catches half."
+],
+[
+"o14",
+"And a program that looks for similar texts turns each one into a long list of numbers. Then it compares the lists by their angle. The dot product doesn't mind whether there are two pairs, or a thousand."
+],
+[
+"o15",
+"But the numbers have to be of one kind. If one axis counts metres and the other counts seconds, then multiply and add mixes metres with seconds. Such a sum has no meaning, and nor has the angle."
+],
+[
+"o16",
+"And the mast needs exactly three dimensions. On a page, it has no room. With a fourth direction, there'd be more than one line to choose from."
+],
+[
+"o17",
+"So here's what we can do now. An arrow holds how much, and which way. The dot product takes what lies along. The cross product takes what stands across."
+],
+[
+"o18",
+"Our drone had one walk, the same for ever. But look. It banks, and flies a curve."
+],
+[
+"o19",
+"Now the arrow itself changes, from moment to moment. How fast does an arrow change?"
+]
+]

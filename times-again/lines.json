@@ -1,0 +1,546 @@
+[
+[
+"a01",
+"Here's a sheet of paper, a tenth of a millimetre thick. Lay a second one on it, and the stack is twice as thick. Double that. And double it again."
+],
+[
+"a02",
+"Now do it forty-two times. How high is the stack? Take a guess, before we build it."
+],
+[
+"a03",
+"Lines, powers, roots, waves. We can give the slope of each of them. But none of those curves grows like this stack. So what kind of growth is it?"
+],
+[
+"a04",
+"Build two stacks, side by side. On the left, each step adds one sheet. On the right, each step doubles whatever is there. Nobody can fold paper that often. So we only stack it."
+],
+[
+"a05",
+"On the left, forty-two steps add forty-two sheets. With the first, that's four point three millimetres. Thinner than a finger."
+],
+[
+"a06",
+"On the right, one becomes two, then four, then eight. After ten steps, it's about ten centimetres."
+],
+[
+"a07",
+"After twenty, a hundred and five metres. After thirty, a hundred and seven kilometres. Keep an eye on the unit. The picture has to pull back, again and again."
+],
+[
+"a08",
+"After forty-one, almost two hundred and twenty thousand kilometres. The Moon is about three hundred and eighty-four thousand away, on average. So we're a little past halfway, with one step to go."
+],
+[
+"a09",
+"One more. Almost four hundred and forty thousand. The stack has gone past the Moon."
+],
+[
+"a10",
+"That last step added as much as everything before it. It had to. It copied everything before it."
+],
+[
+"a11",
+"Is that only paper? Take our ball. It climbs to twenty metres, and falls. After the first bounce, it comes up to twelve point eight."
+],
+[
+"a12",
+"It lost seven point two metres. If it lost that much every time, the next top would be five point six. And the one after that, one point six metres under the floor."
+],
+[
+"a13",
+"A ball can't do that. The real second bounce comes up to eight point one nine. This time, it lost only four point six one. So the loss doesn't stay the same. What does?"
+],
+[
+"a14",
+"Compare each top with the one before, by dividing. Twelve point eight over twenty is zero point six four. The next pair gives zero point six four again. The ball keeps the same share."
+],
+[
+"a15",
+"We'll assume it does so at every bounce. Then the row goes on like this, times zero point six four, and again, and again."
+],
+[
+"a16",
+"Now something slower. Two savings, a hundred coins each. The first gets five coins every year. The second gets five per cent of what is there. Per cent means, of each hundred. So five per cent is zero point zero five."
+],
+[
+"a17",
+"After one year, both show a hundred and five. Isn't that the same thing, then?"
+],
+[
+"a18",
+"Wait one more year. A hundred and ten. And a hundred and ten, and a quarter. Now five per cent was taken of a hundred and five. The new five coins earned something, too."
+],
+[
+"a19",
+"After fifty years, three hundred and fifty, against about one thousand one hundred and forty-seven. A quarter of a coin was the start of all that."
+],
+[
+"a20",
+"Write one such step in letters. There's x. On top comes zero point zero five x. Both parts contain an x, so it steps out in front. One point zero five, times x."
+],
+[
+"a21",
+"So five per cent more, is one multiplication. That's why it can't stay with plus. A fixed share of what is there, is a fixed factor."
+],
+[
+"a22",
+"And n steps are n such factors. One point zero five, to the n. For the paper, a tenth, times two to the n. For the ball, twenty, times zero point six four to the n."
+],
+[
+"a23",
+"Twenty years at five per cent. Twenty times five is a hundred. So does that make it double? No. It becomes about two point six five times as much. The increases bring increases of their own."
+],
+[
+"a24",
+"So how do you spot it in a list? Take neighbours. If the difference stays the same, each step adds. If the quotient stays the same, each step multiplies. Two numbers can't tell you. You need a third."
+],
+[
+"b01",
+"Paper has no half step. You double it, or you don't. But mould on bread doesn't wait for the full hour. It grows all the time."
+],
+[
+"b02",
+"Say a patch covers one square centimetre, and doubles every hour. Hours go across. Square centimetres go up. After zero hours, one. Then two, four, eight."
+],
+[
+"b03",
+"After x hours, x factors of two. Two to the x. For whole hours, that's clear. But what stands here, after one and a half?"
+],
+[
+"b04",
+"A first guess. It's halfway between two and four, so three. Let's test that recipe on the first hour. There, halfway between one and two is one and a half. So a half hour would mean, times one point five."
+],
+[
+"b05",
+"Then the second half hour does the same. One point five, times one point five, is two point two five. But after one hour, there are only two. The guess grows too fast."
+],
+[
+"b06",
+"And why must both halves do the same? Because that's what we assume about this mould. Equal times bring equal factors, wherever we start."
+],
+[
+"b07",
+"So we need one factor that gives two, when it's used twice. That's the root of two, about one point four one four. It's what the exponent one half has always meant."
+],
+[
+"b08",
+"After one and a half hours, then. Two, times the root of two. About two point eight three, a little less than three."
+],
+[
+"b09",
+"Finer. Ten tenths of an hour must make a two. So one tenth brings the factor whose tenth power is two, about one point zero seven two. With that, all the tenths are fixed."
+],
+[
+"b10",
+"And that small factor is above one. It has to be. Ten factors of one, or less, could never make a two. So from bar to bar, it always goes up."
+],
+[
+"b11",
+"Any fraction works like that, as fine as we like. But go in close. The bars still stand apart. Between them are places that no fraction hits. The root of two is one."
+],
+[
+"b12",
+"How do you multiply by two, root of two times? You can't count that. But you can fence it in, between one point four one, and one point four two. Their bars are two point six five seven, and two point six seven six."
+],
+[
+"b13",
+"Move the fences closer. One point four one four, and one point four one five. Now it's two point six six four seven, and two point six six six six. Whatever stands at the root of two has to fit between them."
+],
+[
+"b14",
+"And the gap goes on shrinking. The bars close in on about two point six six five. That height is what we mean, by two to the root of two."
+],
+[
+"b15",
+"That such fences always close on exactly one number, a later film will show. That the rules for powers still hold there, we take on trust."
+],
+[
+"b16",
+"Now every place on the line has its height. Only now, may the tops close up into a curve."
+],
+[
+"b17",
+"The input sits up in the exponent. So this is called an exponential function. The number below, the one we keep multiplying by, is its base. It has to be above zero, and not one."
+],
+[
+"b18",
+"Step to the right by any size s, and look at the factor. Two to the x plus s, is two to the x, times two to the s. There's no x in that factor. So it's the same everywhere."
+],
+[
+"b19",
+"Don't mix it up with x squared. They use the same two signs, only swapped. So let them race."
+],
+[
+"b20",
+"At two, they're level. Four and four. At three, x squared leads, nine to eight. At four, they're level again, with sixteen each. So who wins?"
+],
+[
+"b21",
+"At ten, it's a hundred, against one thousand and twenty-four. It isn't even close."
+],
+[
+"b22",
+"Here's why. From four to five, x squared grows by the factor twenty-five sixteenths. After that, by less and less, because one more means less to a bigger number. But two to the x gets a full two, every time."
+],
+[
+"b23",
+"In x squared, there are always two factors, and they get bigger. In two to the x, the factor stays, and there are more and more of them."
+],
+[
+"b24",
+"Now walk to the left. Each step back halves. One half, a quarter, an eighth. Ten steps back, there's still about a thousandth."
+],
+[
+"b25",
+"Does it reach zero some day? No. Half of something is still something. It comes as close to zero as we like, and never lands."
+],
+[
+"b26",
+"And flip the whole curve over the upright axis. Left becomes right. Now every step to the right halves. That's one half to the x, and it falls, like the tops of our ball."
+],
+[
+"c01",
+"So far, we name the hours, and get the amount. At the start, we asked the other way round. Here's the amount. How many doublings does it take?"
+],
+[
+"c02",
+"Bring back the row. One, two, four, eight. Between neighbours sits an arch, times two. And now we count the arches."
+],
+[
+"c03",
+"From one to eight, how often did we multiply by two? Once. Twice. Three times."
+],
+[
+"c04",
+"That count has a name. It's the logarithm of eight, to the base two. We write it like this, and say, log base two of eight. It asks, two to which exponent makes eight? Three."
+],
+[
+"c05",
+"Same game, other factors. From one to nine, by times three. Two arches. From one to a thousand, by times ten. Three."
+],
+[
+"c06",
+"And from one to one? No arch at all. So the log of one is zero. From one to a half, we walk one arch backwards. Minus one."
+],
+[
+"c07",
+"Now the real question. When are there six? Two doublings make four. Three make eight. So it takes more than two, and less than three."
+],
+[
+"c08",
+"Can't we calculate it? Two to the x is six. Take two away on both sides. Divide both sides by two. Whatever we try, x stays stuck up there."
+],
+[
+"c09",
+"Then let the curve do the counting. Go across at height six, until you meet it. Then down. About two point five eight five."
+],
+[
+"c10",
+"Two full doublings, and then zero point five eight five of another one. That last piece brings the factor one point five. And four, times one point five, is six."
+],
+[
+"c11",
+"Can we be sure there's always a place, and only one? The curve always climbs. So it never passes the same height twice."
+],
+[
+"c12",
+"And no height is too high. From one on, each doubling adds at least one more. So it passes every height you name. To the left, it halves, down below any height above zero."
+],
+[
+"c13",
+"We take it that the filled-up curve has no break. Then it skips nothing in between. Every height above zero is met."
+],
+[
+"c14",
+"Even one point zero five is enough as a base. There, each step from one on adds at least zero point zero five. That's little, but it adds up. And a base below one is the mirror picture."
+],
+[
+"c15",
+"So each height above zero belongs to exactly one x. That makes the way back a function. To draw it, input and output change places. The picture flips over the diagonal."
+],
+[
+"c16",
+"Read it off. One gives zero. Two gives one. Four gives two. Eight gives three. That's log base two of x."
+],
+[
+"c17",
+"To get one step higher, it has to go twice as far to the right. So does it flatten out, under some ceiling?"
+],
+[
+"c18",
+"No. Name a height, say a hundred. It gets there, at two to the hundred. That's very far out. But it's a place. Slow isn't the same as stopping."
+],
+[
+"c19",
+"And to the left of zero, there's nothing. No doubling and no halving ever brings one down to zero, or below. So zero and negative numbers have no logarithm."
+],
+[
+"c20",
+"Careful with two ways that sound alike. One over two to the eight is a tiny amount. Log base two of eight is a count, three. The way back isn't one over."
+],
+[
+"c21",
+"And the Moon? Its distance is a tenth of a millimetre, doubled about forty-one point eight times. Forty-one is too few. Forty-two is enough. That's the whole riddle."
+],
+[
+"d01",
+"We read that number off a drawing. But when has one point zero five to the x doubled? For that, we'd like to calculate. And x is still stuck in the exponent."
+],
+[
+"d02",
+"So see what these counts can do. From one, two doublings make four. From one, three doublings make eight."
+],
+[
+"d03",
+"Below, a ruler for doublings. Each doubling takes the same room. So one, two, four, eight, sixteen, thirty-two stand equally far apart."
+],
+[
+"d04",
+"Now four, times eight. Hook the second chain on, where the first one ends. Two doublings, then three more. That's five. And we stand at thirty-two."
+],
+[
+"d05",
+"We multiplied the amounts. But on the ruler, we only added two lengths. Times above, plus below."
+],
+[
+"d06",
+"Is that so for any two amounts? Call them a and b, both above zero. Let p be the count for a, and q the count for b."
+],
+[
+"d07",
+"Then a times b, is two to the p, times two to the q. Same base, so the exponents add. Two to the p plus q."
+],
+[
+"d08",
+"And the log only asks for that exponent. So the log of a times b, is the log of a, plus the log of b."
+],
+[
+"d09",
+"Dividing takes arches away. Eight over four. Three doublings, minus two. One is left, and that's two."
+],
+[
+"d10",
+"Nothing here needed the two. Any other base counts the same way. So if one base is meant all through, we leave its little number out."
+],
+[
+"d11",
+"Then does a sum split up too? Is the log of four plus four, the log of four, plus the log of four? Try it."
+],
+[
+"d12",
+"Four plus four is eight. Its count is three. But two and two make four. On the ruler, that points to sixteen, to four times four. So for a sum inside the log, there's no such rule."
+],
+[
+"d13",
+"Now a power. Eight squared is eight times eight. So the chain of three is laid down twice. Two times three makes six."
+],
+[
+"d14",
+"A power repeats the chain. So the log of a to the r, is r, times the log of a. Look where the exponent went. It climbed down, and stands in front."
+],
+[
+"d15",
+"And r doesn't have to be whole. Half of the chain of three is one and a half. We know that place. Two point eight three, and that's the root of eight."
+],
+[
+"d16",
+"So why does it all work? A logarithm is a count of equal multiplyings. Multiply two amounts, and their multiplyings come one after the other. And counts, one after the other, add."
+],
+[
+"d17",
+"Now we can get x down. One point zero five to the x, is two. Both sides are the same amount. So they have the same log."
+],
+[
+"d18",
+"We take base ten, because a calculator has a key for it. The exponent climbs down. x, times the log of one point zero five, is the log of two."
+],
+[
+"d19",
+"Now x is only multiplied. So divide. Zero point three zero one, over zero point zero two one one nine. About fourteen point two years."
+],
+[
+"d20",
+"That's true if the money also grows smoothly, between the payments. If it's paid once a year, then after fourteen years, it's still a little short. It passes double after fifteen."
+],
+[
+"d21",
+"And take care. This is one count, divided by another count. It isn't the log of two over one point zero five. That would be a count minus a count."
+],
+[
+"d22",
+"The same for the ball. When does it come up to less than one metre? Set twenty, times zero point six four to the n, equal to one. Divide by twenty. Then take logs."
+],
+[
+"d23",
+"Both logs are below zero, because both numbers are below one. The minuses cancel. n is about six point seven one. So the sixth bounce still reaches one point three seven metres. The seventh, only zero point eight eight."
+],
+[
+"d24",
+"One thing is odd. The factor was one point zero five. The logs were base ten. Why was that allowed?"
+],
+[
+"e01",
+"Two for the mould. One point zero five for the money. Zero point six four for the ball. Ten on the calculator. Each with a curve of its own, and a log of its own?"
+],
+[
+"e02",
+"Keep only one of them. Two to the x. And give it a knob, k. Now it's two to the k times x. The knob squeezes the curve sideways. It says, how fast we run through it."
+],
+[
+"e03",
+"Behind it stands three to the x. At zero, both stand at height one. Now turn k up. One point two. One point four. It comes closer. Will it touch the other curve in one place, or in more?"
+],
+[
+"e04",
+"At about one point five eight five, it lies on it. Over its whole length."
+],
+[
+"e05",
+"Now down. At about zero point zero seven zero four, it's one point zero five to the x. At minus one, it flips, and it's one half to the x. At about minus zero point six four four, it's our ball."
+],
+[
+"e06",
+"One curve has played them all. So where does a number like one point five eight five come from?"
+],
+[
+"e07",
+"Ask how many doublings there are in three. That's log base two of three. One point five eight five. So three is itself a power of two."
+],
+[
+"e08",
+"Then every times three, is one point five eight five doublings. And x of them, are x times as many. Multiplying by three is multiplying by two, only more of it per step. The base sets the pace."
+],
+[
+"e09",
+"That pace is handy. The money does zero point zero seven zero four doublings a year. So one whole doubling takes one over that. About fourteen point two years. We've had that number before."
+],
+[
+"e10",
+"The curve through the ball's tops halves, every one point five five steps. Only the curve, though. The bounces themselves come at whole numbers."
+],
+[
+"e11",
+"And the logs? How many times three is there in eighty-one? Suppose we can only count doublings. There are about six point three four."
+],
+[
+"e12",
+"Each times three uses up one point five eight five of them. So divide. Four. And that's right. Three, nine, twenty-seven, eighty-one. A log to another base is only a quotient of two logs."
+],
+[
+"e13",
+"That also answers the odd thing with base ten. Change the base, and every log is divided by the same number. Above and below. So in a quotient, it cancels."
+],
+[
+"e14",
+"Now stand the ruler of doublings upright, and put the bars on it. Going up by one mark means, times two."
+],
+[
+"e15",
+"Equal steps, equal factors. And equal factors are equal heights here. So every one of our curves becomes a straight line. And its slope is its k."
+],
+[
+"e16",
+"Then which base is the best one? For doublings, two. For counting digits, ten. A thousand is ten, times ten, times ten, and each ten brought one more digit."
+],
+[
+"e17",
+"Is there a base that suits the curve itself? We can't say yet. For that, we'd have to look at slopes."
+],
+[
+"f01",
+"A pace for a whole year hides something. When is the growth paid out? At the end? Or in pieces, that can grow as well?"
+],
+[
+"f02",
+"So here's an invented bank. It pays a hundred per cent a year. You bring one coin, and take nothing out. Paid once, at the end, one becomes two."
+],
+[
+"f03",
+"Now ask for two payments, of fifty per cent each. After half a year, one and a half. Then half of that comes on top. Two and a quarter."
+],
+[
+"f04",
+"A quarter more than before. That's this small tile. It's half of the first half. Interest, on interest."
+],
+[
+"f05",
+"Twelve payments, then. About two point six one. It's still climbing. So paid every second, it must be a fortune?"
+],
+[
+"f06",
+"A year has more than thirty-one and a half million seconds. Let them all run through. About two point seven one eight two eight. It hasn't even touched the mark at three."
+],
+[
+"f07",
+"What's holding it back? Write it down. Cut the year into n equal parts, and each one pays one over n of what is there. So each part multiplies by one, plus one over n."
+],
+[
+"f08",
+"And there are n parts. So after the year, it's one plus one over n, all to the n."
+],
+[
+"f09",
+"Slide n. Ten gives two point five nine four. A hundred, two point seven zero five. A thousand, two point seven one seven. It climbs, but each time by less."
+],
+[
+"f10",
+"Two things pull on it. More parts mean more factors, and that pulls up. But each factor comes closer to one, and that pulls down."
+],
+[
+"f11",
+"Let only one of them move. Hold the exponent at ten, and let the bracket shrink. Then everything sinks down to one. Ten factors of almost one, are almost one."
+],
+[
+"f12",
+"Now hold the bracket at one point one, and let the exponent grow. It's a fixed factor again, and it runs past every height."
+],
+[
+"f13",
+"Only with both together, do they seem to balance. Cutting finer adds steps, but it makes each step smaller. The extra is only interest on interest. And in our numbers, that extra grows by less and less."
+],
+[
+"f14",
+"Now be honest about it. What have we seen? It seems to settle, near two point seven one eight two eight. What haven't we proved? That it climbs every time. That it never passes three. That it settles on exactly one number."
+],
+[
+"f15",
+"Trying numbers can't settle that. We could always have stopped too early. So the card stays open, and a later film fills it in."
+],
+[
+"f16",
+"What's so special about this number? Here, it only fell out of a bank's payment plan. So we won't name it yet. But keep its digits in mind. They'll turn up again, where nobody pays any interest."
+],
+[
+"g01",
+"The same counting helps with a cup of coffee. Say half of what's in you is gone after five hours. Two hundred milligrams at noon, are a hundred at five o'clock. And at ten at night, there are still fifty."
+],
+[
+"g02",
+"Always the same share, in the same time. It didn't matter when we started the clock, or how much there was."
+],
+[
+"g03",
+"Earthquakes are measured on a log scale. One number higher, stands for about ten times as wide a swing of the ground, at the same distance. Otherwise, the small ones and the huge ones would never fit on one line."
+],
+[
+"g04",
+"But nothing in the world doubles for ever. The mould runs out of bread. The rule holds only while each piece can grow, without getting in the way of the others."
+],
+[
+"g05",
+"And the ball, once it hardly leaves the floor, no longer keeps its zero point six four. Our row would bounce for ever. The real ball lies still."
+],
+[
+"g06",
+"The base has its limits, too. With base one, nothing ever changes. A flat line, and no way back. And a base below zero, fails at one half. No number we know has a negative square."
+],
+[
+"g07",
+"So here's our one curve again. It climbs. And the higher it stands, the faster it climbs. How steep is it, exactly?"
+],
+[
+"g08",
+"We have a rule, for the slope of every power of x. And two to the x looks so much like one. The old rule has an answer at once. And it's wrong."
+]
+]

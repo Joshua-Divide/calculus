@@ -1,0 +1,830 @@
+[
+[
+"a01",
+"A ball goes straight up. And it comes straight down, on the same line."
+],
+[
+"a02",
+"Yet this is the picture everyone draws for it. An arch."
+],
+[
+"a03",
+"But this ball never went sideways. So where does the arch come from?"
+],
+[
+"a04",
+"We know this ball. Its height, after t seconds, is twenty t, minus five t squared, in metres."
+],
+[
+"a05",
+"We leave out the air. And we round the pull of the Earth, so that the numbers stay tidy."
+],
+[
+"a06",
+"Before we draw anything, let's see what such a rule promises. Think of it as a box. A time goes in on one side. A height comes out on the other."
+],
+[
+"a07",
+"We stop the clock at one second. One goes in. Fifteen comes out. And the ball hangs at fifteen metres."
+],
+[
+"a08",
+"Two seconds, twenty metres. Three seconds, fifteen again. Is that allowed?"
+],
+[
+"a09",
+"It is. The ball comes past this mark twice. Once on the way up, and once on the way down. So two times may share one height."
+],
+[
+"a10",
+"Now run the box backwards. Fifteen goes in from the right. Which time should come out? One, or three?"
+],
+[
+"a11",
+"The ball was there at both times. Nothing decides between them. So the box jams."
+],
+[
+"a12",
+"Here's another box. It takes a number times itself. Three gives nine. Minus three gives nine as well. That's fine."
+],
+[
+"a13",
+"But backwards, nine jams it in the same way."
+],
+[
+"a14",
+"A box doesn't even need a formula. Here's a list, the temperature at noon, day by day. A day goes in. A number comes out. One day, one number. It never jams."
+],
+[
+"a15",
+"That's the promise. Once the input is known, the output is settled. A rule that keeps it, is called a function."
+],
+[
+"a16",
+"In everyday speech, a function is what a thing is for. Here, it means something else. A rule that never hesitates."
+],
+[
+"a17",
+"So two inputs may share one output. But one input may never have two."
+],
+[
+"b01",
+"Now we have two boxes. And, what the second box gives for three, is a long thing to say again and again."
+],
+[
+"b02",
+"So the box gets a name. We write f on it. And its slot becomes a pair of brackets."
+],
+[
+"b03",
+"Three slides into the brackets. We say, f of three. And that's a name for what comes out. Nine."
+],
+[
+"b04",
+"But that looks exactly like f times three. Yes, it does. The writing can't tell you which one is meant."
+],
+[
+"b05",
+"Only the setup can. So we'll always say it first. Here, f is the name of a rule."
+],
+[
+"b06",
+"A whole word can be a name too. The ball's box is called height. So, height of one is fifteen."
+],
+[
+"b07",
+"The slot takes letters as well. f of a, is a squared. We don't know the number yet. But we know what will be done to it."
+],
+[
+"b08",
+"Now put in one plus three, as one parcel. The whole parcel gets squared. Four times four. Sixteen."
+],
+[
+"b09",
+"There's a tempting short cut. Let only the three in, and add the one outside. Nine, plus one. That's ten, not sixteen."
+],
+[
+"b10",
+"So what is f of x plus h? Here, h is a small extra piece. The rule says, square whatever stands in the slot. So the x in the rule opens up, and takes in the whole parcel."
+],
+[
+"b11",
+"We know this square. x squared. Two strips, each x times h. And a corner, h squared."
+],
+[
+"b12",
+"The short cut has x squared, plus h. Watch both, while h grows from one to two. The corner becomes four small squares. Both strips get twice as wide. The short cut gains one single tile."
+],
+[
+"b13",
+"So don't let the h wait outside. Every x in the rule is replaced by everything that stands in the brackets."
+],
+[
+"c01",
+"Back to the ball. The box shows us one moment at a time. We want the whole flight, in one look."
+],
+[
+"c02",
+"First try. The ball leaves a mark on the wall, every second. Zero. Fifteen. Twenty."
+],
+[
+"c03",
+"Then fifteen, on top of the old mark. And zero, on top of the old one too. Five moments, but only three marks."
+],
+[
+"c04",
+"The wall keeps the heights. It forgets the times."
+],
+[
+"c05",
+"So time gets a line of its own. It lies flat. It starts at zero, and has one mark for each second, up to four."
+],
+[
+"c06",
+"This line knows nothing about heights. They need a second line. It stands upright on the zero, with the same marks as our wall."
+],
+[
+"c07",
+"Now stop the clock at one. From one second, go straight up. From the ball, go straight across. The two lines meet in one place, and there we light a cell."
+],
+[
+"c08",
+"What does this cell say? After one second, fifteen metres high. That's all. It's one pair."
+],
+[
+"c09",
+"After two seconds, twenty metres. And where does three go?"
+],
+[
+"c10",
+"As high as the first cell, but further right, because it's later. Now the two fifteens stand apart."
+],
+[
+"c11",
+"At zero and at four seconds, the ball is on the ground. So these cells lie down on the time line."
+],
+[
+"c12",
+"Five cells. Can we join them with a ruler? The ball doesn't jump from one height to the next. So there must be something in between."
+],
+[
+"c13",
+"Let's test it. Halfway from zero to one, the ruler says seven and a half. But the box says eight point seven five. So the ruler is wrong."
+],
+[
+"c14",
+"Then we ask the box again. Every half second. Every tenth of a second. The cells close up. And there it is. The arch."
+],
+[
+"c15",
+"A picture made like this is the graph of a rule. Each point is one pair. The input tells you how far across. The output tells you how far up."
+],
+[
+"c16",
+"Throw the ball once more. Now it's tied to its point by a level thread. The ball only goes up and down."
+],
+[
+"c17",
+"The point goes up and down with it. But it also moves right, all the time. Why? Because the clock is running."
+],
+[
+"c18",
+"So let's forbid that. The point may not move right. Now it goes straight up, and straight down, like the ball. And the arch is gone."
+],
+[
+"c19",
+"That's where the arch comes from. Its width isn't flight. Its width is time."
+],
+[
+"c20",
+"But the ball we threw forwards did fly in an arch. We saw it. Yes, and with the same heights. Why flying forwards doesn't disturb them, a later film will show. Put the two side by side."
+],
+[
+"c21",
+"On the left is a path. Metres up, and metres across. Sixty metres wide. On the right is a record. Metres up, and seconds across. Four seconds wide."
+],
+[
+"c22",
+"Here's the difference. Set the marks for the seconds further apart. The graph gets wider. But the throw stays the very same throw."
+],
+[
+"c23",
+"The same building works for bare numbers. Take f again, the box that squares. The input goes across, the output goes up."
+],
+[
+"c24",
+"Minus two gives four. Minus one, one. Zero, zero. Then one, and four again. Fill the gaps, and we get a bowl."
+],
+[
+"c25",
+"Remember the promise. One input, one output. Here, you can see it. Slide an upright ruler across. It meets the curve only once, at every place."
+],
+[
+"c26",
+"Try the same on a circle. Now the ruler meets two points. One input, two outputs. So a circle isn't the graph of a function. But its upper half is."
+],
+[
+"d01",
+"Now we hide the ball, and we hide the rule. Only the curve is left. Can it still answer questions?"
+],
+[
+"d02",
+"Put a small light on the time line. From there, a bar reaches up to the curve. The bar is as long as the ball is high."
+],
+[
+"d03",
+"Let the light walk. At two, the bar is twenty long. At four, nothing is left of it. And at zero, there was nothing either."
+],
+[
+"d04",
+"These two places are called the zeros. They're the same two times that we once found by splitting the rule."
+],
+[
+"d05",
+"When is the ball higher than fifteen metres? Lay a level line at fifteen. The bars that stick out above it light up."
+],
+[
+"d06",
+"Every time between one and three. Not one and three themselves. There, it's exactly fifteen."
+],
+[
+"d07",
+"How much higher is the ball after two seconds, than after one? Move the two bars side by side. From the tip of the earlier one, to the tip of the later one. Five metres up."
+],
+[
+"d08",
+"And from two seconds to three? The arrow points down. Minus five."
+],
+[
+"d09",
+"Now two moments at once. At half a second, the ball is eight point seven five high. At two and a half, it's eighteen point seven five. Which one is doing better?"
+],
+[
+"d10",
+"Let both walk on a little. The low one grows. The high one shrinks. So high, and climbing, are two different things."
+],
+[
+"d11",
+"High is what the value is, now. Climbing is what it does next."
+],
+[
+"d12",
+"It's the same below zero. Here's a winter day. We made it up, and there's no formula. The curve dips under the line. So the bar hangs down. It's three long. Minus three degrees."
+],
+[
+"d13",
+"Later, it's minus five. And then minus two. The bar gets shorter. But its tip goes up. So the curve is climbing, and it's getting warmer."
+],
+[
+"d14",
+"All of this works for one reason. We built the graph so that the height above an input is the output. So every question about outputs, becomes a question about heights."
+],
+[
+"e01",
+"The light could walk on, past four. What does the rule say there? Five goes in. And out comes minus twenty-five."
+],
+[
+"e02",
+"Twenty-five metres under the ground? The rule sees no problem. But the ball is lying on the ground. So here, the situation closes a gate. Only times from zero to four may enter."
+],
+[
+"e03",
+"Sometimes, the rule itself says no. One, over x minus two. Three gives one. One gives minus one."
+],
+[
+"e04",
+"Now two. The bottom becomes zero, and there's no such number as one over zero. The box breaks off. So we need a gate here, for one single number."
+],
+[
+"e05",
+"Next, the square root of x minus one. Five gives two. One gives zero."
+],
+[
+"e06",
+"For zero, it would need the root of minus one. But no number on our line, times itself, gives minus one. So here the gate shuts out everything below one."
+],
+[
+"e07",
+"The inputs that a function may take, are called its domain. The outputs that then appear, are its range."
+],
+[
+"e08",
+"On a graph, you see both as shadows. Light from above throws the arch down onto the time line. Zero to four. That's the domain. Light from the side throws it onto the height line. Zero to twenty. The range."
+],
+[
+"e09",
+"And the bowl? Its first shadow is the whole line. The second starts at zero, and goes up without end."
+],
+[
+"e10",
+"So the domain belongs to the function. The same formula, with other inputs allowed, is another function. Our ball stops at four. The bare formula runs on."
+],
+[
+"f01",
+"Look at the arch once more. At first it climbs fast. Near the top, hardly at all. We'd like to have a number for that."
+],
+[
+"f02",
+"We start where it's easy, on something straight. Here are two ramps. The first rises three metres. The second rises only two. So the first one is steeper?"
+],
+[
+"f03",
+"Lay one on the other. No. The second is steeper. The first needs six metres across, to climb its three. The second needs only three metres, to climb two."
+],
+[
+"f04",
+"So let's be fair, and give each of them one metre across. The first climbs half a metre. The second, about zero point six seven. Now the numbers agree with your eyes."
+],
+[
+"f05",
+"How much up, for each one across. That's called the slope. We get it by dividing the rise by the step across."
+],
+[
+"f06",
+"Take a line through two points. The first is one across, and two up. The second is three across, and six up. So the step is two, and the rise is four. Four over two. The slope is two."
+],
+[
+"f07",
+"Now slide the points along the line. The triangle grows, and shrinks. But the fraction stays at two."
+],
+[
+"f08",
+"Why? All these triangles have a right angle, and they all share the tilt of the line. So they have the same angles. They're one shape, in different sizes. And then, up over across can't change."
+],
+[
+"f09",
+"In letters, the slope is called m. Second height minus first height, over second place minus first place."
+],
+[
+"f10",
+"And if we start from the other point? Then the rise is minus four, and the step is minus two. That's two again. But turn both. If you turn only one, you get minus two, and that's wrong."
+],
+[
+"f11",
+"Now tip the line. When it's level, nothing rises. Slope zero."
+],
+[
+"f12",
+"Tip it further, and it falls. One down, for two across. The slope is minus one half."
+],
+[
+"f13",
+"And upright? There's no step across. We'd have to divide by zero. So an upright line has no slope at all."
+],
+[
+"f14",
+"One more doubt. If I squeeze the drawing, the line looks steeper. True. But the marks move in with it. Read off the marks, it's still two for each one across."
+],
+[
+"g01",
+"A slope tells us how a line is tilted. It doesn't tell us where the line lies. So what does it take, to pin it down?"
+],
+[
+"g02",
+"Remember the apples. The crate costs four, and each apple three. So the price is three x, plus four."
+],
+[
+"g03",
+"No apples, four. One apple, seven. Two, ten. Three, thirteen."
+],
+[
+"g04",
+"The dots make stairs. One across, three up, every time. Equal steps, so one ruler touches them all. If you can buy part of an apple too, at the same price, the whole line counts."
+],
+[
+"g05",
+"Now find the numbers. With no apples, only the four is left. That's where the line starts, on the upright axis. And the three is in the stairs. It's the slope."
+],
+[
+"g06",
+"So a line has two numbers. y is m x, plus b. b is the start. m is what each step adds."
+],
+[
+"g07",
+"That's enough to draw one without a list. Two x, plus one. Start at one. Then one across, two up. Once more. Done."
+],
+[
+"g08",
+"Turn m, and the line swings round its start. Push b, and it rides up, without turning."
+],
+[
+"g09",
+"And backwards? This line starts at four. For every two across, it drops by one. What is its rule? Four, minus half of x."
+],
+[
+"g10",
+"Often, we can't see the start. We know one point on the line, three across and nine up. And we know the slope. Six."
+],
+[
+"g11",
+"So stand on that point. One across lifts us by six. A tenth across, by zero point six."
+],
+[
+"g12",
+"And if we want to get to any x? Then the step is x, minus three. The rise is six times that step. And we began at nine. So y is nine, plus six, times x minus three."
+],
+[
+"g13",
+"You could open the bracket, and get six x minus nine. It's the same line. But the first form still shows us where we stand."
+],
+[
+"g14",
+"Two points will do as well. Take two points of our ball. Fifteen metres after one second. Twenty after two. The step is one, the rise is five. So y is fifteen, plus five, times t minus one."
+],
+[
+"g15",
+"In letters. We stand at a place called a. The height there is f of a. The step is x minus a. The rise is m times that."
+],
+[
+"g16",
+"So y is f of a, plus m, times x minus a. The start, plus the slope times the step. This one line will carry us a long way."
+],
+[
+"h01",
+"When m changed, the line swung. Suppose it swings by exactly a quarter turn. Can we tell the new slope beforehand?"
+],
+[
+"h02",
+"Now the drawing matters. One across must be drawn as long as one up. Or a right angle won't look like one."
+],
+[
+"h03",
+"Here's a line of slope two. Its triangle is glued to it. One across, two up. First, a copy slides away, without turning. The triangle comes along, unchanged. So parallel lines have equal slopes."
+],
+[
+"h04",
+"Now the quarter turn. A first guess, two becomes minus two. We draw it. But this corner isn't square."
+],
+[
+"h05",
+"So let's really turn it, triangle and all. The one that lay across, now stands up. One up. The two that stood up, now lies down, and points left. Minus two across."
+],
+[
+"h06",
+"One, over minus two. The slope is minus one half. And now the corner is square."
+],
+[
+"h07",
+"Does it go on like that? Slope one gives minus one. Slope three gives minus one third. Multiply the two, and you always get minus one."
+],
+[
+"h08",
+"Across and up trade places, and one of them changes its sign. So the slope m turns into minus one over m."
+],
+[
+"h09",
+"Except for a level line. Its partner is upright, and has no slope. So m mustn't be zero."
+],
+[
+"i01",
+"Lines that aren't parallel, meet somewhere. And often, that meeting place is the answer."
+],
+[
+"i02",
+"Say you rent a bike. Plan A costs ten to start with, and two an hour. Plan B costs four, and three an hour. Part of an hour costs its part."
+],
+[
+"i03",
+"At the start, B is six cheaper. After one hour, five. Every hour, the gap shrinks by one. So when is it gone? After six hours. Then both cost twenty-two."
+],
+[
+"i04",
+"Can we find it without a drawing? Where the lines meet, one point lies on both. So one cost fits both rules. Then two x plus ten, and three x plus four, are the same number."
+],
+[
+"i05",
+"Take two x from both sides. Ten is x plus four. Take four. x is six."
+],
+[
+"i06",
+"Do two lines always meet? Lower the price in plan B, to two and a half an hour. Now they meet after twelve hours. At two point one, after sixty."
+],
+[
+"i07",
+"At exactly two an hour, they're parallel. The gap stays at six for ever. There's no answer."
+],
+[
+"i08",
+"And if B costs ten at the start, too? Then one line lies on the other. Every point is shared. Endlessly many answers."
+],
+[
+"i09",
+"Here's another pair. x plus y is ten. And x minus y is four."
+],
+[
+"i10",
+"Lay them out as bars. x, with y behind it, is ten long. Below it, an x with y cut off its end. Four long. Now put them together. The y that sticks out in the first, fills the gap in the second."
+],
+[
+"i11",
+"So two x is fourteen. x is seven, and y is three."
+],
+[
+"i12",
+"In other words, we added two equations. May we? Yes. Equal amounts, added to equal amounts, are equal again."
+],
+[
+"j01",
+"Back to the arch. It isn't a line, so it has no single slope. But through two of its points, there goes a line."
+],
+[
+"j02",
+"From zero to one second, fifteen metres in one second. From one to two, only five metres. The line is flatter, and the number says so."
+],
+[
+"j03",
+"This is called the average rate. The change of the output, for each one of input. Here, that's metres for each second."
+],
+[
+"j04",
+"What does five metres a second mean, when our ball is slowing down all the time? Send a second ball beside it, from fifteen metres. An even one. They start level. They end level. In between, ours is ahead."
+],
+[
+"j05",
+"The purple line is the graph of the even ball. It makes the same change in the same time, but shares it out evenly."
+],
+[
+"j06",
+"Now slide the second point back, to one and a half seconds. Three point seven five metres in half a second. That's seven and a half metres a second. The line tips up."
+],
+[
+"j07",
+"Then slide it forward, to three seconds. What will we get? Fifteen, minus fifteen. Zero metres in two seconds. The line lies level. The average is zero."
+],
+[
+"j08",
+"Did the ball stand still? No. Look at the wall. Five metres up, five metres down. The average only knows the two ends. It doesn't see what happens in between."
+],
+[
+"j09",
+"In letters. f of b, minus f of a. That's the rise. Over b minus a. That's the step. And b mustn't be the same as a, or we'd divide by zero."
+],
+[
+"j10",
+"There's a trap here. Drive thirty kilometres at thirty an hour. Then thirty more at ninety. Is the average sixty?"
+],
+[
+"j11",
+"The first half takes one hour. The second, only twenty minutes. So it's sixty kilometres, in one hour and twenty minutes. That's forty-five an hour. The slow part lasts longer, so it counts for more."
+],
+[
+"k01",
+"We've drawn an arch, and a bowl, point by point. Are they perhaps the same curve, moved about? To find out, we first learn to move one."
+],
+[
+"k02",
+"Here's the bowl, with five of its bars. Above it, its box. Behind the box, we add a small one. Plus two."
+],
+[
+"k03",
+"Now every output is two more. Every bar grows by two. So the whole bowl rides up."
+],
+[
+"k04",
+"We take it out again. Now a small box goes in front. Minus three. Will the bowl move left, or right?"
+],
+[
+"k05",
+"Minus sounds like left. Let's test it. At zero, the box now gets minus three. That gives nine. So the low point isn't here. Further left, it's even worse."
+],
+[
+"k06",
+"When does the box get its zero? When x is three. There's the low point. The bowl went right."
+],
+[
+"k07",
+"And the old heights come up again, one after the other. Four, one, zero, one, four. Now over one, two, three, four, and five."
+],
+[
+"k08",
+"The ball says the same. Throw a second ball, three seconds later. When our clock shows four, that ball has flown for only one second. So it's fifteen metres high. Its whole arch stands three to the right. Right is later."
+],
+[
+"k09",
+"So a change outside the brackets works on the height. A change inside decides when an old input arrives. And with minus three, x has to be three more, to feed the box the same number."
+],
+[
+"k10",
+"Then x plus three goes left? Yes. There, x can be three less."
+],
+[
+"k11",
+"Now both at once. x minus three, squared, plus two. The low point is three to the right, and two up. No list needed."
+],
+[
+"l01",
+"But moving never turns a bowl over. So let's try something else. Instead of adding, we multiply."
+],
+[
+"l02",
+"Behind the ball's box, we put, times two. Every bar doubles. The top is now at forty. But at zero and at four, nothing moves. Twice zero is still zero."
+],
+[
+"l03",
+"Now times two goes in front. Will the arch get wider, or narrower?"
+],
+[
+"l04",
+"It's the film of the throw, at double speed. After one second, the box already gets a two, and the ball is at the top. After two seconds, it lands. So the arch is half as wide, and still as high."
+],
+[
+"l05",
+"Next, behind the box, times minus one. Every bar flips over. And the arch hangs down."
+],
+[
+"l06",
+"That's what the bowl needs. Flip it over. Then pull every bar to five times its length. Minus five, x squared. There's an arch, with its top at zero."
+],
+[
+"l07",
+"And times minus one in front? Now each place gets what stood on the other side. The curve swings over, round the upright axis."
+],
+[
+"l08",
+"With x squared, you can't see any difference. It lands on itself. Such a function is called even."
+],
+[
+"l09",
+"With x cubed, you can. Two gives eight, minus two gives minus eight. It swings over, and misses itself. Now flip it as well. And it fits. That's called odd."
+],
+[
+"l10",
+"Every whole number is even or odd. But for functions, that's different. x plus one, swings and misses. It flips, and misses again. It's neither. And so are most functions."
+],
+[
+"m01",
+"So minus five, x squared, is an arch. But its top is at zero. Our ball's rule is twenty t, minus five t squared. Is that the same arch, moved?"
+],
+[
+"m02",
+"We can't tell, because the t stands in two places. A move shows, when the letter stands in only one. So we need to gather it up."
+],
+[
+"m03",
+"Let's practise on easier numbers. x squared, plus six x, plus five. As tiles, that's one square, six strips, and five small squares."
+],
+[
+"m04",
+"We want one big square. Put all six strips on one side, and we get a long rectangle. No good."
+],
+[
+"m05",
+"So share them. Three on the right, three on top. That's nearly a square. Only a corner is missing, three by three."
+],
+[
+"m06",
+"We lay in nine. But may we add nine, out of nowhere? Only if we take nine away again. Together, that's zero, and nothing has changed."
+],
+[
+"m07",
+"Now there's one square. Each side is x plus three. Beside it, minus nine and plus five make minus four."
+],
+[
+"m08",
+"And this, we can read. Three inside, so three to the left. Minus four outside, so four down. The bowl slides over, and lands on the points of our first formula."
+],
+[
+"m09",
+"Now the ball. First we pull out minus five. What stays in the bracket is t squared, minus four t."
+],
+[
+"m10",
+"This time, the strips come off. We take a square, t by t. And we cut off two strips, each two wide. But they cross in the corner. So those four would be cut away twice."
+],
+[
+"m11",
+"So we put four back in, and take four off outside. What's left is a square again. Its side is t minus two. So the bracket is t minus two, squared, minus four."
+],
+[
+"m12",
+"Now the minus five in front. Times that minus four, it makes plus twenty. So the height is twenty, minus five, times t minus two, squared."
+],
+[
+"m13",
+"One t. Now read it. Take the bowl. Flip it, and pull it by five. Two to the right. Twenty up. It lies exactly on our arch."
+],
+[
+"m14",
+"And here's the reason we were looking for. A square is never below zero. So from twenty metres, the ball can only lose height."
+],
+[
+"m15",
+"At two seconds, it loses nothing. One second earlier, or one second later, five metres. Two seconds away, all twenty."
+],
+[
+"m16",
+"The same loss on both sides, so the two halves match. And the loss grows faster and faster, so the curve bends down. That's the arch."
+],
+[
+"m17",
+"A curve like this has a name. Every bowl that is x squared, flipped, stretched or moved, is called a parabola."
+],
+[
+"m18",
+"We read the minus five t squared off the film of the throw. Why a falling ball must have it, is a question for later."
+],
+[
+"n01",
+"Now we can ask the ball anything. When is it exactly twelve metres high?"
+],
+[
+"n02",
+"The line cuts the arch twice. From each cut, a thread drops to the time line. Somewhere before one second. And somewhere after three. But where, exactly?"
+],
+[
+"n03",
+"So twenty t, minus five t squared, is twelve. We used to split such a line into two brackets. This time, no whole numbers fit. But we have the square."
+],
+[
+"n04",
+"Bring everything to one side. Five t squared, minus twenty t, plus twelve, is zero. Divide by five. Take two point four from both sides. t squared, minus four t, is minus two point four."
+],
+[
+"n05",
+"Now the corner. Four more, on both sides. The left becomes t minus two, squared. The right becomes one point six."
+],
+[
+"n06",
+"That's a square with an area of one point six. So its side is the root of that, about one point two six five."
+],
+[
+"n07",
+"But minus one point two six five has the same square. So t minus two can be either one. From two, we go this far to the right, or this far to the left. One sign says both. Plus or minus."
+],
+[
+"n08",
+"That's about zero point seven three five seconds, and three point two six five. And there, the threads come down."
+],
+[
+"n09",
+"For another height, we'd have to do all that again. So let's do it once, with letters, and never again. a for the five. b for the minus twenty. c for the twelve. And x for the time."
+],
+[
+"n10",
+"a mustn't be zero, or there's no square at all. So we may divide by it. And c over a goes to the other side."
+],
+[
+"n11",
+"The strips get shared, half on each side. So each half is b, over two a, wide. And the corner is that, squared. We add it on both sides. On the left, the square closes."
+],
+[
+"n12",
+"Those fractions are in the way. Multiply both sides by four a squared. With our numbers, that's a hundred. Ten t minus twenty, squared, is a hundred and sixty."
+],
+[
+"n13",
+"In letters. Two a x, plus b, all squared, is b squared, minus four a c."
+],
+[
+"n14",
+"Take the root, both ways. Two a x, plus b, is plus or minus the root of b squared minus four a c."
+],
+[
+"n15",
+"Take b away. Divide by two a. And there it is. x is minus b, plus or minus the root of b squared minus four a c, all over two a."
+],
+[
+"n16",
+"Feed it our numbers. Minus b is twenty. Under the root stands a hundred and sixty, and the root is about twelve point six five. Over ten. The same two times as before."
+],
+[
+"n17",
+"Now raise the line. The two threads move together. At twenty metres, they become one. At twenty-five, the line passes above the arch. There's nothing to hang a thread on."
+],
+[
+"n18",
+"Watch the number under the root. At twelve metres, a hundred and sixty. At twenty, zero. At twenty-five, minus a hundred. And no number on our line has a negative square."
+],
+[
+"n19",
+"So this one number tells us, before we finish. Above zero, two answers. Zero, one answer. Below zero, none."
+],
+[
+"n20",
+"None? That's an answer too. It says that this ball never gets to twenty-five metres. There are other numbers, beyond our line. We don't use them here."
+],
+[
+"n21",
+"And we still had one open question. x squared, plus five x, plus five, is zero. Half of five is two and a half. So x plus two and a half, squared, is one point two five. That gives about minus three point six two, and minus one point three eight."
+],
+[
+"n22",
+"Such bowls are waiting on the road. While a driver still reacts, the car runs on, and that distance grows along a line. But the braking distance is a bowl. About six metres, at twenty miles an hour. At forty, it's twenty-four. Twice the speed, four times the way."
+],
+[
+"n23",
+"But join your dots with care. Here are our noon temperatures again. A smooth curve through them looks fine. It knows nothing about the nights."
+],
+[
+"n24",
+"And our arch? Between any two of its points, it has a slope. At one single point, we can't say yet."
+],
+[
+"n25",
+"Before we go in that close, a warning. Here are two formulas. They give the same number, for every input we try. Except one."
+],
+[
+"n26",
+"At two, one of them says four. And the other says nothing at all. What went wrong inside?"
+]
+]

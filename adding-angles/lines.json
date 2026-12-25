@@ -1,0 +1,550 @@
+[
+[
+"a01",
+"Throw a ball, low and flat. It lands, about fifty-four metres away."
+],
+[
+"a02",
+"Now throw it with the same speed, but steep, at twice the angle. It climbs much higher, stays up much longer, and comes down on the same spot."
+],
+[
+"a03",
+"And halfway between the two, it goes further than both. Sixty-two and a half metres."
+],
+[
+"a04",
+"Why would two such different throws end in one place? The answer sits inside a question that looks much smaller. What happens to a height, when two turns are added?"
+],
+[
+"a05",
+"First, what we bring along. A wheel, with a spoke of length one. The spoke starts level, and turns."
+],
+[
+"a06",
+"How high its tip stands, that's the sine of the angle. How far across it stands, that's the cosine."
+],
+[
+"a07",
+"At thirty degrees, the height is one half. At forty-five, it's about zero point seven zero seven. At sixty, about zero point eight six six."
+],
+[
+"a08",
+"So try the easy idea. Thirty and thirty make sixty. Do their heights add up too? One half, and one half, make one. But the tip at sixty stands lower than that."
+],
+[
+"a09",
+"With thirty and forty-five, it gets worse. One half, plus zero point seven zero seven, is about one point two. The spoke is only one long. Its tip can never stand higher than one."
+],
+[
+"a10",
+"Turns add up. Heights don't. So what does happen to the height, when a second turn is put on the first?"
+],
+[
+"a11",
+"Let's set it up. One angle, called a, at the hinge. A right triangle holds it."
+],
+[
+"a12",
+"On its long side, we stand a second right triangle, with an angle called b, at the same hinge. Its long side is our spoke, and it's one long. So the whole spoke has turned by a, plus b."
+],
+[
+"a13",
+"Both angles are above zero, and together, at most ninety degrees. Then everything fits. We know the sine and the cosine of a, and of b. We want the height of this tip."
+],
+[
+"a14",
+"Look at the second triangle alone. Its long side is one. So the leg that lies along the slanted line is the cosine of b. And the leg that stands square on it is the sine of b."
+],
+[
+"a15",
+"Now turn the first angle back to zero. The first leg lies level. The second stands straight up. That's the wheel we know."
+],
+[
+"a16",
+"And now, tip the whole stack up, by a. One leg leaves the level line. The other leaves the upright. Both by the same angle."
+],
+[
+"a17",
+"Why the same? The second leg stands square on the first. When a line turns, whatever stands square on it turns with it. So up here, the angle a appears again."
+],
+[
+"a18",
+"Now the height. We walk to the tip along the two legs. First along the slanted leg, then up the other one. The height breaks into two pieces."
+],
+[
+"a19",
+"The lower piece. The slanted leg is the long side of a right triangle, with the angle a. If that side were one, its height would be the sine of a. But it's only cosine b long, so the height shrinks with it. Sine a, times cosine b."
+],
+[
+"a20",
+"The upper piece. This leg is a long side too. But it leans away from the upright. So its height is the side next to the angle, and that's the cosine. The leg is sine b long. So, cosine a, times sine b."
+],
+[
+"a21",
+"Stack the two pieces. The sine of a plus b, is sine a cosine b, plus cosine a sine b."
+],
+[
+"a22",
+"Does it hold? Put in thirty degrees, and forty-five. The lower piece is about zero point three five four. The upper, about zero point six one two. Together, zero point nine six six. Now we draw seventy-five degrees, and measure. The same height."
+],
+[
+"a23",
+"And across? The first leg reaches out, by cosine a, cosine b. The second leans back. It takes away sine a, sine b."
+],
+[
+"a24",
+"So the cosine of a plus b, is cosine a cosine b, minus sine a sine b."
+],
+[
+"a25",
+"At seventy-five degrees, the reach goes out to zero point six one two, and is pulled back by zero point three five four. About zero point two five nine is left."
+],
+[
+"a26",
+"That's why heights don't add. The new spoke isn't lifted as one thing. It's made of two legs at a right angle, and the turn tilts each of them. So each is split, by its own sine and cosine."
+],
+[
+"b01",
+"There's a catch. We proved it with triangles that fit together. So open them further. Past ninety degrees, the second one topples over, and our picture falls apart."
+],
+[
+"b02",
+"A wheel doesn't care about ninety degrees. So is the rule broken, or only our picture?"
+],
+[
+"b03",
+"We need a picture with no limit built in. Here's one. A grid that stays where it is. And on top, a clear sheet, that can turn."
+],
+[
+"b04",
+"On the sheet are two arms, each one long. The first lies across. The second stands up."
+],
+[
+"b05",
+"And a mark, at the angle b. How do we get to it? Go cosine b along the first arm. Then sine b, in the direction of the second. That's our recipe."
+],
+[
+"b06",
+"Now turn the sheet, by a. The arms turn, the mark turns, and the recipe turns with them. Nothing bends, nothing stretches. It's still so much of the first arm, and so much of the second."
+],
+[
+"b07",
+"So we only need to know where the two arms end. The first is a spoke, turned by a. It ends at cosine a across, and sine a up."
+],
+[
+"b08",
+"The second arm is a quarter turn further on. Take the first arm's two steps, and turn them by a quarter. What went across, now goes up. What went up, now goes back. So it ends at minus sine a across, and cosine a up."
+],
+[
+"b09",
+"Now carry out the recipe. Cosine b of the first arm lifts us by sine a, cosine b. Sine b of the second lifts us by cosine a, sine b. That's the same height as before."
+],
+[
+"b10",
+"Across, the first step brings cosine a, cosine b. The second takes back sine a, sine b. So we get the same two rules."
+],
+[
+"b11",
+"And nowhere did we ask how big the angles are. So turn the sheet all the way round. Then send the mark round. The two steps always meet it."
+],
+[
+"b12",
+"We stop once, where the triangles had given up. Angle a is thirty degrees, angle b is a hundred and twenty. The cosine of b is minus one half. So the first step goes backwards along its arm."
+],
+[
+"b13",
+"From there, the second step. And we stand at about minus zero point eight six six across, and one half up. That's where a spoke stands at a hundred and fifty degrees. Thirty, plus a hundred and twenty."
+],
+[
+"b14",
+"What about turning back? Then minus b goes in for b. The first step stays as it was. The second swings over to the other side of the arm."
+],
+[
+"b15",
+"So only the sine of b changes its sign. The sine of a minus b, is sine a cosine b, minus cosine a sine b. And in the cosine, the minus becomes a plus."
+],
+[
+"b16",
+"Then why the triangles at all? They showed where the two pieces come from. The sheet shows that the rule holds for every angle."
+],
+[
+"c01",
+"Sine and cosine now work for every angle. But there's a third number on the wheel. How steep is the spoke?"
+],
+[
+"c02",
+"A slope is the step up, divided by the step across. On the wheel, that's the sine over the cosine. It's called the tangent of the angle."
+],
+[
+"c03",
+"Draw the spoke on, as a long straight line, through the middle, and out on both sides. Beside it, an empty graph. The angle goes across, in radians, so a half turn is pi. The slope goes up."
+],
+[
+"c04",
+"Start level. The slope is zero. At a quarter of pi, that's forty-five degrees, it's one up for one across. Slope one. At eighty degrees, it's already five point six seven."
+],
+[
+"c05",
+"And it races. At eighty-nine degrees, fifty-seven. The dot runs out of the top of the picture. At ninety, there's no step across at all. We'd divide by zero. No slope, no dot."
+],
+[
+"c06",
+"What comes on the other side? At a hundred degrees, the line leans the other way. It falls. The slope is about minus five point six seven. So the dot comes in, from far below."
+],
+[
+"c07",
+"At half of pi stands a wall. On one side the curve runs up along it. On the other, it comes from below. It never touches it."
+],
+[
+"c08",
+"Then it climbs. Minus one, at a hundred and thirty-five degrees. Zero, at a hundred and eighty. And now look at the line. It lies exactly where it started."
+],
+[
+"c09",
+"The spoke has made only half a turn. But a line looks the same from both ends. So the next half turn draws the same curve again."
+],
+[
+"c10",
+"The numbers agree. After half a turn, the step up changes its sign, and so does the step across. In the fraction, the two minuses cancel. So the tangent repeats after pi. Sine and cosine need two pi."
+],
+[
+"c11",
+"Three more names, only because they save writing. One over the cosine is called the secant. One over the sine is the cosecant. And cosine over sine, the cotangent."
+],
+[
+"c12",
+"Here's the secant, over the faint wave of the cosine. Where the cosine is one, one over it is one too, and they touch. Where the cosine shrinks, the secant grows. And where the cosine is zero, there's a wall."
+],
+[
+"d01",
+"Our rules always ask for two numbers, the sine and the cosine of the same angle. Do we have to look up both? While one grows, the other shrinks. As if they shared something."
+],
+[
+"d02",
+"Do they share a length? At zero degrees, they add up to one. At thirty, it's one half plus zero point eight six six. That's more than one. So, no."
+],
+[
+"d03",
+"Then try areas. On the step across, we put a square. On the step up, another one. And here's a bar, with room for an area of exactly one."
+],
+[
+"d04",
+"At thirty degrees, the squares hold three quarters, and one quarter. Pour them in. The bar is full, up to the edge."
+],
+[
+"d05",
+"Now turn the wheel. One square swells, the other shrinks. The bar stays full, all the way round."
+],
+[
+"d06",
+"Why? The two steps meet at a right angle, and the spoke is the long side. So Pythagoras says, the two squares together are the square on the spoke. And the spoke is one long, at every angle."
+],
+[
+"d07",
+"Written down. Sine squared of x, plus cosine squared of x, is one. The little two stands right behind the name. It means, take the sine first, then square it."
+],
+[
+"d08",
+"Not the other way round. For the angle two, sine squared gives about zero point eight three. But square the two first, and take the sine of four, and you get about minus zero point seven six. Two different things."
+],
+[
+"d09",
+"Now one of them is enough. Say the sine is zero point eight. Its square is zero point six four. That leaves zero point three six for the other. And its root is zero point six."
+],
+[
+"d10",
+"But careful. Minus zero point six has the same square. There are two marks at this height, one on the right, one on the left. The rule gives the size. The place on the wheel gives the sign."
+],
+[
+"d11",
+"The same triangle holds one more rule. Blow it up, until the step across is one. So every side is divided by the cosine."
+],
+[
+"d12",
+"The step up becomes sine over cosine, the tangent. The spoke becomes one over cosine, the secant. It's still a right triangle. So tangent squared, plus one, is secant squared."
+],
+[
+"d13",
+"At thirty degrees, both sides are four thirds. But when the step across is zero, no blowing up can make it one. So here, the cosine must not be zero."
+],
+[
+"e01",
+"Pythagoras needs a right angle. What if there isn't one?"
+],
+[
+"e02",
+"Two sides, on a hinge. One is five long, and lies on the ground. The other is eight long. And from tip to tip runs a thread. How long is the thread?"
+],
+[
+"e03",
+"Here, the letters get new jobs. Little a and little b are sides now, five and eight. Little c is the thread. And the capital C is the angle at the hinge."
+],
+[
+"e04",
+"At ninety degrees, we know it. Twenty-five, plus sixty-four, is eighty-nine. The root of that is about nine point four three."
+],
+[
+"e05",
+"Now close the hinge. The thread gets shorter. But twenty-five plus sixty-four is still eighty-nine. The old rule doesn't notice the angle at all."
+],
+[
+"e06",
+"So where is the tip? Side b is a spoke, eight long instead of one. So the tip stands at eight times the cosine across, and eight times the sine up."
+],
+[
+"e07",
+"At sixty degrees, that's four across. The height, squared, is forty-eight. And the other end of the thread is at five. So from end to end it's one across, and that height up."
+],
+[
+"e08",
+"That's a right triangle again. One squared, plus forty-eight, is forty-nine. The thread is exactly seven."
+],
+[
+"e09",
+"Now the same in letters, so it holds for every hinge. Across, b cosine C, minus a. Up, b sine C. Square both, and add them. That's c squared."
+],
+[
+"e10",
+"Open the bracket. b squared cosine squared. And there's b squared sine squared. Together, those two are b squared, because the squares of sine and cosine make one. Then a squared. And one piece is left over. Minus, two a b, cosine C."
+],
+[
+"e11",
+"So c squared is a squared, plus b squared, minus two a b cosine C. It's called the law of cosines. It's Pythagoras, with a correction."
+],
+[
+"e12",
+"Watch the correction. With our sides, it's eighty times the cosine. At sixty degrees, it takes forty away. At ninety, the cosine is zero. There's nothing to correct, and Pythagoras is back."
+],
+[
+"e13",
+"Beyond ninety, the cosine is negative. And taking away something negative, adds. At a hundred and twenty degrees, we get forty more. A hundred and twenty-nine. So the thread is longer, about eleven point three six."
+],
+[
+"e14",
+"Where does that piece come from? Look at the foot of the height. With a right angle, it stands at the hinge. Otherwise, it slips along the ground, by b cosine C. The slip is what we correct."
+],
+[
+"e15",
+"And the area comes with it. The ground is five. The height is eight times the sine. Half of five times that height, at sixty degrees, is about seventeen point three. In letters, one half, a b, sine C."
+],
+[
+"f01",
+"Back to where the easy idea failed. Thirty degrees, and thirty again. Now we have a rule for two angles. So let both be the same."
+],
+[
+"f02",
+"In our stack, angle a becomes x, and angle b becomes x. The lower piece of the height is sine x, cosine x. The upper piece is cosine x, sine x. The same two numbers. So the pieces are equal."
+],
+[
+"f03",
+"So the sine of two x, is two, sine x, cosine x. Try thirty degrees. Two, times one half, times zero point eight six six. That's zero point eight six six. The height at sixty, that adding couldn't give us."
+],
+[
+"f04",
+"And the cosine? In its rule stands cosine times cosine, minus sine times sine. So it's cosine squared, minus sine squared."
+],
+[
+"f05",
+"Here's the bar again, full to one. At thirty degrees, three quarters, and one quarter. The sine's quarter leaves. Then it's taken away once more, out of the other part. One, minus a quarter, minus a quarter. One half is left."
+],
+[
+"f06",
+"Past forty-five degrees, the second cut takes more than there is. So the rest passes zero, and points the other way. That's a negative cosine."
+],
+[
+"f07",
+"Read it off the bar. The cosine of two x, is one, minus two sine squared x. And look, there's only one kind of square left in it."
+],
+[
+"f08",
+"What's that good for? Take the sine wave, and square every height. One half becomes a quarter. Minus one half becomes a quarter, too."
+],
+[
+"f09",
+"The new curve never goes below zero. Where the wave had a valley, it has a hump. So, twice as many humps. Is that still a wave? Or does it only look like one?"
+],
+[
+"f10",
+"Let's test it. Take a plain wave, the cosine of two x. Flip it over. Press it to half its height. And lift it, by one half. It comes down on the squared curve. Everywhere."
+],
+[
+"f11",
+"The formula makes the same moves. Cosine of two x is one, minus two sine squared x. So two sine squared x is one, minus cosine of two x. And sine squared x is half of that."
+],
+[
+"f12",
+"So a squared wave is a plain wave, twice as fast. That will help us much later, when we add up heights. The sine of two x helps right now."
+],
+[
+"g01",
+"Now the riddle. Two throws, at thirty and at sixty degrees, and one landing spot."
+],
+[
+"g02",
+"What do we know about a throw? Give the ball two shadows. One on the ground, below it. One on a wall, beside it."
+],
+[
+"g03",
+"The ball leaves at twenty-five metres a second. The angle is called theta. That speed is a slanted arrow, twenty-five long. So it has a step across, twenty-five cosine theta. And a step up, twenty-five sine theta."
+],
+[
+"g04",
+"The ground shadow keeps its pace, the same distance every second. The wall shadow would climb evenly too. But gravity pulls it back, by five times the time squared."
+],
+[
+"g05",
+"We read that off a film of a real throw. That the two shadows don't disturb each other, we take as given. A later film shows why. And we leave out the air."
+],
+[
+"g06",
+"So the height is twenty-five sine theta, times t, minus five t squared. When is the ball back on the ground? When that height is zero."
+],
+[
+"g07",
+"Take out a t. One answer is t equals zero, that's the start. For the other, the bracket is zero. So five t is twenty-five sine theta. It lands after five sine theta seconds."
+],
+[
+"g08",
+"At thirty degrees, that's two and a half seconds. And in each second, the ground shadow goes about twenty-one point six five metres. Two and a half of those. Fifty-four point one three."
+],
+[
+"g09",
+"For any angle, it's twenty-five cosine theta metres a second, for five sine theta seconds. Together, a hundred and twenty-five, sine theta, cosine theta."
+],
+[
+"g10",
+"Sine times cosine, of the same angle. Two of those make the sine of the doubled angle. So one of them is half of it. The distance is sixty-two and a half, times the sine of two theta."
+],
+[
+"g11",
+"So the landing spot hangs on a wheel. Not with the angle theta. With twice that angle. The height of the mark tells how much of sixty-two and a half metres we reach."
+],
+[
+"g12",
+"Raise the arm, from level to upright. That's ninety degrees. The mark runs through twice as much, half a turn. Up on one side, and down on the other. And the landing spot runs out, and comes back."
+],
+[
+"g13",
+"The top is where two theta is ninety. So theta is forty-five. There the sine is one, and no sine is greater. That's why nothing beats forty-five degrees."
+],
+[
+"g14",
+"And now our two throws. Thirty degrees puts the mark at sixty. Sixty degrees puts it at a hundred and twenty. Draw a level line. Both marks are on it. The same height, so the same distance."
+],
+[
+"g15",
+"You can feel it in the throws, too. The flat one is fast across, but soon down. The steep one is slow across, but long in the air. Twenty-one point six five, times two and a half. Twelve and a half, times four point three three. The same product."
+],
+[
+"g16",
+"The question behind this is bigger. A height is given. Which angles have it? Say, the sine of x is one half."
+],
+[
+"g17",
+"The level line cuts the wheel twice. At pi over six. And at the mirror place, pi over six before the half turn. That's five pi over six."
+],
+[
+"g18",
+"And if we turn on? After a full turn, we're at the same marks again. So unroll the wheel into its wave. The level line cuts it again, and again. Forwards and backwards, without end."
+],
+[
+"g19",
+"Endless answers, but only two kinds. Roll the wave up again, and all the cuts fall on the same two marks. Pi over six, plus any number of full turns. Five pi over six, plus any number of full turns."
+],
+[
+"g20",
+"We write that as two pi n, where n is any whole number. Zero too, and the negative ones."
+],
+[
+"h01",
+"One more throw, with the same speed. It leaves twenty up for fifteen across, and lands at sixty metres. Can we find its angle from the landing spot alone?"
+],
+[
+"h02",
+"Sixty is sixty-two and a half, times the sine of two theta. So that sine is zero point nine six. Which angle has it? None of the handy ones. We have to run the sine backwards."
+],
+[
+"h03",
+"Backwards means, across and up change places. On a graph, that's a fold, over the slanted line where both are equal. So we fold the wave."
+],
+[
+"h04",
+"Now it stands up like a snake. Ask for the ratio one half, and go up from there. You meet the snake again, and again. One question, and endlessly many answers. That's no use as a rule."
+],
+[
+"h05",
+"So we choose. We keep only the piece from minus half pi, to half pi. It has every height once, and it holds the small angles. The rest is dimmed."
+],
+[
+"h06",
+"Now each ratio gives one angle. It's called the arcsine. The arcsine of one half is pi over six. So a ramp that rises one metre, on two metres of length, stands at thirty degrees."
+],
+[
+"h07",
+"Arcsine means, the arc that has this sine. On a wheel with radius one, the arc along the rim is the angle itself."
+],
+[
+"h08",
+"Let's test it. Put five pi over six into the sine. Out comes one half. Put that into the arcsine. Out comes pi over six. That's not what we started with. It's the same height, but the angle from the kept piece."
+],
+[
+"h09",
+"The others need a choice, too. For the cosine, we keep the piece from zero to pi. For the tangent, the piece between two walls. Fold it, and the walls lie down, at plus and minus half pi. So the arctangent takes any number at all."
+],
+[
+"h10",
+"The arcsine is often written as sine, with a small minus one. That isn't one over the sine. One over the sine was the cosecant. This minus one means, backwards."
+],
+[
+"h11",
+"A triangle shows what the arcsine holds. The long side is one, the height is x. Then this angle is the arcsine of x. And Pythagoras gives the ground, the root of one minus x squared."
+],
+[
+"h12",
+"So the cosine, of the arcsine of zero point eight, is zero point six. Why not minus zero point six? Because the arcsine only answers from the right half of the wheel. And there, the step across is never negative."
+],
+[
+"h13",
+"Now back to the throw. The arcsine of zero point nine six is about seventy-three point seven four degrees. That's two theta. So theta is about thirty-six point eight seven."
+],
+[
+"h14",
+"But our throw left twenty up for fifteen across. That's steeper than forty-five degrees. Did the machine lie?"
+],
+[
+"h15",
+"It gave one angle. The wheel knows the second. The mirror mark, at the same height, stands at about a hundred and six point two six. Half of that is fifty-three point one three degrees."
+],
+[
+"h16",
+"And the slope agrees. Twenty over fifteen. The arctangent of that is the same fifty-three point one three. Two throws and one spot, once more."
+],
+[
+"h17",
+"And a target at seventy metres? Then the sine would have to be one point one two. No mark stands that high. The arcsine refuses, and it's right. At this speed, no throw gets that far."
+],
+[
+"h18",
+"With air, or from the top of a hill, the rule would be another one."
+],
+[
+"h19",
+"You've met one over the cosine before, on a map of the world. Cut the Earth through its poles. Sixty degrees north means, an angle of sixty degrees at the centre."
+],
+[
+"h20",
+"From there, straight across to the axis, it's the cosine of sixty, times the Earth's radius. That's one half. So the circle round the Earth, up there, is half as long as the equator."
+],
+[
+"h21",
+"But many web maps draw both equally wide. So up there, everything is stretched to double. One over the cosine, the secant. To keep the shapes, the heights are doubled too. Four times the area. That's why the north looks so big."
+],
+[
+"h22",
+"We can now say where the ball lands, and at which angle it left. One thing, we still can't say."
+],
+[
+"h23",
+"Here it is, stopped in the air. How fast is it going, in this one instant?"
+]
+]

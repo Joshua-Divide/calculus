@@ -1,0 +1,898 @@
+[
+[
+"a01",
+"Two hills. The first has the longer formula. Two x, times e to the minus x squared. And its area from zero to one takes one line. About zero point six three two."
+],
+[
+"a02",
+"Now we take the two x away. The formula gets shorter. And every rule we have for going back fails."
+],
+[
+"a03",
+"How can that be? Taking a slope always works. We look at the formula, and follow the rules. But going back, we first have to find out which rule was used."
+],
+[
+"a04",
+"So let's make a board. On it, every rule for slopes gets a road that leads back. So far there is one. It undoes the chain rule. It needs an inside, with its slope standing beside it."
+],
+[
+"a05",
+"The first hill has both. The inside is minus x squared, and its slope is there, up to a sign. The second hill has lost the x. Back it comes."
+],
+[
+"a06",
+"We'll keep the second one here, at the edge. It's called the bell curve. And beside it, one more. A quarter of a circle, of radius two. Its area must be pi, a quarter of the disc. So on that one, we can catch every mistake."
+],
+[
+"a07",
+"Now something in between. x, times e to the x. The inside is only x, and its slope is one. Changing the ruler to x changes nothing. So this road is closed, too."
+],
+[
+"a08",
+"But it's a product. So let's fetch the rule for products. We met it as a rectangle, with two growing sides."
+],
+[
+"a09",
+"One side is an amount called u. The other is an amount called v. In the last film, u was the name of a ruler. Here, u and v are two amounts, and x drives them both."
+],
+[
+"a10",
+"We give them a graph of their own. Across lies v. Up stands u. One dot shows both amounts at once. And as x runs, the dot draws a path."
+],
+[
+"a11",
+"At any moment, u times v is this rectangle, from the corner up to the dot."
+],
+[
+"a12",
+"Now let x take one small step. Both sides grow. We get a strip on top. It's v long, and as thick as the step in u. And a strip at the right. It's u high, and as wide as the step in v."
+],
+[
+"a13",
+"And one corner stays empty. Step after step leaves such a corner. Do they matter?"
+],
+[
+"a14",
+"Push all the corners into one row. The row is as wide as the whole way across, and no higher than the tallest corner. Take finer steps, and it flattens to nothing."
+],
+[
+"a15",
+"So look at what the dot leaves behind. The standing strips fill everything below its path. The lying strips fill everything to the left of it."
+],
+[
+"a16",
+"Together, they are the big rectangle at the end, minus the small one at the start."
+],
+[
+"a17",
+"So each pile is what the other leaves over. The integral of u, d v, is u times v, minus the integral of v, d u."
+],
+[
+"a18",
+"Let's use it. u is x. v is e to the x. A small step in x pushes v on, by about e to the x, times that step."
+],
+[
+"a19",
+"So the strip that stands here, u, d v, is x times e to the x, d x. That's the strip we wanted all along. It's only wider and lower than in the old picture."
+],
+[
+"a20",
+"About, we said. What's missing is tiny, even compared with the step itself. And all the steps together are only one long. So in the limit, the totals lose nothing."
+],
+[
+"a21",
+"Now run x from zero to one. At the start, u is zero. There is no rectangle yet. At the end, it's e wide, and one high."
+],
+[
+"a22",
+"The pile on the left is the integral of v, d u. That's e to the x alone, from zero to one. e, minus one."
+],
+[
+"a23",
+"Take it from the rectangle. e, minus e, plus one. So under x times e to the x, from zero to one, lies exactly one."
+],
+[
+"a24",
+"As a formula, that's x times e to the x, minus e to the x. Take its slope, to test it. The product rule gives two pieces. The first is e to the x, and the second term takes exactly that away."
+],
+[
+"a25",
+"This test needs no picture. So the formula still holds when an amount shrinks. The dot runs backwards, and its strips count with a minus."
+],
+[
+"a26",
+"But we still have an integral left! Yes. It's a trade. It only pays if the new one is easier. Here, x was traded for its slope, and that's one."
+],
+[
+"a27",
+"So a second road is on the board. It undoes the product rule. It's called integration by parts."
+],
+[
+"b01",
+"A trade has two ways round. We happened to pick the good one. Let's try the other."
+],
+[
+"b02",
+"Whatever goes into u, we take its slope. Whatever goes into d v, we take backwards. So now e to the x sits in u, and x has to go backwards."
+],
+[
+"b03",
+"It turns into x squared over two. The new integral has a higher power than the old one. That's worse. Back it slides."
+],
+[
+"b04",
+"So u should get simpler when we take its slope. And d v shouldn't get worse when we go back."
+],
+[
+"b05",
+"Then x squared, times e to the x, needs two trades. The power walks down a staircase. x squared. Two x. Two. Zero. And e to the x stays as it is."
+],
+[
+"b06",
+"Each trade takes something away. The second one takes away from what is taken away, so it gives back. That's why the signs go plus, minus, plus."
+],
+[
+"b07",
+"From zero to one, that's e minus two. About zero point seven one eight. Lower than before, and it should be, for x squared is below x there."
+],
+[
+"b08",
+"Now the natural log of x, for x above zero. It stands alone. Where is the second factor?"
+],
+[
+"b09",
+"It's one. One is always there. Going back, one turns into x. So v is the ground itself."
+],
+[
+"b10",
+"And look, that's our rectangle again. e wide, and one high, with the same path in it. Before, we read it as a trade. Now it's the curve of the log."
+],
+[
+"b11",
+"The pile at the left is still e minus one. So under the log, from one to e, lies exactly one."
+],
+[
+"b12",
+"In the slots, it's even shorter. The log turns into one over x. It meets x. And together, that's one. So the answer is x times the log of x, minus x."
+],
+[
+"b13",
+"Next, e to the x, times the cosine. Neither of them ever gets simpler. We trade anyway, and keep e to the x in d v both times."
+],
+[
+"b14",
+"The slope of the cosine is minus the sine. The two minus signs make a plus. So the first trade leaves the integral of e to the x, times the sine."
+],
+[
+"b15",
+"The second trade brings the cosine back. That's the integral we began with. But this time, with a minus."
+],
+[
+"b16",
+"So treat it like any unknown, and call it I. I is something, minus I. Bring it over. Two I are e to the x, times sine plus cosine. One I is half of that."
+],
+[
+"b17",
+"From zero to half pi, it gives about one point nine oh five."
+],
+[
+"b18",
+"Haven't we gone round in a circle, if it comes back? Only if it comes back as it left, with a plus. Swap the roles between the two trades, and that happens. The second trade undoes the first. What's left is, zero equals zero."
+],
+[
+"b19",
+"And our quarter circle? We have a root, times the hidden one. The trade gives x times the root. But the new integral has x squared on top, and the same root below."
+],
+[
+"b20",
+"The root isn't gone. It has only moved downstairs. So the quarter circle goes back to the edge, and waits."
+],
+[
+"c01",
+"The simplest wave there is, squared. Sine x, times sine x. That's a product. So we trade."
+],
+[
+"c02",
+"Out comes the integral of the cosine, squared. We trade that as well. And the first one returns, with a plus. Zero equals zero. The new road leads round in a circle."
+],
+[
+"c03",
+"Then treat it like a power. Sine cubed, over three. Take the slope, to test it. We get sine squared, times a cosine. That cosine wasn't ordered. It's the slope of the inside."
+],
+[
+"c04",
+"So let's look before we calculate. Here is sine squared. And in the same frame, cosine squared."
+],
+[
+"c05",
+"At every place, their two heights add up to one. So together, they fill a slab. One high, and pi wide."
+],
+[
+"c06",
+"And they have the same shape. Cut cosine squared in the middle, and swap the halves. Now it is sine squared. So the two share the slab equally."
+],
+[
+"c07",
+"Each gets half of pi. About one point five seven one. We know the answer, before we have the formula."
+],
+[
+"c08",
+"Now the formula. The square is what stands in our way. The double angle gets rid of it. Sine squared is one half, minus one half of the cosine of two x."
+],
+[
+"c09",
+"And that's a plain wave, around the height one half. We can undo it. x over two, minus the sine of two x, over four."
+],
+[
+"c10",
+"Why four? The two inside comes out as a factor when we take the slope. One half had to be left, so we divide by it once more."
+],
+[
+"c11",
+"From zero to pi, the wave runs as much above as below. It cancels. Half of pi stays, as the slab said."
+],
+[
+"c12",
+"One warning. Sine, squared, is not the sine of x squared. Here the height is squared. There, the angle is, and the wave runs faster and faster."
+],
+[
+"c13",
+"Now the cube. Three sines multiplied. This time, we peel one off. Up to a sign, it's the slope of the cosine. So it can be the slope of an inside."
+],
+[
+"c14",
+"The other two are a pair. And a pair can be traded. Sine squared is one, minus cosine squared."
+],
+[
+"c15",
+"So with the cosine as our ruler, only powers are left. One, minus u squared, from minus one to one. The area is four thirds."
+],
+[
+"c16",
+"That decides it for every whole power. If the sine or the cosine has an odd power, peel one off from it. The rest are pairs."
+],
+[
+"c17",
+"If both are even, none is left over. Then the double angle halves the power. And if a square is still there, we do it again."
+],
+[
+"c18",
+"Couldn't the trade have done it after all? Yes. In the middle, replace cosine squared by one minus sine squared. Now the integral comes back with a minus, and we can solve for it."
+],
+[
+"d01",
+"Peeling and pairing worked upstairs. Now put the cosine downstairs. One over cosine x, the secant."
+],
+[
+"d02",
+"We can put a cosine above and below. The upper one is the slope of the sine. The lower two become one, minus sine squared. So with u as the sine, we have one over, one minus u squared."
+],
+[
+"d03",
+"That has a name as well. It's the slope of the inverse hyperbolic tangent. But there's more to it than a name, so we park it here, and come back with better tools."
+],
+[
+"d04",
+"Look at a triangle instead. Its base is one. Its angle is x. Then its height is the tangent of x, and its long side is the secant."
+],
+[
+"d05",
+"Now open the angle, slowly, and watch the two sides grow. We stay on one stretch, where the cosine isn't zero."
+],
+[
+"d06",
+"The triangle only shows angles from zero to half pi. Elsewhere, the tangent and the secant can carry a minus. There, the slope rules are the proof. The triangle only helps us see."
+],
+[
+"d07",
+"We already know how fast. The height grows at secant squared. The long side grows at secant times tangent. Read them backwards, and two integrals are free."
+],
+[
+"d08",
+"The tangent itself is sine over cosine. On top stands the slope of the bottom, up to a sign. That's growth over size, so it's a logarithm. Minus the log of the size of the cosine."
+],
+[
+"d09",
+"For tangent squared, the triangle helps. One, plus tangent squared, is secant squared. So it's secant squared, minus one. Back we go, to tangent x, minus x."
+],
+[
+"d10",
+"And when they are mixed, we peel again. From secant cubed, times tangent, we take secant times tangent. That's the growth of the long side. Secant squared is left, so it's secant cubed over three."
+],
+[
+"d11",
+"With tangent squared, times secant squared, we peel off the secant squared instead. That's the growth of the height. Tangent cubed over three."
+],
+[
+"d12",
+"Only the secant alone resists. So here's a trick. Lay the height and the long side end to end, as one bar. Secant, plus tangent."
+],
+[
+"d13",
+"How fast does the bar grow? Secant times tangent, plus secant squared. Pull out what they share. It's the secant, times the bar itself."
+],
+[
+"d14",
+"So its growth, over its size, is exactly the secant. And growth over size gives a logarithm. The log of the size of secant plus tangent."
+],
+[
+"d15",
+"From zero to a quarter of pi, the bar grows from one to about two point four one four. Its log is about zero point eight eight one. We draw strips, and they agree."
+],
+[
+"d16",
+"How would anyone think of that bar? By noticing that each side's growth contains the other side. It's a trick, and we say so. But the proof is only its slope, and anyone can check that."
+],
+[
+"e01",
+"Back to the quarter circle. Changing the ruler failed, because no x stood beside the root. The trade only pushed the root downstairs. So the root itself has to go."
+],
+[
+"e02",
+"Take a point on the arc. Its place on the ground is x. Its height is the root. And from the centre, a radius leans over to it. That's always two long."
+],
+[
+"e03",
+"There's a right triangle. Its long side is two. One short side is x. So the third side must be the root of four, minus x squared. The root was a side, all along."
+],
+[
+"e04",
+"Now name the lean. theta is the angle between the radius and the upright. Then all the sides follow. x is two sine theta. The height is two cosine theta. And no root anywhere."
+],
+[
+"e05",
+"We let theta run from minus half pi to half pi, at most. There, each x has only one angle. And the cosine isn't negative, so it can stand for a root."
+],
+[
+"e06",
+"Now the strips. They have to move to a new ruler, of even steps in theta. An even step in the angle is a wide step on the ground, near the top. And a tiny one, at the right end."
+],
+[
+"e07",
+"So d x is two cosine theta, d theta. The height is two cosine theta as well. Together, four cosine squared theta."
+],
+[
+"e08",
+"An even power. We know what to do. Four cosine squared is two, plus two cosine of two theta. That goes back to two theta, plus the sine of two theta."
+],
+[
+"e09",
+"The limits move too. x equal to two means that the radius lies flat, at half pi. The sine of pi is zero. What's left is pi. Exactly what the disc said."
+],
+[
+"e10",
+"But we want more than the whole quarter. Stop earlier, at x equal to one. There, the sine of theta is one half, so the angle is a sixth of pi."
+],
+[
+"e11",
+"The answer has two parts, a sine and an angle. Before we add them, look at the region. The radius cuts it in two."
+],
+[
+"e12",
+"Below, a triangle. One wide, and the root of three high. About zero point eight six six. That's the part with the sine."
+],
+[
+"e13",
+"Above, a slice of the disc. A third of pi, about one point zero four seven. That's the part with the angle. Together, one point nine one three."
+],
+[
+"e14",
+"So for any x, the triangle is one half x, times the root. And the slice is two times the arcsine, of x over two."
+],
+[
+"e15",
+"Send it forward, to test it. The slice grows at two over the root. The triangle gives half the root, minus x squared over twice the root. Put them together over one bottom, and the root comes out."
+],
+[
+"e16",
+"Why did this work? A difference of squares, under a root, is the third side of a right triangle. And one angle gives all three sides at once. So no root is needed."
+],
+[
+"e17",
+"It's still a changed ruler. Only this time, no inside was waiting for us. We brought the new ruler along ourselves."
+],
+[
+"e18",
+"Could the trade have done it, too? Yes. Split the x squared on top. The integral comes back with a minus, and the slope of the arcsine finishes it. But then the angle drops out of a table. Here, we see it lying in the area."
+],
+[
+"f01",
+"Now change one sign. Four, plus x squared. Put in two sine theta, as before. We get four, plus four sine squared. And no rule of ours turns that into one square."
+],
+[
+"f02",
+"It isn't a circle any more. But look for a triangle again. Two is a side. x is a side. And the root is the third. Which one is the long side?"
+],
+[
+"f03",
+"The squares of the two short sides add up to the square of the long one. Here, we add. So this time the root is the long side."
+],
+[
+"f04",
+"Then the short sides are two and x. Their ratio is a tangent. So x is two tangent theta. And x squared plus four becomes four secant squared."
+],
+[
+"f05",
+"The angle stays between minus half pi and half pi. For a negative x, its tangent is negative too, so nothing has to be repaired."
+],
+[
+"f06",
+"First, one over x squared plus four. A step in x is two secant squared, d theta. All the secants cancel. One half, d theta, is left."
+],
+[
+"f07",
+"From zero to two, the angle runs from zero to a quarter of pi. So the area is an eighth of pi. About zero point three nine three. A region with no circle in sight, and its area is an angle."
+],
+[
+"f08",
+"Now with the root, one over the root of x squared plus four. Only one secant cancels. The integral of the secant stays. And that, we have."
+],
+[
+"f09",
+"Same limits, so the same number as before. The log of one plus the root of two. About zero point eight eight one."
+],
+[
+"f10",
+"And this one? x squared, plus two x, plus five. It fits none of our triangles."
+],
+[
+"f11",
+"Complete the square. It's x plus one, all squared, plus four. So it's the curve from before, pushed one to the left. From minus one to one, it holds the same region. An eighth of pi."
+],
+[
+"f12",
+"One case is left. x squared, minus four. We stay above two. Now x squared is the biggest of the three. So x goes on the long side."
+],
+[
+"f13",
+"Long side over ground is the secant. So x is two secant theta. And the root is two tangent theta. Between zero and half pi, that's never negative."
+],
+[
+"f14",
+"Try it. One over, x squared times the root. The step is two secant tangent, d theta. The tangent cancels, and one secant. What's left is the cosine over four. And that goes back to the sine over four."
+],
+[
+"f15",
+"But the question was asked in x. How do we get back? We read it off the triangle. The sine is the upright side, over the long one."
+],
+[
+"f16",
+"So the answer is the root of x squared minus four, over four x. Take its slope. On top, x squared, minus x squared, plus four. Only the four survives, and we're back at the start."
+],
+[
+"f17",
+"Do we have to remember three rules? No. Draw the triangle, put the greatest thing on the long side, and read. The sign only decides who that is."
+],
+[
+"f18",
+"Below minus two is another stretch. There it's done on its own, with its own signs."
+],
+[
+"g01",
+"One over x squared plus four was an angle. Turn the plus into a minus, and the bottom is zero in two places. Now the curve has two walls, where it runs off. An angle has no walls."
+],
+[
+"g02",
+"So here's a curve with two walls. Five x plus one, over x minus one, times x plus two. One wall at one. One at minus two. And no root to replace."
+],
+[
+"g03",
+"Now watch these two. Two over, x minus one. Three over, x plus two. Each has one wall. And each goes back to a logarithm."
+],
+[
+"g04",
+"Add them, over one bottom. On top, two times x plus two, and three times x minus one. That's five x plus one. It's our curve!"
+],
+[
+"g05",
+"So adding fractions has hidden two easy pieces in one hard one. Run it backwards. If we only see the hard one, how do we find the two, and the three?"
+],
+[
+"g06",
+"Call them A and B, and clear the bottoms. Then five x plus one is A times x plus two, plus B times x minus one. For every x."
+],
+[
+"g07",
+"So we may choose x. Take one. Then the B part is gone. Six is three A. So A is two. Take minus two. Then the A part is gone, and B is three."
+],
+[
+"g08",
+"But at one, we divide by zero! Not here. In the cleared line, there is no bottom. Both sides are polynomials, and they agree everywhere else. So their difference has endlessly many zeros. Only the zero polynomial has that. So they agree at one, too."
+],
+[
+"g09",
+"What are these numbers? Go close to the wall, at one. At one point zero one, the whole curve stands at about two hundred and one."
+],
+[
+"g10",
+"The first piece gives two hundred. The second gives about one. Beside its own wall, one piece does nearly all the work. So its number is the strength of that wall."
+],
+[
+"g11",
+"Pull back, and split the curve in two. We stay on a stretch without a wall. From two to four, the area is two times the log of three, plus three times the log of one and a half. About three point four one four."
+],
+[
+"g12",
+"One condition. The top must have the lower degree. If it doesn't, we divide first. Forget that, and the pieces can't add up. They all sink to zero far out, and the curve doesn't."
+],
+[
+"g13",
+"This splitting is called partial fractions. It undoes the adding of fractions. That's no slope rule. But it turns a hard block into easy ones, and those have roads."
+],
+[
+"g14",
+"And somebody is still parked. One over, one minus u squared. That has two walls as well. It splits into two halves, over one minus u, and one plus u."
+],
+[
+"g15",
+"Two logarithms. The first gets a minus, because one minus u shrinks. Together, half the log of, one plus u, over one minus u."
+],
+[
+"g16",
+"Put the sine back in for u, and multiply top and bottom by one plus the sine. The bottom becomes cosine squared. So inside stands the square of secant plus tangent. The half takes the square away. It's the log of our bar, and this time nobody had to guess it."
+],
+[
+"h01",
+"Three x plus five, over x plus one, squared. That's only one wall. So one piece should do. A, over x plus one."
+],
+[
+"h02",
+"Bring it to our bottom. On top stands A times x plus one. To get three x, A must be three. Then we have three x plus three. Not plus five. One number is too few."
+],
+[
+"h03",
+"Look at the wall. One over x plus one runs down on one side, and up on the other. Our curve runs up on both."
+],
+[
+"h04",
+"Something over x plus one, squared, does that. A square is never negative. So we need a piece of each kind."
+],
+[
+"h05",
+"Take three whole x plus ones out of the top. Two is left over. So it's three over x plus one, and two over its square."
+],
+[
+"h06",
+"Close to the wall, a hundredth to each side, the squared piece gives twenty thousand both times. The other adds three hundred on the right, and takes three hundred away on the left."
+],
+[
+"h07",
+"Going back, the first is a logarithm. The second is a power, so it gives minus two, over x plus one. The bottom had degree two. And we needed two numbers."
+],
+[
+"h08",
+"Now a bottom with a part that has no wall. x plus four, over x, times x squared plus four. That bracket is never zero. It floats above the ground. So there is nothing to split."
+],
+[
+"h09",
+"Try plain numbers, over x and over the bracket. The x squared on top must vanish, so the first number has to be zero. But the plain four on top needs it to be one. Two slots, and three demands. It can't work."
+],
+[
+"h10",
+"So we give the second piece an x on top as well. B times x, plus C. Now there are three numbers, for degree three."
+],
+[
+"h11",
+"Clear the bottoms, and compare. The plain numbers say, four A is four. The x terms say, C is one. And the x squared terms say, A plus B is zero. So one, minus one, and one."
+],
+[
+"h12",
+"Three pieces, and each one has a road. One over x is a logarithm. Minus x, over the bracket, is the bottom's slope, times minus one half. A logarithm too. And one over the bracket is the angle from our triangle."
+],
+[
+"h13",
+"It goes on like that for any bottom. A bottom of degree n leaves room for n numbers on top. So we need n numbers in the pieces. A bracket without a wall has two of them for itself."
+],
+[
+"h14",
+"And if such a bracket is squared? Then it gets a second piece, over the square. The part with x on top still has the bottom's slope. That's a plain power."
+],
+[
+"h15",
+"The plain number takes the triangle again. Two tangent theta for x, and only cosine squared is left, over eight. An even power. We know that one."
+],
+[
+"h16",
+"So can every fraction of polynomials be done? Yes, once its bottom is in factors. That such factors always exist, and that n numbers are always enough, comes from algebra. We borrow both, and don't prove them here. To find the factors, we may need Newton's way of hunting zeros."
+],
+[
+"i01",
+"The board is full. But outside a film, nobody tells us which road to take. Here are five that look alike."
+],
+[
+"i02",
+"x, over x squared plus one. On top stands half the slope of the bottom. So it's the chain rule. Half the log of x squared plus one."
+],
+[
+"i03",
+"Take the x away, and that road closes. One over x squared plus one is the slope of an angle. The arctangent of x. One letter, another road."
+],
+[
+"i04",
+"x squared, over x squared plus one. A product, perhaps? x, times the first one. We trade. And what's left is the integral of a logarithm of x squared plus one. That's worse. Turn back."
+],
+[
+"i05",
+"Look again. Top and bottom have the same degree. So divide first. It's one, minus one over x squared plus one. And that gives x, minus the arctangent of x."
+],
+[
+"i06",
+"The fourth has a minus below. That means two walls. Split it. Half the log of x minus one, minus half the log of x plus one."
+],
+[
+"i07",
+"The fifth is a root with a plus. So draw the triangle. The root is the long side, the secant. And the step gives secant squared. Together, secant cubed."
+],
+[
+"i08",
+"Odd power, but nothing to peel. So we trade. u is the secant. Secant squared goes back to the tangent. We get secant times tangent, minus the integral of secant times tangent squared."
+],
+[
+"i09",
+"Tangent squared is secant squared, minus one. So secant cubed comes back, with a minus. We solve for it. Two of them are secant times tangent, plus the log of our bar."
+],
+[
+"i10",
+"Two roads, one after the other. Then we read x and the root off the triangle again. And each answer is tested in the same way. Take its slope."
+],
+[
+"i11",
+"So don't ask, which trick? Ask, what was done? Was one function put inside another? Were two multiplied? Is there a side, made of two squares? Were fractions merged? Each road undoes one of these."
+],
+[
+"i12",
+"Is that a recipe that never fails? No. It's a good first try, with a reason. And there's one block that we still haven't moved."
+],
+[
+"j01",
+"The bell curve. e to the minus x squared. It has waited since the first minute. Now we have every road."
+],
+[
+"j02",
+"A new ruler? The inside needs an x beside it. And an x can't be slipped in, because it's different for each strip."
+],
+[
+"j03",
+"A trade, with the hidden one? We get x times the bell. But the new integral has x squared in it. That's worse."
+],
+[
+"j04",
+"No root, for a triangle. No fraction, to split. Every road closes."
+],
+[
+"j05",
+"So leave the board. Go back to the curve, put an edge at zero, and push it. The area fills. Nobody asked for a formula."
+],
+[
+"j06",
+"Each amount drops onto a second graph, as a dot. Zero point seven four seven, at one. Zero point eight eight two, at two. Zero point eight eight six, at three. And at four, still the same three places."
+],
+[
+"j07",
+"The curve we push along has no break. So the area so far grows as fast as the bell is high. Here is a function, whose slope is e to the minus x squared. We didn't find it in a list. We made it."
+],
+[
+"j08",
+"So the area is there. What's missing is only a way to write it, with the functions we know."
+],
+[
+"j09",
+"And let's be exact about those. Powers, roots, exponentials, logarithms, sines, and their inverses. Added, subtracted, multiplied, divided, and put inside one another. As often as we like, but not endlessly often."
+],
+[
+"j10",
+"Maybe nobody has been clever enough yet? No. It's proven that no such formula exists. The proof belongs to algebra, and we stop above it. The same is true of e to the plus x squared, which we left open before."
+],
+[
+"j11",
+"It's less strange than it sounds. Suppose we only knew powers. Then the area under one over x would have no formula either. We gave it a name, the log. The area of the bell could get a name, too."
+],
+[
+"j12",
+"But a name isn't a number. How much is it, from zero to one? That zero point seven four seven came from a great many strips. We'd like it for less."
+],
+[
+"k01",
+"To find a better way, we practise where we know the truth. One over x, from one to two. Its area is the log of two. About zero point six nine three one five."
+],
+[
+"k02",
+"Four strips, each a quarter wide. Flat tops, at the height of the left edge. Together, about zero point seven five nine five. That's too much, by zero point zero six six."
+],
+[
+"k03",
+"We can see where it comes from. On every strip, a wedge sticks out above the curve. The curve falls, and the flat top doesn't."
+],
+[
+"k04",
+"So let the top fall, too. Turn it down, until it runs straight from edge to edge. The wedge is peeled off. Only a thin, curved sliver is left."
+],
+[
+"k05",
+"A strip like this is called a trapezoid. It's a box, with a triangle on it. So its area is the width, times the mean of the two heights."
+],
+[
+"k06",
+"Four of them give about zero point six nine seven zero two. Too much by zero point zero zero three nine. With flat tops, we'd need about sixty-five strips for that."
+],
+[
+"k07",
+"It's still too much. Is that luck, or must it be? Put a dot on the curve, between the two ends. Draw a line to it, and a line on from it."
+],
+[
+"k08",
+"Each of these lines has a slope that the curve really has, somewhere on its own part. And this curve is bent like a bowl. On a bowl, the slopes grow from left to right."
+],
+[
+"k09",
+"So the second line is less steep downwards than the first. The path has a dip at the dot. So the dot hangs below the long line. And that holds for every dot."
+],
+[
+"k10",
+"Now another idea. Go back to flat tops. But take the height in the middle of the strip."
+],
+[
+"k11",
+"Four of these give about zero point six nine one two two. Too little, this time. By only zero point zero zero one nine."
+],
+[
+"k12",
+"Why too little? Tilt the flat top about its middle. What it gains on one side, it loses on the other. The area stays. Tilt it, until it lies on the curve as the tangent."
+],
+[
+"k13",
+"On a bowl, the tangent lies below the curve. So the middle box is always too small here. It had a slanted top all along, and we didn't see it."
+],
+[
+"k14",
+"One top is a line above, the other a line below. The curve runs between them. So the truth is trapped. And the middle box, with one height for each strip, is about twice as good."
+],
+[
+"k15",
+"The slanted top takes care of the climb. So what's still wrong can only come from the bend. If the curve were straight, both would be exact."
+],
+[
+"l01",
+"We could only judge those errors because we knew the log of two. For the bell curve, nobody hands us the answer. And a number without its error is only a rumour."
+],
+[
+"l02",
+"So what do we know? The error comes from the bend. Say the size of the bend never passes some number, called K. How far off can one strip be, at worst?"
+],
+[
+"l03",
+"Take one strip, and make it huge. Now let every upright thread slide down, until the slanted top lies flat on the ground. The gaps keep their lengths. Zero at both ends, and a hump between."
+],
+[
+"l04",
+"Now a fence. A parabola through the same two ends, that bends as hard as allowed, everywhere. Its height is one half K, times x, times h minus x."
+],
+[
+"l05",
+"Can the true gap get out over the fence? Look at the difference. Fence, minus gap."
+],
+[
+"l06",
+"At both ends, it's zero. And nowhere does it bend upwards, because the fence already bends down the hardest. So it's an arch, or flat. And an arch never sinks below the line between its ends. So the gap stays inside."
+],
+[
+"l07",
+"If the curve bends the other way, the gap lies on the other side. We turn the fence over, and it's the same."
+],
+[
+"l08",
+"How much area can hide under the fence? That, we can calculate. Two plain powers. It's K, times h cubed, over twelve. That's the most that one strip can miss."
+],
+[
+"l09",
+"For the middle box, we measure from the tangent. We know how far a curve can leave that. One half K, times the distance squared. Add it up to both sides, and it's half as much. K, h cubed, over twenty-four."
+],
+[
+"l10",
+"Now cut each strip in half. The width is cubed. So the promise for one strip shrinks to an eighth. But there are twice as many strips."
+],
+[
+"l11",
+"Twice as many, an eighth each. So the whole promise is a quarter. Half the width, a quarter of the error allowed. For a whole stretch from a to b, it's K, times b minus a, times h squared, over twelve."
+],
+[
+"l12",
+"And the real errors? With two, four and eight strips, they are about zero point zero one five two, zero point zero zero three nine, and zero point zero zero one. They nearly go in quarters as well. For smooth curves, that's usual. Only the ceiling is promised."
+],
+[
+"l13",
+"Now a promise, without knowing the truth. The bend of one over x is two over x cubed. From one to two, that's never more than two."
+],
+[
+"l14",
+"Four strips, each a quarter wide. The formula says, at most one ninety-sixth. That's below zero point zero one zero five."
+],
+[
+"l15",
+"But the real error was only zero point zero zero three nine. Is the promise bad? No. It's a promise, not a guess. It counts the worst bend everywhere. And here, the bend is only that strong at the left end."
+],
+[
+"l16",
+"And for the bell, from zero to one? Its bend is strongest at the start. There, its size is two as well. So the same promise holds. Four trapezoids, and we are off by less than zero point zero one zero five. Without ever seeing the answer."
+],
+[
+"m01",
+"One method is too high on a bowl. The other is too low. And their two promises stand two to one. What if the errors themselves stood two to one?"
+],
+[
+"m02",
+"There's a curve where they do. A parabola. Its bend is the same everywhere. So the curve is its own fence, and the promises are the errors."
+],
+[
+"m03",
+"So the upper sliver is worth two lower ones. Cut it into two equal areas. Each one fills one lower sliver. Two parts middle, and one part trapezoid, and nothing is left over."
+],
+[
+"m04",
+"Three strips' worth, so divide by three. For a parabola, that's exact."
+],
+[
+"m05",
+"Now bend the parabola back into one over x. Two wide strips. The trapezoids give zero point seven zero eight three three. The middle boxes, zero point six eight five seven one. Mix them. Zero point six nine three two five."
+],
+[
+"m06",
+"That's off by one ten-thousandth. And we only measured five heights. A tiny piece found no partner, since the bend isn't quite the same everywhere."
+],
+[
+"m07",
+"Let's write it with those heights. Take one pair of small strips, each h wide. The trapezoid over both uses the left and the right height. The middle box uses the one between."
+],
+[
+"m08",
+"So the mix is h over three, times left, plus four middles, plus right. Three heights go in. And if a parabola runs through them, the mix is exact. So this is the area under the parabola, through these three points."
+],
+[
+"m09",
+"Put pairs side by side. Where two pairs meet, a right end and a left end fall together. So the inner ends count twice. One, four, two, four, one. This is called Simpson's rule."
+],
+[
+"m10",
+"Now mix the four trapezoids and four middle boxes from before. The error falls to about seven millionths. Twice the strips, and about fifteen times better."
+],
+[
+"m11",
+"Why so much? On a short strip, a smooth curve is nearly a parabola. So nearly everything cancels. What's left has a promise of its own. In it, n is the number of small strips, and K watches over the fourth slope, the bend of the bend."
+],
+[
+"m12",
+"It has the fourth power of n below. So twice the strips, and a sixteenth of the ceiling. That formula, we only state. Where the hundred and eighty comes from, we leave open."
+],
+[
+"m13",
+"And now the bell curve, where nobody can look up the answer. From zero to one. Five heights, one, four, two, four, one."
+],
+[
+"m14",
+"About zero point seven four six eight six. With many more strips, it settles at zero point seven four six eight two. No road took it. And still, we have its number."
+],
+[
+"m15",
+"Then why not always take curved tops? Because they need a smooth curve. Our quarter circle stands upright, at two. There, the bend passes every bound, and no K exists. Go from four trapezoids to eight, and the error only gets about two point eight times smaller. Not four."
+],
+[
+"m16",
+"Doctors meet such areas. How much of a drug the body has met, is the area under its level in the blood. But blood is taken only a few times. So all they have is a few heights."
+],
+[
+"m17",
+"They join them by slanted tops. And where the level sags like a bowl, we now know, that gives a little too much."
+],
+[
+"m18",
+"So that's what to do with a rule that won't undo. Find out what was done to it, and undo that. And if nothing leads back, the area is still there, and we can get as close to it as we like."
+],
+[
+"m19",
+"And look at what we did, every single time. We cut something into thin pieces, and added them up. The pieces were strips."
+],
+[
+"m20",
+"Did they have to be? A thin slab. A short link of a wire. A small lift. What else is a sum of small pieces?"
+]
+]

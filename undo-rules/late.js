@@ -1,0 +1,1 @@
+import{W}from"../flat.js";import{play}from"./late-kit.js";const L=await Promise.all([..."ghijklm"].map(n=>import(`./late-${n}.js`).then(m=>m.default,e=>{console.warn(`late-${n}.js: ${e.message}`);return null})));var stdin_default=st=>{const all=L.flatMap(f=>f?f(st):[]).sort((a,b)=>a.a-b.a);st.add(st.s("g01")-.3,W,play(all),{kind:"cut"})};export{stdin_default as default};

@@ -1,0 +1,626 @@
+[
+[
+"a01",
+"The mark on the wheel climbs fast. Then slowly. Then, at the top, it seems to stand still."
+],
+[
+"a02",
+"So how steep is its wave, right at the start? We ask a calculator. It says, zero point zero one seven four five."
+],
+[
+"a03",
+"Then we flip one switch on it. Now it says, one. The curve is the same. Who is right?"
+],
+[
+"a04",
+"Our slope rules can't help. They open powers, and parcels made of powers. The sine is neither. So we go back to where every slope came from. Take a small step, and see how much you rise."
+],
+[
+"a05",
+"The spoke is one long. It turns by a small angle, called h. The height was zero. Now it's the sine of h."
+],
+[
+"a06",
+"So the slope is the sine of h, over h. Where is that heading, as h closes to zero?"
+],
+[
+"a07",
+"Put zero in, and it's zero over zero. That picks no number. And here, there's no common factor to cancel."
+],
+[
+"a08",
+"We can copy both answers. Switch to degrees, and step by one degree. The sine is zero point zero one seven four five. Over one, it stays that."
+],
+[
+"a09",
+"Switch to radians, and step by zero point one. The sine over the step is about zero point nine nine eight three. So each answer is honest. They took different kinds of step."
+],
+[
+"a10",
+"We take radians now. There, on a spoke of one, the angle is the way the mark has walked along the rim. So h is a length we can see. Degrees get their turn later."
+],
+[
+"a11",
+"Try smaller steps. At one half, we get zero point nine five eight nine. At a tenth, zero point nine nine eight three. At a hundredth, zero point nine nine nine nine eight."
+],
+[
+"a12",
+"It looks like one. But a table has fooled us before. It only knows the places we tried. So we want two walls, that hold for every step between."
+],
+[
+"a13",
+"We have a picture for that. A triangle, inside a slice, inside a bigger triangle."
+],
+[
+"a14",
+"All three have a base of one. Double their areas, and you have the sine of h, then h, then the tangent of h. Each is bigger than the one before."
+],
+[
+"a15",
+"Look at the middle one. The slice is half of h, only because h is the arc itself. That's where radians come in. In degrees, this wall would stand somewhere else."
+],
+[
+"a16",
+"Now compare each one with the sine of h. The sine over itself is one. In the middle stands h, over the sine. And the tangent over the sine is one, over the cosine."
+],
+[
+"a17",
+"We want the middle one the other way up. So turn all three over. They are all above zero. And one, shared by more, gives less. So the order turns too."
+],
+[
+"a18",
+"The cosine of h is less than the sine over h. And that is less than one. There are our two walls."
+],
+[
+"a19",
+"Now close h. The upper wall stays at one. The lower wall climbs. Zero point eight seven eight. Zero point nine nine five. Zero point nine nine nine nine five."
+],
+[
+"a20",
+"Between them, there's no room left for anything but one."
+],
+[
+"a21",
+"One small loan. That the cosine heads for one, we've only read off its curve so far. We'll pay that back soon."
+],
+[
+"a22",
+"And a step downwards? Then the height is below zero, and so is h. Minus over minus. The fraction is the same as before. So both sides agree."
+],
+[
+"a23",
+"You may say, we could see that arc and height look alike. True. But that's a guess about the steps we looked at. The two triangles hold for every step up to a quarter turn."
+],
+[
+"a24",
+"And the reason under it? Beside the axle, the rim stands upright. So at first, nearly all of the way is climb."
+],
+[
+"b01",
+"Nearly all. But a rim bends. So while the mark climbs, it also leans back a little, towards the axle."
+],
+[
+"b02",
+"How long is that sliver? The whole spoke is one. The foot of the height stands at the cosine of h. So one, minus the cosine, is left."
+],
+[
+"b03",
+"Before we ask for slopes at other places, we must know what this bend costs. Is the sliver a fixed share of the step?"
+],
+[
+"b04",
+"For a step of a tenth, it's about zero point zero zero five. A twentieth of the step. For a hundredth, it's a two-hundredth of the step. So even its share is dying."
+],
+[
+"b05",
+"That's a table again. So we look for a reason. Write the share down. One minus the cosine, over h. Nothing cancels yet."
+],
+[
+"b06",
+"Multiply top and bottom by one plus the cosine. It isn't zero here, so nothing changes. On top, we get one, minus the cosine squared. The difference of two squares."
+],
+[
+"b07",
+"And that is the sine squared. The two squares on the wheel always make one."
+],
+[
+"b08",
+"Now deal it out. One sine goes with the h. The other goes with one plus the cosine."
+],
+[
+"b09",
+"The first fraction heads for one. The second has a top that heads for zero, and a bottom that heads for two. One, times zero over two. The share dies out completely."
+],
+[
+"b10",
+"How fast does it die? Share it by h once more. Then there's an h under each sine. One times one, over two."
+],
+[
+"b11",
+"One half. Test it with a step of a tenth. It's zero point four nine nine six. So the sliver is about half of h squared."
+],
+[
+"b12",
+"The first bit of the way is all climb. The lean only comes from the bend, and the bend itself needs some way to show. That's why h comes in twice."
+],
+[
+"b13",
+"And why care about the half, if the sliver dies? Because it says how round the wheel is at that place. It'll be back, when we ask how strongly a curve bends."
+],
+[
+"b14",
+"And here's our loan, paid back. The cosine isn't below zero here, so one plus the cosine is at least one. So the sliver is at most the sine squared, and that's less than h squared. When h closes, the cosine has to go to one."
+],
+[
+"c01",
+"At the start, the slope is one. But the wheel goes on turning. We want the slope at every place."
+],
+[
+"c02",
+"So the mark now stands at any angle, x. Its height is the sine of x. Below the wave, we lay an empty sheet, to collect the slopes."
+],
+[
+"c03",
+"First, a guess. High up means fast. So the slope would be the sine again."
+],
+[
+"c04",
+"Go to the top and look. The height is one, as great as it gets. And the wave lies level. Slope zero. At the start it's the other way round. Height zero, slope one. How high you are isn't how fast you rise."
+],
+[
+"c05",
+"Now roll the tangent along the wave. One, at the start. One half, at a third of pi. Zero, at the top. Minus one, at pi. Zero again, at the bottom."
+],
+[
+"c06",
+"The dots close up into a curve. And we know it. It looks like the cosine. But why should the slope of one wave be the other?"
+],
+[
+"c07",
+"Ask the wheel. We take the slice from before, and turn it on, to where the mark stands."
+],
+[
+"c08",
+"The step has two parts. The sine of h, square to the spoke. And the sliver, back along the spoke, towards the axle."
+],
+[
+"c09",
+"Make h smaller, and move in, so that the step always looks as long as before. The sliver dies. And what's left stands square on the spoke."
+],
+[
+"c10",
+"Now ask that little step two things. How far up does it go? And how far across? That makes a tiny triangle."
+],
+[
+"c11",
+"Under the spoke lies a big one. Its long side is one, its ground is the cosine of x, its height is the sine of x."
+],
+[
+"c12",
+"The step stands square on the spoke. So take the big triangle, turn it by a quarter, and it has the shape of the tiny one. What went across now goes up."
+],
+[
+"c13",
+"Its long side is h, not one. So everything in it is shrunk by h. The upright side is the cosine of x, times h."
+],
+[
+"c14",
+"Share the climb by the step. In the end, the slope is the cosine of x."
+],
+[
+"c15",
+"So at the top, almost the whole of a small step goes sideways. That's why you seem to hang there."
+],
+[
+"c16",
+"But wait. The arc isn't straight, and we treated it as straight. Did the picture cheat? Let the formula check it."
+],
+[
+"c17",
+"Turn on by h, and take away the old height. The sine of x plus h opens into two pieces. Sine x, cosine h, plus cosine x, sine h."
+],
+[
+"c18",
+"Two terms carry the sine of x. Put them together. What's left is the cosine of x, times the sine of h, minus the sine of x, times the sliver."
+],
+[
+"c19",
+"Those are the two parts of the step. One lifts the mark. The other takes a little back."
+],
+[
+"c20",
+"Now share by h. The sine over h heads for one. The sliver over h heads for zero. And x holds still all the while."
+],
+[
+"c21",
+"Exactly the cosine of x is left. The slope of the sine is the cosine."
+],
+[
+"c22",
+"So the picture didn't cheat. Its error is the sliver. And that dies so fast that even shared by h, nothing is left of it."
+],
+[
+"c23",
+"Test it at a third of pi. The slope should be one half. With a step of a tenth, we get about zero point four five six. With a hundredth, zero point four nine six."
+],
+[
+"c24",
+"Read it with care. The height grows at the rate cosine x. That's how far the mark stands across. It isn't how fast it moves across."
+],
+[
+"d01",
+"We used one side of the tiny triangle, and left the other one lying. It says what happens across."
+],
+[
+"d02",
+"Shine a light from above. The mark throws a shadow on the floor. How far across the shadow stands, that's the cosine of x."
+],
+[
+"d03",
+"The mark climbs, and its shadow moves back. The level side of the tiny triangle is the big one's height, shrunk by h. The sine of x, times h. But it points back. So the slope is minus the sine of x."
+],
+[
+"d04",
+"Then does the shadow always move back? Follow it. Over the top, to the far left. And now, below the axle?"
+],
+[
+"d05",
+"It comes to the right, all the way. Down there, the sine is below zero. So minus the sine is above zero. The minus doesn't say that the slope is negative. It turns the sine's sign over."
+],
+[
+"d06",
+"The formula agrees. The cosine is the sine, a quarter turn ahead. Take the chain rule. The inside grows by one for each step of one, so its slope is one."
+],
+[
+"d07",
+"The outer slope is the cosine, taken a quarter turn ahead. And a quarter turn ahead, what's across is minus the old height. Minus the sine of x."
+],
+[
+"d08",
+"Now go on, slope after slope. The sine. Its slope, the cosine. Its slope, minus the sine. Its slope, minus the cosine."
+],
+[
+"d09",
+"And the slope of that is the sine again. We're back after four."
+],
+[
+"d10",
+"Look at the sheets. With each slope, the wave slides a quarter turn to the left. On the wheel, across becomes up, and up becomes back. Four quarters make a full turn."
+],
+[
+"d11",
+"One thing stands out. Two slopes on, the sine has become minus itself. The further out it is, the more strongly it's bent back. Things that swing obey such a law. We'll meet them later."
+],
+[
+"e01",
+"Now the other answer, the one in degrees. We said it was honest. So where does that odd little number come from?"
+],
+[
+"e02",
+"Draw the wave over degrees. One unit across for each degree, and the same unit up. Now it's three hundred and sixty long, and only one high. Almost a flat line."
+],
+[
+"e03",
+"So at the start, it climbs only zero point zero one seven four five for each degree. Now squeeze the line. About fifty-seven degrees slide into one unit, one spoke of rim. And the tangent stands up, to a slope of one."
+],
+[
+"e04",
+"It was one curve all along, with two units across. Both calculators were right. One tells the climb for each degree. The other, for each radian."
+],
+[
+"e05",
+"We can see it as a chain. Degrees go into a first box. Times pi, over a hundred and eighty. Out come radians, and they go into the sine. So the chain rule brings that number out in front."
+],
+[
+"e06",
+"And it comes back with every further slope. A second time, a third time. In radians, the first box is times one. That's the reward for giving up our tidy degrees."
+],
+[
+"e07",
+"Is calculus in degrees wrong, then? No. It only drags that number along. What's wrong is to use the short rule, and put degrees in."
+],
+[
+"e08",
+"Any number inside costs something. Take the sine of three x. The wave runs through three times as fast. So everywhere, it's three times as steep. Three, times the cosine of three x."
+],
+[
+"e09",
+"Now for any wave. A, times the sine of, omega x plus c. A is how tall it is. c only shifts it. And omega is the number inside, how much the inside grows for each step of one."
+],
+[
+"e10",
+"The A stays in front. The inside brings out omega. The c grows by nothing. So the slope is A omega, times the cosine of the same inside."
+],
+[
+"e11",
+"We have such a wave. The wheel at the fair. Twelve, plus ten times the sine of, pi over twenty, times t minus ten. Its slope is half of pi, times the cosine of the same inside."
+],
+[
+"e12",
+"So past the axle, it lifts you about one point five seven metres a second. At the top, the cosine is zero. For an instant, nothing."
+],
+[
+"e13",
+"Now back to a puzzle that we solved with a wheel. A ball leaves at twenty-five metres a second. At which angle does it fly furthest? This time, slopes shall find it."
+],
+[
+"e14",
+"It lands at sixty-two and a half, times the sine of two theta. That's in metres, on level ground, and without air. Theta goes from level to upright. Draw the landing distance over the angle."
+],
+[
+"e15",
+"The two comes out in front. So the slope is a hundred and twenty-five, times the cosine of two theta. That's in metres for each radian."
+],
+[
+"e16",
+"Our old throw went off at fifty-three point one three degrees. There, the slope is minus thirty-five. For each degree, that's about minus zero point six one. So one degree steeper, and we lose a bit over sixty centimetres."
+],
+[
+"e17",
+"At thirty degrees, the tangent tilts up. A nudge steeper, and the ball lands further out."
+],
+[
+"e18",
+"Can an angle with an upward slope be the best? The slope is where the lines to near neighbours head. If they head for something above zero, the nearest ones climb, too. So a small step on lands further. It wasn't the best."
+],
+[
+"e19",
+"With a downward slope, take the small step back instead. That lands further. So this angle isn't the best either."
+],
+[
+"e20",
+"At the two ends, level and upright, the ball comes down where it started. So every angle falls out, but one. Where the slope is zero. That's forty-five degrees."
+],
+[
+"e21",
+"And who says there is a best one at all? Here, the sine does. It's never above one, and at forty-five degrees it gets there. For other rules, that's a question of its own. We'll take it up later."
+],
+[
+"e22",
+"This is worth knowing when you aim. At fifty-three degrees, a slip of one degree costs you more than sixty centimetres. At forty-five, about four. Where the slope is zero, small slips hardly count."
+],
+[
+"f01",
+"Sine and cosine are done. Four more are made from them. The tangent, the cotangent, the secant and the cosecant. All four are fractions, and for those we have a rule."
+],
+[
+"f02",
+"Watch out for the word. The tangent of an angle is a number, height over ground. The tangent to a curve is a line. Here, we mean the number."
+],
+[
+"f03",
+"And we can see that number. Draw the spoke on as a long line, until it hits a wall, one away from the axle. The height of the spot on the wall is the tangent of x."
+],
+[
+"f04",
+"How fast does the spot climb? A tempting way is the slope of the top, over the slope of the bottom. At a quarter of pi, that gives minus one. But the spot is climbing. So that's out."
+],
+[
+"f05",
+"Then the rule for fractions. The slope of the top, times the bottom. Minus the top, times the slope of the bottom. All over the bottom squared. That's cosine squared, plus sine squared, over cosine squared."
+],
+[
+"f06",
+"The top is one, always. So the slope of the tangent is one, over the cosine squared."
+],
+[
+"f07",
+"Cosine squared means, take the cosine, then square it. Don't square the x first. And you may see the same slope written as the secant squared. Or as one, plus the tangent squared."
+],
+[
+"f08",
+"But why a square? Let the line turn on by a small h, and look at the wall."
+],
+[
+"f09",
+"The old line, up to the wall, is one over cosine x long. From its end, drop square onto the new line. That's the sine of h, but on a line that's longer than one. So it's the sine of h, over the cosine of x."
+],
+[
+"f10",
+"This drop, and the bit of wall, meet at a slant. The wall is square to the ground. The drop is square to the new line. So the angle between them is the new line's own angle, x plus h."
+],
+[
+"f11",
+"In this small triangle, the bit of wall is the long side. So it's the drop, over the cosine of x plus h. Now share by h, and close it."
+],
+[
+"f12",
+"One over the cosine, because the line is longer. And once more, because it hits the wall at a slant. That's the square."
+],
+[
+"f13",
+"On the level line, the spot climbs at a rate of one. At a quarter of pi, two. At a third of pi, four. And near a quarter turn, it passes any number you name."
+],
+[
+"f14",
+"So can the tangent ever climb gently? Its slope is one, plus a square. A square is never below zero. So it's never gentler than at the start."
+],
+[
+"f15",
+"Now the line itself, from the axle to the wall. One over the cosine. The secant of x. Lay it down as a bar, and turn. At first it hardly grows. Then it races."
+],
+[
+"f16",
+"The rule for one over something. Minus the slope of the bottom, over the bottom squared. The bottom's slope is minus the sine. So it's sine x, over cosine squared. The secant, times the tangent."
+],
+[
+"f17",
+"Past the quarter turn, the line points away from the wall. Only backwards, through the axle, does it hit it. We count that as minus. The cosine is below zero there, and so is the secant."
+],
+[
+"f18",
+"The cotangent goes the same way. On top, minus sine squared, minus cosine squared. That's minus one. So its slope is minus one, over the sine squared."
+],
+[
+"f19",
+"And one over the sine. Minus the cosine, over the sine squared. That's minus the cosecant, times the cotangent."
+],
+[
+"f20",
+"Must I learn six slopes? No. Two, and the rule for fractions. But why do the three that begin with co all have a minus?"
+],
+[
+"f21",
+"Because each is its partner, at a quarter turn minus x. When x grows, that inside shrinks. Its slope is minus one, and the chain rule brings it out."
+],
+[
+"f22",
+"In a picture, it's a mirror. Fold the graph of the tangent over, at a quarter of pi, and it's the cotangent. The one climbs wherever it has a slope. So the other falls."
+],
+[
+"f23",
+"And where is there no slope? Where the bottom is zero. For tangent and secant, at a quarter turn. For cotangent and cosecant, at zero. And from there, at every half turn."
+],
+[
+"g01",
+"So far, the angle was in charge, and the height followed. Now turn it round. A level line sets the height, and the mark has to follow."
+],
+[
+"g02",
+"The height goes in, so now the height is called x. Out comes the angle, theta. That's the arcsine of x. Between a quarter turn down, and a quarter turn up."
+],
+[
+"g03",
+"Raise the line by even bits. From zero to a tenth, the mark walks zero point one along the rim. From nine tenths to one, it has to walk about zero point four five."
+],
+[
+"g04",
+"Near the top, the rim runs almost level. So it takes a long way, to win a little height."
+],
+[
+"g05",
+"How much angle for each bit of height? Running a machine backwards turns its slope over, at the matching point. The way there had the slope cosine theta. So the way back has one, over the cosine of theta."
+],
+[
+"g06",
+"That only works if the way back never jumps. It doesn't. Two close heights catch the angle between them. And the cosine of theta must not be zero."
+],
+[
+"g07",
+"Try the height zero point six. Then the ground is zero point eight. So the mark climbs zero point eight for each step. Turn it over. One point two five of angle, for each bit of height."
+],
+[
+"g08",
+"Now for any height. We don't know theta. We know x. The long side is one, the height is x. So the ground is the square root of, one minus x squared."
+],
+[
+"g09",
+"A root could be plus or minus. But on the right half of the wheel, the ground is never below zero. So it's plus."
+],
+[
+"g10",
+"So the slope of the arcsine is one, over the square root of, one minus x squared."
+],
+[
+"g11",
+"The matching point matters. One over the slope of the sine, at zero point six itself, would be about one point two one. That's the wrong place. Zero point six is the height here, not the angle."
+],
+[
+"g12",
+"And when the line reaches the top? The ground shrinks to zero, and the slope passes any number. The curve ends upright. So at one, and at minus one, there's no slope."
+],
+[
+"g13",
+"Now the arccosine. From the spoke, on to upright, a turn is left over. A quarter turn, minus theta. How far would that turn reach across? As far as we now stand up. That's x."
+],
+[
+"g14",
+"So the leftover is the arccosine of x. The two make up a quarter turn, always. What the one wins, the other loses. The same slope, with a minus."
+],
+[
+"g15",
+"Below the axle, too? Yes. There, the arcsine is negative. And the arccosine is more than a quarter turn, by the same amount."
+],
+[
+"h01",
+"The arcsine drags a root along, and it stops at one. But the tangent takes every height. So let's run the wall backwards."
+],
+[
+"h02",
+"A lamp stands one away from the wall. Its spot is at the height x. The lamp's angle is the arctangent of x. Now the spot climbs evenly. Does the lamp turn evenly?"
+],
+[
+"h03",
+"From zero to one, it turns by about zero point seven eight five. That's forty-five degrees. The next step up, only zero point three two two. The next, zero point one four two."
+],
+[
+"h04",
+"The way there had the slope one, plus the tangent squared. And the tangent is x. Again, the way back never jumps. So turn it over. The slope of the arctangent is one, over one plus x squared."
+],
+[
+"h05",
+"At height zero, that's one. At one, it's one half. At three, a tenth. No root this time. And no height is forbidden."
+],
+[
+"h06",
+"Where did the root go? The long side here is the root of, one plus x squared. But we saw why the wall brings in a square. So the long side comes in squared, and its root is gone."
+],
+[
+"h07",
+"And the spot climbs for ever. So does the lamp turn for ever? It turns on, but less and less. It never reaches upright, for then its ray would miss the wall."
+],
+[
+"h08",
+"And yet it passes every angle below that. For each of those rays hits the wall somewhere, and the spot will climb past that place. So the angle settles on a quarter turn."
+],
+[
+"h09",
+"The arccotangent is the leftover again. For the cotangent of an angle is the tangent of its leftover. What the lamp wins, the leftover loses. So it has the same slope, with a minus."
+],
+[
+"h10",
+"Two are left. The arcsecant asks for the angle whose secant is x. The secant was the length of the line. So now, we pull on the line."
+],
+[
+"h11",
+"Many angles have the same secant. So we have to choose. We take the angles from zero to half a turn. Without the quarter turn, for there the cosine is zero."
+],
+[
+"h12",
+"If x is above one, the line is x long. If x is below minus one, it's the one drawn backwards. Its length is the size of x, without the sign. Between them, no line reaches the wall."
+],
+[
+"h13",
+"Pull from one to one point one, and the lamp turns by about zero point four three. Pull from three to three point one. About zero point zero one."
+],
+[
+"h14",
+"The way there had the slope secant, times tangent. The secant is x. The ground is one. So the height, the size of the tangent, is the square root of, x squared minus one."
+],
+[
+"h15",
+"And the signs? Before the quarter turn, both are above zero. After it, both are below. So their product is always above zero. It's the size of x, times that root."
+],
+[
+"h16",
+"Turn it over. One, over the size of x, times the square root of, x squared minus one. For every x above one, or below minus one."
+],
+[
+"h17",
+"Test it at two. It gives about zero point two eight nine. At minus two, the angle is a hundred and twenty degrees. The secant is minus two, the tangent about minus one point seven three. Zero point two eight nine again."
+],
+[
+"h18",
+"Some books leave out the bars around the x. They choose other angles for the negative side. With ours, the curve climbs on both pieces."
+],
+[
+"h19",
+"And the arccosecant is the leftover, once more. For the cosecant of an angle is the secant of its leftover. So it has the same slope, with a minus."
+],
+[
+"h20",
+"So all of these come about in one way. Turn the old slope over. Then let a triangle rewrite it, in the one thing we know, x."
+],
+[
+"h21",
+"And under them all lies one small step on a wheel. Part of it goes up, and part of it goes across."
+],
+[
+"h22",
+"Lines, powers, roots, waves. All of them have a slope now. One kind of curve is still missing. The kind that doesn't add, but multiplies."
+],
+[
+"h23",
+"Take a sheet of paper, a tenth of a millimetre thick. Double it. And again. And again. After forty-two times, where does it reach?"
+]
+]

@@ -1,0 +1,814 @@
+[
+[
+"a01",
+"A car is on the road. Its speed needle works. But the counter for the kilometres has stopped."
+],
+[
+"a02",
+"And the needle never stands still. Can we still say, exactly, how far we came?"
+],
+[
+"a03",
+"From one start and one slope, we could say where a curve is a little later. Now we get the slope at every moment, and nothing else. For something that moves, the slope is the speed."
+],
+[
+"a04",
+"So far, we took places, and got speeds out of them. Now we turn the question round. Speeds go in, and a place should come out."
+],
+[
+"a05",
+"Start small. A cart on a straight track. It only rolls forwards. And its needle stands still, at three metres a second."
+],
+[
+"a06",
+"Below it, an empty graph. Time goes across, in seconds. Speed goes up, in metres a second. A steady three is a level line."
+],
+[
+"a07",
+"One second passes, and the cart has rolled three metres. Under the line, that's a block, one second wide and three high. The next second brings the same again, because the speed is the same."
+],
+[
+"a08",
+"After four seconds, there are four blocks. Together, a rectangle, four wide and three high. Twelve squares. And the cart stands at twelve metres."
+],
+[
+"a09",
+"But how can an area be a distance? Take out one square, and read its sides. It's one second wide. And it's one metre a second high."
+],
+[
+"a10",
+"One second, times one metre for each second. The seconds cancel, and one metre is left. So this isn't a square metre. It's worth one metre of the way. Only the counting is the same as with an area."
+],
+[
+"a11",
+"So we fill the squares with grains. Each grain is one small piece of the way."
+],
+[
+"a12",
+"Now a trip with three speeds. One second at two metres a second. Then two seconds at five. Then one second at three. The needle jumps at once, and a jump that takes no time adds no distance."
+],
+[
+"a13",
+"Try one rectangle for all four seconds. With the first speed, it's eight metres. With the last, twelve. With the highest, twenty. Three answers, for one trip."
+],
+[
+"a14",
+"Then the fair middle. Two, five and three, divided by three, is about three point three three. Times four seconds, that's about thirteen point three metres."
+],
+[
+"a15",
+"But look at the times. The five lasted two seconds. The others lasted only one. This average counts all three the same. It forgot how long each speed lasted."
+],
+[
+"a16",
+"So each piece gets its own rectangle. Two times one is two. Five times two is ten. Three times one is three. The cart rolls them one after the other. Fifteen metres."
+],
+[
+"a17",
+"That's our start. While the speed is steady, the way is a rectangle, speed times time. And a trip is its pieces, laid end to end."
+],
+[
+"b01",
+"But a real needle doesn't wait for us. Cut out a short piece of time, and the top is slanted. Cut a shorter one. Still slanted. No rectangle fits, however short the piece."
+],
+[
+"b02",
+"So let's practise on something we know. Our thrown ball. It climbs, slower and slower. After t seconds, at twenty, minus ten t, metres a second."
+],
+[
+"b03",
+"It flies across, too. We leave that out, and follow only its shadow on an upright ruler. And for now, we stop at the top, after two seconds."
+],
+[
+"b04",
+"Now act as if nobody had seen the heights. We only have the speeds. The true height lies on this card, face down."
+],
+[
+"b05",
+"Try one rectangle, with the speed at the start. A second shadow climbs with twenty metres a second, all the time. After two seconds, it's at forty metres. That's too far, because the real one gets slower."
+],
+[
+"b06",
+"Now take the speed at the end. Zero. That shadow lies on the ground. Far too little. But look at what we've got. Two numbers, and the truth is surely between them."
+],
+[
+"b07",
+"Cut the time into four pieces, of half a second. In each piece, one shadow takes the fastest speed there. Twenty, fifteen, ten, five. The other takes the slowest. Fifteen, ten, five, zero."
+],
+[
+"b08",
+"The fast one ends at twenty-five metres. The slow one, at fifteen. And the real shadow never leaves the space between them."
+],
+[
+"b09",
+"Turn the card over. Twenty metres. It lies between the walls. And down here, a small tally begins. It counts the strips we had to work out by hand. Eight, so far."
+],
+[
+"b10",
+"Why is it surely between them? Take one strip. The way, divided by the time, is an average speed."
+],
+[
+"b11",
+"The ride has no jolts, so at some moment inside, the needle showed exactly that speed. The tangent that runs like the line through both ends told us so."
+],
+[
+"b12",
+"So the average is one of the speeds in this strip. It can't be below the slowest, or above the fastest. That traps the way in this strip. And when every piece is trapped, the whole way is, too."
+],
+[
+"b13",
+"Now a ride where nobody knows the answer. A cart, for three seconds. After t seconds, its speed is t squared, metres a second. We made that up, to get a bend."
+],
+[
+"b14",
+"This curve climbs. So the slowest speed stands at the left edge of each strip, and the fastest at the right. Three strips, one second each. The low ones give zero, plus one, plus four. Five metres. The tall ones, one, plus four, plus nine. Fourteen."
+],
+[
+"b15",
+"Here's one strip alone. The curve cuts through its top. A low box fits inside. A tall box fits round it."
+],
+[
+"b16",
+"Somewhere from five to fourteen. Is that any use? As a number, hardly. But it's certain. We have two walls. And walls can be moved."
+],
+[
+"c01",
+"Thinner strips follow the curve more closely. But here's a worry. Every strip has an error of its own. Three strips, three errors. Thirty strips, thirty errors. Don't they pile up?"
+],
+[
+"c02",
+"Good question. So let them pile up, and look. Back to three strips, all equally wide. Dim the low boxes. What we don't know lies between the low top and the tall top."
+],
+[
+"c03",
+"Call that a doubt box. Somewhere in there runs the curve. The first is one high. The second, three. The third, five."
+],
+[
+"c04",
+"Now slide them sideways, into one column. They fit on each other exactly. Why? The curve only climbs. So each box begins at the height where the last one ended."
+],
+[
+"c05",
+"So the column is as high as the whole climb of the curve. Nine. And it's one second wide. That's nine metres of doubt. Fourteen, minus five."
+],
+[
+"c06",
+"Now thirty strips. Thirty small boxes slide over. Is the column higher? No. It starts at zero and ends at nine, as before. But it's only a tenth as wide. Zero point nine metres."
+],
+[
+"c07",
+"So yes, there are more errors. But each one shrinks twice. It gets narrower, and it gets lower as well. Stacked up, they never pass the climb, times the width."
+],
+[
+"c08",
+"The walls have moved, too. They stand at eight point five five five, and at nine point four five five."
+],
+[
+"c09",
+"Now three hundred strips. Before the column comes, guess. How high is it? And how wide?"
+],
+[
+"c10",
+"The same height. A hundredth of the first width. So the doubt is zero point zero nine metres. The column is as thin as a line. But go closer, and we can still measure it."
+],
+[
+"c11",
+"The walls are at about eight point nine five five, and about nine point zero four five."
+],
+[
+"c12",
+"So name any doubt you like, however small. A fixed height, times a width that goes to zero, goes to zero. From some number of strips on, we're below your doubt, and we stay there."
+],
+[
+"c13",
+"But look at the tally. Six strips. Sixty. Six hundred. To be sure to one centimetre, we'd need two thousand seven hundred, for each wall. Nobody wants to do that. And we still don't know which number the walls close in on."
+],
+[
+"d01",
+"Back to the ball, with a hundred strips. Each lasts zero point zero two seconds. Say we need strip number fifty. Do we have to walk past forty-nine others, to find its height?"
+],
+[
+"d02",
+"Let's draw it in a new way. Across, the number of the strip. Up, its height at the left edge. Twenty. Then nineteen point eight. Then nineteen point six. In each strip, the speed drops by zero point two."
+],
+[
+"d03",
+"Only dots, and nothing between them. There's no strip number one and a half."
+],
+[
+"d04",
+"So strip fifty. That's fifty hops down, so ten down. The height is ten. Is it? Count on the first three. To reach the third dot, we hop once, twice. Only two hops. The first dot needs none."
+],
+[
+"d05",
+"So number fifty takes forty-nine hops. Twenty, minus forty-nine times zero point two. That's ten point two."
+],
+[
+"d06",
+"Give the dots names. a, with a small one. a, with a small two. And a, with a small n, for any place we pick. The small number isn't multiplied. It only says the place in the list."
+],
+[
+"d07",
+"A list like this, with a first, a second, a third, and so on, is called a sequence. It's a function like any other. Only, counting numbers are all it takes."
+],
+[
+"d08",
+"Another one. Three, seven, eleven, and four more each time. What stands at place fifty? Three, plus forty-nine hops of four. A hundred and ninety-nine."
+],
+[
+"d09",
+"But careful. Do three numbers fix the rest? One, two, four. If we double, eight comes next. If we add one, then two, then three, it's seven. Both fit. So the rule has to be given."
+],
+[
+"d10",
+"Now the tops of a bouncing ball. Twenty metres. Twelve point eight. Eight point one nine two. The hops down aren't equal. But divide, and each top is zero point six four, times the last one."
+],
+[
+"d11",
+"We used to count bounces, from zero. A list counts places, from one. So the first top has no bounce behind it. The second has one. The third has two. Place n is twenty, times zero point six four, to the n minus one."
+],
+[
+"d12",
+"Three, six, twelve is the same kind. Three, times two to the n minus one. So here are two kinds of list with an easy rule. A constant step. Or a constant factor."
+],
+[
+"d13",
+"Now we want to add. Twenty, plus nineteen point eight, and so on, down to zero point two. But \"and so on\" hides something. We want a sign that hides nothing."
+],
+[
+"d14",
+"So build a small machine. A counter, called i, runs one, two, three, four. At each tick, it drops i squared blocks. One. Four. Nine. Sixteen. They pile up to thirty."
+],
+[
+"d15",
+"Fold the machine up, into one sign. A sigma. It says, add up. Below it, where i starts. Above it, where i stops. Behind it, what falls at each tick. Add up, for i from one to four, i squared. Thirty."
+],
+[
+"d16",
+"And where is i in the thirty? It's gone. It only counted inside. Call it k, and the same blocks fall."
+],
+[
+"d17",
+"What may we do with such a pile? Double every block, and the pile doubles. Sixty. So a two that sits in every part, may step out in front."
+],
+[
+"d18",
+"Or drop i squared and i together. Then sort them. Thirty here, ten there. Still forty. In a sum, the order doesn't matter."
+],
+[
+"d19",
+"But products don't sort. One times one, plus two times two, is five. One plus two, times one plus two, is nine. Four too many. Those are the mixed products, one times two, and two times one. The first pile never had them."
+],
+[
+"d20",
+"So here's our hundred strips, on one line. The height of strip i, times its width, added up, for i from one to a hundred. Nothing is hidden."
+],
+[
+"e01",
+"Sigma says what to add. It doesn't add it for us. And a hundred strips aren't enough. We want every number of strips at once. So, n strips, with n left open."
+],
+[
+"e02",
+"Then we need the plainest row of all. One, plus two, plus three, up to a hundred. Add them one by one? One, three, six, ten. No. Stop the tally."
+],
+[
+"e03",
+"Take a small one. One, two, three, four, as stairs. Make a copy, turn it over, and set it on top. The shortest column meets the longest. One and four. Two and three. Each pair makes five."
+],
+[
+"e04",
+"That's a full rectangle. Four wide, five high. Twenty. And the stairs are half of it. Ten."
+],
+[
+"e05",
+"And with five steps? Isn't there one in the middle, without a partner? No. Each column gets its partner from the copy. The middle one, too. Five times six, and half of it. Fifteen."
+],
+[
+"e06",
+"So for a hundred, it's half of a hundred times a hundred and one. Five thousand and fifty. And we added nothing."
+],
+[
+"e07",
+"In letters. n columns, each n plus one high. Half of that. So one plus two, up to n, is n, times n plus one, over two."
+],
+[
+"e08",
+"Now the ball. Two seconds, n strips, so each is two over n wide. In each strip, the speed drops by ten times that. Twenty over n."
+],
+[
+"e09",
+"We take the low boxes. Up to the right edge of strip i, there are i such drops. So its height is twenty, minus twenty i over n."
+],
+[
+"e10",
+"Height times width, and sort into two piles. The first is twenty high everywhere. n strips of it make the full rectangle. Forty metres."
+],
+[
+"e11",
+"From that, we take the second pile. In strip i, that's twenty i over n, times two over n. Or forty over n squared, times i."
+],
+[
+"e12",
+"The forty over n squared is the same in every strip. So it steps out in front, and one plus two, up to n, stays inside."
+],
+[
+"e13",
+"Those are our stairs. n, times n plus one, over two. Forty over two is twenty. One n cancels. What's left is twenty, times n plus one, over n. And that's twenty, plus twenty over n."
+],
+[
+"e14",
+"Forty, minus all that. The low wall is twenty, minus twenty over n. For every n."
+],
+[
+"e15",
+"Test it. Four strips give fifteen, as before. Ten give eighteen. A hundred, nineteen point eight."
+],
+[
+"e16",
+"And the tall wall? That's the doubt column more. It's twenty high, and two over n wide. So we add forty over n, and get twenty, plus twenty over n. Twenty-five, twenty-two, twenty point two."
+],
+[
+"e17",
+"Now let n grow. Twenty over n fades away. Both walls run in, on twenty."
+],
+[
+"e18",
+"And look at the region under this line. It's a triangle. Two wide, twenty high. Half of forty. Twenty. And the card says twenty. Three ways, one number."
+],
+[
+"e19",
+"Why so much work, for a triangle? Because here, we can check it. We want a tool we can trust, before we take it where no triangle helps."
+],
+[
+"f01",
+"For the cart, the heights are squares. So we need one, plus four, plus nine, up to n squared. Turn a copy over again. One and nine make ten. But four and four make eight. No rectangle."
+],
+[
+"f02",
+"We need another way to add a long row. Here are four heights from a hike, in hundreds of metres. Two. Five. Four. Nine. And now the heights get lost. Only the changes are left. Up three. Down one. Up five."
+],
+[
+"f03",
+"Lay the arrows end to end. They run from two, to nine. So all together, they make seven. We never needed the heights between."
+],
+[
+"f04",
+"Why? Write each change as later minus earlier. Five minus two. Four minus five. Nine minus four. The five comes once with plus, and once with minus. It goes out. So does the four. Each height in the middle ends one step, and starts the next."
+],
+[
+"f05",
+"So all the changes add up to the last, minus the first. The ups and downs on the way are lost in it. Only the net change is left."
+],
+[
+"f06",
+"Use it. One half, plus one sixth, plus one twelfth. Each is one, over k times k plus one. And each is a change in disguise. One over k, minus one over k plus one."
+],
+[
+"f07",
+"Take one half minus one third. In sixths, that's three minus two. One sixth."
+],
+[
+"f08",
+"It works for every k. On the shared bottom, the top is k plus one, minus k. That's always one."
+],
+[
+"f09",
+"So the row slides together, like a telescope. All that's left is one, minus one fourth. Three quarters. Go on until k is ninety-nine, and it's one, minus one hundredth. Such a sum is called telescoping."
+],
+[
+"f10",
+"That's what we want for the squares. So, what changes by squares? A cube. When its edge grows from k to k plus one, it puts on a shell."
+],
+[
+"f11",
+"We know its parts. Three slabs, each k squared. Three rods, each k long. And one corner. In every shell, there are three of our squares."
+],
+[
+"f12",
+"For one, two and three, the shells hold seven, nineteen, and thirty-seven blocks. Pack them round the first block, and we get a cube of edge four. Sixty-four. Take off that first block. Sixty-three. The last, minus the first."
+],
+[
+"f13",
+"Now sort those sixty-three. The corners are three. The rods are three times one plus two plus three. Eighteen. That's the stairs."
+],
+[
+"f14",
+"Take both away. Forty-two are left, all slabs. Each square is there three times. So a third of it. Fourteen. And one, plus four, plus nine, is fourteen."
+],
+[
+"f15",
+"The same with n. The shells take us from the first block, to the cube of n plus one. So together, they're n plus one cubed, minus one."
+],
+[
+"f16",
+"Off come n corners. Off come the rods, three times the stairs. What's left is three times the sum we want."
+],
+[
+"f17",
+"Tidy it up. Minus one, and minus n, that's minus one whole n plus one. So now every part has the factor n plus one. We pull it out in front."
+],
+[
+"f18",
+"Inside, we have n plus one, squared, minus one. That's n squared, plus two n. From the rods, one and a half n has to come off. n squared, plus one half n, is left. Or, n, times two n plus one, over two."
+],
+[
+"f19",
+"That was three times our sum. So we need a third. One squared, plus two squared, up to n squared, is n, times n plus one, times two n plus one, over six."
+],
+[
+"f20",
+"Try it with three. Three, times four, times seven, is eighty-four. Over six, fourteen. With a hundred, it's three hundred and thirty-eight thousand, three hundred and fifty. The tally had a hundred squares ready. It can put them down."
+],
+[
+"g01",
+"With three hundred strips, the cart was between eight point nine five five, and nine point zero four six. It looks like nine. But is it nearly nine? Or nine?"
+],
+[
+"g02",
+"So take n strips. Three seconds in n parts, each three over n wide. Pull out strip number i. Its right edge is i widths from the start, at three i over n. There, the curve is that number, squared. So high is the tall box."
+],
+[
+"g03",
+"Height, times width. There are three threes on top, so twenty-seven. Below, n stands three times, so n cubed. The box holds twenty-seven over n cubed, times i squared."
+],
+[
+"g04",
+"Add them all up. The twenty-seven over n cubed is the same in every strip. It steps out in front. And inside stays i squared. The row we can add."
+],
+[
+"g05",
+"So put the formula in. Twenty-seven over six is four and a half. And now there are three factors above, and n times n times n below."
+],
+[
+"g06",
+"Give each factor one. n over n is one. n plus one, over n, is one, plus one over n. And two n plus one, over n, is two, plus one over n."
+],
+[
+"g07",
+"And that's every tall staircase in one line. Put in three. Fourteen. Put in thirty. Nine point four five five. Three hundred. About nine point zero four five. All that work, out of one line."
+],
+[
+"g08",
+"Now let n grow. One over n shrinks towards nothing. What's left is four and a half, times one, times two. Nine."
+],
+[
+"g09",
+"n is never infinite. Each drawing has a finite number of strips. We only ask where their totals are heading."
+],
+[
+"g10",
+"And the low wall? It's lower by the doubt column. Nine high, three over n wide. So twenty-seven over n less. That goes to nothing, too. So both walls close in on nine."
+],
+[
+"g11",
+"Does either wall ever pass nine? Open the brackets. The tall one is nine, plus thirteen and a half over n, plus four and a half over n squared. So it's always above."
+],
+[
+"g12",
+"And that extra is at most eighteen over n. Take away twenty-seven, and you're always below."
+],
+[
+"g13",
+"Now somebody says, it's nine point zero one. Take two thousand strips. The tall wall is already below that. Somebody says, eight point nine nine. Take fifteen hundred. The low wall is already above."
+],
+[
+"g14",
+"It's the same for every other number. The space between the walls shrinks past any size. The cart's way fits between all of them. And only one number does. So the cart rolled nine metres. Exactly."
+],
+[
+"g15",
+"But isn't there always some staircase left over? In every drawing, yes. But the distance isn't one of the drawings. It's the only number that no staircase ever passes, from below or from above."
+],
+[
+"g16",
+"And that pays an old debt. We cut a disc into wedges, and laid them side by side. They came as close to a rectangle as we asked. We still owed you, why that gives an exact area."
+],
+[
+"g17",
+"So trap the disc. Put triangles inside it, with their tips in the middle. That's the low wall. Now stretch them all, until they stick out all the way round. That's the tall wall."
+],
+[
+"g18",
+"Each wall is made of triangles of one height. So its area is half that height, times all the bases together. And the bases together are the outline."
+],
+[
+"g19",
+"With more triangles, the stretch heads for one. The height heads for the radius, r. The outline heads for the way round, two pi r."
+],
+[
+"g20",
+"So both walls close in on half of r, times two pi r. That's pi r squared. Only that fits between them."
+],
+[
+"h01",
+"We took equal strips, and their left and right edges. Somebody else takes the middles. Somebody else cuts unevenly. Do they get another distance?"
+],
+[
+"h02",
+"First, let go of the clock. Our method never needed it. So from now on, the input is called x, and the curve is x squared. From zero to three, it stays finite, and its area is still nine."
+],
+[
+"h03",
+"Take six strips. In each one, there's a slider. Where it stands, we measure the curve. And that height becomes the flat top of the strip. Behind it, faint, the lowest top and the highest."
+],
+[
+"h04",
+"Now let the sliders wander. The tops jump about. But none can leave its doubt box. So the total never falls below six point eight seven five, or rises above eleven point three seven five. All in the middle, it's eight point nine three seven five."
+],
+[
+"h05",
+"With three hundred strips, put the sliders anywhere you like. The total can only wander from eight point nine five five, to nine point zero four six. When the walls close in, everything between them is taken along."
+],
+[
+"h06",
+"And uneven strips? Say we cut from zero to two finer and finer, but leave one fat strip, from two to three. Its doubt box stays five high and one wide. A thousand cuts elsewhere don't help. More strips alone aren't enough."
+],
+[
+"h07",
+"So always split the widest one. Then slide the doubt boxes into one column again."
+],
+[
+"h08",
+"Their widths differ, so make each as wide as the widest. The column is still only nine high. So the doubt is at most nine, times the widest strip. When that one shrinks, all doubt dies."
+],
+[
+"h09",
+"Is it the same nine, then? Every low staircase lies under the curve. Every tall one covers it. So the cart's nine metres are between the walls of every cutting. That number belongs to the curve and the stretch. Not to the one who cuts."
+],
+[
+"h10",
+"It gets a name. The integral. The word means, made whole. It's the one number that the totals close in on, however we cut and measure, when the widest strip shrinks to nothing."
+],
+[
+"h11",
+"And it gets a sign. Start with a sum. Sigma, height, times width. Now take the limit. The sigma stretches, into a long S. The ends of the stretch go to its foot and its head. And delta x becomes d x."
+],
+[
+"h12",
+"Read it with the picture. From zero. To three. The height, x squared. And x is the letter that runs. The integral from zero to three, of x squared, d x, is nine."
+],
+[
+"h13",
+"And our ball. The integral from zero to two, of twenty, minus ten t, d t, is twenty."
+],
+[
+"h14",
+"So is d x an endlessly thin width? No. We need no such thing. In every sum, delta x was a real width, that we could measure. And d x is only written once the limit has been taken. It says which letter runs."
+],
+[
+"h15",
+"With the tangent, d x was a step we chose. Here, it's a mark. It reminds us that a width was multiplied in. So metres a second, times seconds, still come out as metres."
+],
+[
+"i01",
+"We stopped our ball at the top, after two seconds. Now let it fall back to the hand, at height zero. That's at four seconds."
+],
+[
+"i02",
+"On the way down, its velocity is negative. The line dives under the axis. What's a strip with a height below nothing?"
+],
+[
+"i03",
+"Set up two counters. One says where the shadow is. The other, how far it has travelled. Up to the top, both run together, to twenty."
+],
+[
+"i04",
+"Now the next strip hangs down. Its width is time, and that's still positive. Its height is negative. So the product is negative. The strip takes something away."
+],
+[
+"i05",
+"And that's right, because the shadow is sinking. \"Where\" counts back. \"Travelled\" goes on. At three seconds, the hanging triangle is one wide and ten high. That's five. So the shadow is at fifteen metres. But it has travelled twenty-five."
+],
+[
+"i06",
+"Stop the clock. What will the two counters say, at four seconds?"
+],
+[
+"i07",
+"The lower triangle is as big as the upper one. Twenty, minus twenty. The integral over the whole flight is zero. The shadow is back at the hand. And travelled, it has forty metres. Twenty up, and twenty down."
+],
+[
+"i08",
+"So zero is no mistake. It answers one question. How far are we from where we started? Falling undoes rising, and the minus does exactly that."
+],
+[
+"i09",
+"But an area can't be negative! Right. So the integral isn't simply an area. It's the area above the axis, minus the area below it."
+],
+[
+"i10",
+"And if you want the forty? Then flip the lower triangle up. The velocity without its sign is the speed. The size of twenty, minus ten t. Add that up, and every metre counts."
+],
+[
+"j01",
+"For a curve that only climbs, we've seen it. One column, getting thin. But real speeds rise and fall. And sometimes they jump. Do the walls still meet?"
+],
+[
+"j02",
+"Take our first trip. Two, then five, then three. Away from the jumps, the speed is level. So the lowest and the highest are the same. There's no doubt at all."
+],
+[
+"j03",
+"Lay one strip over each jump. There, a doubt box reaches from two to five. Three high. And the other one, from five to three. Two high. We can't change those heights. But the widths are up to us."
+],
+[
+"j04",
+"Make each a tenth of a second wide. Together, that's half a metre of doubt. A hundredth of a second, five centimetres. A thousandth, half a centimetre. The jumps stay. The doubt dies."
+],
+[
+"j05",
+"Now the wave. It has no break. But it goes up and down. Slide its doubt boxes sideways, and they land on top of each other. That's no single climb any more. The column doesn't work."
+],
+[
+"j06",
+"So cut finer, until the curve hardly moves in any strip. Say, no doubt box is higher than one hundredth."
+],
+[
+"j07",
+"Push them all down to the ground. They fit into a flat ribbon, three long, and one hundredth high. At most three hundredths of doubt. Ten times lower boxes, ten times less."
+],
+[
+"j08",
+"But who promises that one width is fine enough for the whole wave? For an unbroken curve, on a stretch with both its ends, that's a proved fact. We show it, and we lean on it. Its proof lies below this course."
+],
+[
+"j09",
+"So a doubt is a wobble, times a width. Either the wobble is small everywhere. Or it's shut into strips that are tiny, all together. Then the walls meet, and the curve has an integral."
+],
+[
+"j10",
+"One thing more. At the jump itself, which height counts? Two, or five? Move that single dot up and down."
+],
+[
+"j11",
+"Its strip can be as thin as we like. So no total settles anywhere else. An integral never notices one misplaced dot. We'll meet that dot again."
+],
+[
+"k01",
+"A few jumps did no harm. Can there be too many? Here's a rule, for the numbers from zero to one. A fraction gets a one. Every other number gets a zero."
+],
+[
+"k02",
+"Touch one half. High. Touch half the root of two. That's no fraction, or twice it would be one, too. Low. Touch more and more places. The lamps jump between two heights, and never make a curve."
+],
+[
+"k03",
+"Is that a function at all? Each input gives one output. So yes. It's only no curve that we could draw."
+],
+[
+"k04",
+"Try ten strips. In each of them, there are fractions. So the highest is one. In each, there are other numbers, too. So the lowest is zero. The tall total is one. The low total is zero."
+],
+[
+"k05",
+"Then cut finer. Go into one strip, and cut again. And again. Both lamps still burn. Between any two numbers, there are always fractions, and always others. With ten million strips, it's still one, and zero."
+],
+[
+"k06",
+"The column of doubt is as wide as on the first day. The wobble is everywhere, so there's nowhere to shut it in. The walls never meet."
+],
+[
+"k07",
+"So \"the walls meet\" was a promise, and it had to be checked. There's a wider idea of area, that can handle even this rule. It isn't part of this course."
+],
+[
+"l01",
+"That was a page of work, for one curve and one stretch. Before we fill another page, let's get all we can out of this nine. We only ask that every integral we use does exist."
+],
+[
+"l02",
+"Cut the region at one. For the left piece, our page works again, with one in place of three. Then one sixth stands in front, instead of four and a half. One sixth, times one, times two. One third."
+],
+[
+"l03",
+"And the right piece? Nine, minus one third. Twenty-six thirds. No new page. We may cut an integral anywhere, because the strips lie side by side."
+],
+[
+"l04",
+"Now stretch every strip to double its height. Every total doubles. So the integral is eighteen. A factor may step out in front, as it did with sigma."
+],
+[
+"l05",
+"Next to it, the region under x itself. A triangle, three by three. Four and a half. Lift its strips onto the strips of x squared. The heights add. Nine, plus four and a half, is thirteen and a half."
+],
+[
+"l06",
+"Why may we? In every single sum of strips, it's only adding and multiplying. So it's true for each sum. And a limit keeps sums and factors."
+],
+[
+"l07",
+"Now a tempting one. The integral of x times x. Is it four and a half, times four and a half? That's twenty point two five. But x times x is x squared, and that gives nine. So no. Products don't come apart."
+],
+[
+"l08",
+"And we can walk backwards. From three to zero. The heights are the same. But each step across is end minus start, and now that's negative. So every product turns its sign. Minus nine. And from three to three, there's no step at all. Zero."
+],
+[
+"l09",
+"Why would anyone go backwards? So that one rule holds in every order. a to b, then b to c, is a to c."
+],
+[
+"l10",
+"Go from zero to three. Nine. Then back to one. Minus twenty-six thirds. One third is left, and that's zero to one. Like the changes on the hike."
+],
+[
+"m01",
+"Here's another curve. The square root of one, plus x cubed. From zero to two. We have no formula to add up such roots. No page to fill. So do we know nothing about its area?"
+],
+[
+"m02",
+"We know its ends. At zero, it's the root of one, so one. At two, it's the root of nine, so three. And between them, it only climbs, because x cubed does."
+],
+[
+"m03",
+"Raise a low box from the ground, until it touches the curve. One high, two wide. Two. Now lower a tall box, until it touches. Three high, two wide. Six. So the number is between two and six. That took two multiplications."
+],
+[
+"m04",
+"Cut at one. There, the curve is the root of two, about one point four one four. Two low boxes, two tall ones."
+],
+[
+"m05",
+"Now it's between two point four one four, and four point four one five. The last one is rounded up, to stay on the safe side."
+],
+[
+"m06",
+"The same idea compares two curves. Lay one above the other. Strip for strip, it's higher. So its totals are higher. And a limit can't turn that order round. So the upper integral is never the smaller one."
+],
+[
+"m07",
+"And below the axis? Up to three seconds, our ball's integral was twenty minus five, fifteen. With the minus taken off, twenty-five."
+],
+[
+"m08",
+"Pieces above and below can only eat each other up. So the size of an integral is never more than the integral of the size."
+],
+[
+"m09",
+"What good is such a rough answer? One strip, between a low box and a tall box. That's all we need, for the proof that comes next. So keep this picture."
+],
+[
+"n01",
+"The average of five numbers is easy. Add them, and divide by five. But a speed has a value at every moment. How many moments are there? There's nothing to divide by."
+],
+[
+"n02",
+"So ask in another way. Our cart rolled nine metres in three seconds. Which steady speed would have brought it just as far?"
+],
+[
+"n03",
+"Try the middle, between the lowest speed and the highest. Zero and nine. Four and a half. Times three seconds, that's thirteen and a half metres. More grains than we have."
+],
+[
+"n04",
+"So let go of the curve. The grains slide down from the high end, fill up the low one, and lie level. Nine metres, over a width of three seconds. The height is three. The average speed is three metres a second."
+],
+[
+"n05",
+"Why not four and a half? Because our cart spends a long time being slow. The average weighs each speed by how long it lasts. And that's what we forgot on the first trip."
+],
+[
+"n06",
+"So for any curve, the average height is the integral, divided by the width of the stretch."
+],
+[
+"n07",
+"Send a steady cart along, at three. Ours falls behind. Then it catches up. And both arrive together, at nine metres."
+],
+[
+"n08",
+"Did our cart ever go at exactly three? The level line cuts the curve where t squared is three. At the root of three, about one point seven three two seconds."
+],
+[
+"n09",
+"And the ball climbed twenty metres in two seconds. On average, ten. It had that speed after one second."
+],
+[
+"n10",
+"Must there be such a place? Remember the two boxes. The average can't be below the lowest height, or above the highest. And an unbroken curve skips no height between them. So yes."
+],
+[
+"n11",
+"With a jump, it may be missing. The parking fee. Two for the first hour, four for the second. The average over both hours is three. But nobody ever paid three."
+],
+[
+"n12",
+"This is used wherever only a rate can be measured. An electricity meter adds up power, over time. A running watch in a tunnel adds up speed. They add short, real strips. So their answer is a sum, close to the integral. Not the limit."
+],
+[
+"n13",
+"It has its limits. A strip needs a width, and a highest top. If the curve runs off to infinity, or the stretch never ends, one of them is missing. That's for a later film."
+],
+[
+"n14",
+"So here's our nine. And behind it, everything it took. The stairs. The shells. The page. And a tally, with thousands of strips."
+],
+[
+"n15",
+"Now a new curve is pushed in. t cubed. It wants one, plus eight, plus twenty-seven, and a page of its own. Behind it wait the root of t, sine of t, and one over t. For those, we have no formula to add the row."
+],
+[
+"n16",
+"We can't fill a page for every curve in the world. There must be another way."
+]
+]

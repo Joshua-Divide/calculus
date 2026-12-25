@@ -1,0 +1,394 @@
+[
+[
+"a01",
+"A wheel, with one spoke, ten metres long. At its end sits a mark. The wheel turns by thirty degrees, and the mark climbs five metres."
+],
+[
+"a02",
+"Another thirty degrees. This time, it climbs only about three point six six. And another thirty. About one point three four."
+],
+[
+"a03",
+"Equal turns, but unequal climbs. So if I know how far the wheel has turned, how do I know how high the mark stands?"
+],
+[
+"a04",
+"A turn goes in, a height comes out. That's a rule, like the boxes in the last film. But what's inside this box?"
+],
+[
+"a05",
+"Take away everything but the spoke. Now it's a beam, on a hinge. The ground is level. We raise the beam to forty degrees."
+],
+[
+"a06",
+"The height goes straight up from the ground, so there's a right angle at its foot. That makes a right triangle. Its three sides are the beam, that's the long side, then the height, and the ground."
+],
+[
+"a07",
+"Here's a first idea. Forty degrees is forty ninetieths of the way to upright. So take that share of ten metres. About four point four four."
+],
+[
+"a08",
+"Now measure it. About six point four three. Much more. So the easy idea is wrong."
+],
+[
+"a09",
+"Then try something smaller. A beam of only two metres, raised to the same forty degrees. Its height is about one point two eight six."
+],
+[
+"a10",
+"It has the same corners as the big one. So it's the same shape, only smaller. Let it grow, until it lies on the big one. Every side is multiplied by five."
+],
+[
+"a11",
+"So divide the height by the long side. The small one gives about zero point six four three. The big one gives the same. The five sits above and below, and it cancels."
+],
+[
+"a12",
+"Hold the angle still, and change the beam. The ratio stands still. Now hold the beam, and change the angle. At twenty degrees, about zero point three four two. At seventy, about zero point nine four. So it depends on the angle, and on nothing else."
+],
+[
+"a13",
+"An angle goes in, a ratio comes out. This rule has a name. The height, divided by the long side, is the sine of the angle."
+],
+[
+"a14",
+"It has a partner. The ground, divided by the long side, is the cosine."
+],
+[
+"a15",
+"Turn it round. The height is the long side, times the sine. Ten times the sine of forty degrees, about six point four three. And the ground is ten times the cosine. About seven point six six."
+],
+[
+"a16",
+"Careful with the way it's written. Sine of forty is not a number called sine, times forty. It's what the rule gives, for the input forty. Like f of three."
+],
+[
+"a17",
+"And how do we find that number without drawing? We can't yet. For now, we draw and measure, or trust a calculator. A few angles, we'll soon know exactly. A recipe for every angle comes much later."
+],
+[
+"a18",
+"One triangle, we know already. Our thrown ball. Fifteen across, twenty up, twenty-five along. So its sine is zero point eight. Its cosine is zero point six. Measure the corner. It's about fifty-three point one three degrees."
+],
+[
+"b01",
+"Now a tree. It's twenty metres away, on level ground. From here, the line to its top rises at thirty-five degrees. How high is the tree?"
+],
+[
+"b02",
+"Sine wants the long side. But that's the line through the air, up to the top. We can't measure that. So there are two unknowns, in one line. We're stuck."
+],
+[
+"b03",
+"But the ground, we do know. Look at our two ratios. Height over long side. Ground over long side. The long side sits in both."
+],
+[
+"b04",
+"So divide the one by the other. The long side stands above and below, and it cancels. What's left is the height, over the ground."
+],
+[
+"b05",
+"This is called the tangent of the angle. For thirty-five degrees, it's about zero point seven. So the tree is about twenty times zero point seven. Fourteen metres."
+],
+[
+"b06",
+"You may have heard of a tangent line, too, that touches a curve. The words are related. But here, the tangent is a number, that belongs to an angle."
+],
+[
+"b07",
+"And this number is an old friend. Put the hinge at zero, on a graph, with the same scale both ways. The ground is the step across. The height is the step up. Up over across. That's the slope of the beam."
+],
+[
+"b08",
+"For our throw, that's twenty over fifteen. Or zero point eight, over zero point six. Both are about one point three three."
+],
+[
+"b09",
+"Now raise the beam. At forty-five degrees, the slope is one. At eighty, about five point six seven. At eighty-nine, about fifty-seven point three. The ground gets shorter and shorter."
+],
+[
+"b10",
+"And at ninety? Then there's no ground at all. We'd have to divide by zero. So an upright beam has no tangent, as an upright line has no slope."
+],
+[
+"c01",
+"So far, every ratio came from a drawing. It's only as good as our ruler. The mark climbed five metres on its first turn. Is that exactly five? Or only about five?"
+],
+[
+"c02",
+"We need angles that we can know by thinking. Here are two shapes. A square, with sides of one. And a triangle, with three sides of two."
+],
+[
+"c03",
+"Cut the square, from corner to corner, and fold it. The two halves match. So the cut shares the right angle equally. Forty-five degrees."
+],
+[
+"c04",
+"How long is the cut? One squared, plus one squared, is two. So it's the root of two. The sine of forty-five degrees is one over the root of two. The cosine is the same. About zero point seven zero seven."
+],
+[
+"c05",
+"Now the triangle. Turn it by a third of a full turn. It lands on itself. And again. So its three corners are equal. They share half a turn. Sixty degrees each."
+],
+[
+"c06",
+"Drop a line down the middle, and fold. The halves match again. So the base is cut into one and one. And the top corner, into thirty and thirty."
+],
+[
+"c07",
+"How high is it? The long side is two, the short one is one. Two squared, minus one squared, is three. So the height is the root of three."
+],
+[
+"c08",
+"Tip this half over, until the thirty degrees lie at the hinge. Now the height is one, and the long side two. The sine of thirty degrees is one half. Exactly. And the cosine is the root of three, over two. About zero point eight six six."
+],
+[
+"c09",
+"Now stand it on the other leg. Sixty degrees at the hinge. Height and ground have changed places. So the sine of sixty is about zero point eight six six. And its cosine is one half."
+],
+[
+"c10",
+"Shouldn't it be twice the sine of thirty? That would be one. And it isn't. Twice the angle doesn't mean twice the height."
+],
+[
+"c11",
+"Now let this half grow, until its long side is our ten metre spoke. The first climb is five metres, exactly. At sixty degrees, the mark stands at five times the root of three. So the second climb is about three point six six. No ruler. A fold gave the angles, and Pythagoras the sides."
+],
+[
+"d01",
+"But a wheel doesn't stop at ninety degrees. At two hundred and ten, where is the triangle? No right triangle has a corner like that. And still, the mark is somewhere."
+],
+[
+"d02",
+"So let go of the triangle, and follow the mark. The hinge is an axle again. We put it at zero, zero. The beam is a spoke, and its tip draws a circle."
+],
+[
+"d03",
+"And we choose our unit of length. The spoke itself. So now, the spoke is one long."
+],
+[
+"d04",
+"We count the turn from the right, against the clock. With the clock counts as minus. And the angle gets a letter. Theta. It stands for any angle we like."
+],
+[
+"d05",
+"At thirty degrees, the old triangle still fits. Its long side is one. So the height over one, is the height itself. And the ground over one, is the ground. The sine is how high the mark stands. The cosine is how far across it stands."
+],
+[
+"d06",
+"So the mark has an address. Cosine theta, sine theta. Across first, then up. And that's what we'll mean by sine and cosine from now on, at every angle."
+],
+[
+"d07",
+"Go on, to a hundred and twenty degrees. No triangle fits. But a hundred and twenty is sixty short of half a turn. So it's the mirror picture of the mark at sixty. It has the same height. About zero point eight six six."
+],
+[
+"d08",
+"And across? One half again, but to the left. Left of zero is minus. So the cosine of a hundred and twenty degrees is minus one half."
+],
+[
+"d09",
+"On to two hundred and ten. That's thirty more than half a turn. So the mark stands straight opposite the one at thirty. Both steps turn round. About minus zero point eight six six across, and minus one half up."
+],
+[
+"d10",
+"On again, past a full turn. At three hundred and ninety degrees, we're back at the place of thirty. The same place, so the same sine, and the same cosine."
+],
+[
+"d11",
+"Now back to zero, and turn with the clock. Minus thirty degrees. That's the mirror picture below the level line. The height changes its sign. The step across doesn't."
+],
+[
+"d12",
+"So was the triangle wrong? No. It's the first quarter of the circle. There, the new meaning gives the same numbers. It only doesn't stop there. We chose it, and nothing old has to change."
+],
+[
+"d13",
+"And our real wheel? Its spoke is ten metres. So the whole picture is stretched by ten. At two hundred and ten degrees, the mark is about eight point six six metres to the left, and five below the axle. For a spoke r, it's r cosine theta, r sine theta."
+],
+[
+"e01",
+"One thing in this picture isn't the wheel's. The three hundred and sixty. That was our choice. Does a circle bring a measure of its own?"
+],
+[
+"e02",
+"Ask how far the mark walks along the rim. Sixty degrees, on a ten metre wheel. The whole rim is two pi times ten. We need sixty, out of three hundred and sixty, of that. About ten point four seven metres. It works. But we have to drag the three hundred and sixty along, every time."
+],
+[
+"e03",
+"Try this. Take a copy of the spoke. Let it come loose. Bend it, without stretching it. And lay it along the rim."
+],
+[
+"e04",
+"The turn that it covers has a name. One radian."
+],
+[
+"e05",
+"A second spoke. A third. Six of them fit, and a bit. We know that number. The whole rim is two pi spokes, about six point two eight. So a full turn is two pi radians."
+],
+[
+"e06",
+"What about a bigger wheel? Its spoke is three times as long. But so is its rim. One spoke along the rim is the same turn again. On every wheel, one radian is about fifty-seven point three degrees."
+],
+[
+"e07",
+"It has to be the same. All circles are one shape. When the wheel grows, the arc grows with the spoke. So count the arc in spokes. That count is the angle."
+],
+[
+"e08",
+"Put the two scales side by side. A full turn is two pi. Half a turn is pi. A quarter is half of pi. Sixty degrees is a sixth of two pi, so pi over three. And backwards, pi over four is forty-five degrees."
+],
+[
+"e09",
+"Now the walk again. The angle says how many spokes long the arc is. Pi over three spokes, each ten metres. About ten point four seven. The three hundred and sixty is gone. The arc is r times theta."
+],
+[
+"e10",
+"It only works in radians. Put in the sixty degrees, and ten times sixty would be six hundred metres. That's almost ten times round the wheel."
+],
+[
+"e11",
+"And its unit? It's a length over a length. The metres cancel, and a bare number is left. So an angle without a sign for degrees means radians. The sine of one is about zero point eight four one. The sine of one degree is about zero point zero one seven."
+],
+[
+"e12",
+"Is that worth giving up our tidy numbers? So far, it saves us one factor. The real reward comes in a later film, when we ask how fast the height changes."
+],
+[
+"f01",
+"The spoke does more than walk along the rim. It sweeps over the disc. Say, everything it has passed stays lit. How big is this slice?"
+],
+[
+"f02",
+"Equal turns leave equal slices. Turn one back onto its neighbour, and it fits. So a quarter of the turn is a quarter of the disc. The share of the turn is the share of the area."
+],
+[
+"f03",
+"The turn is theta, out of two pi. The whole disc is pi r squared. Multiply. Pi cancels. One half r squared theta is left."
+],
+[
+"f04",
+"Take the ten metre spoke, and half a radian. Half of a hundred, times one half. Twenty-five square metres."
+],
+[
+"f05",
+"Now the spoke is one again, and the angle is half a radian. Put a triangle inside the slice, from the axle, to the right end, to the mark. Its base is one. Its height is the sine, about zero point four seven nine."
+],
+[
+"f06",
+"And one more, outside. At the right end, a wall goes up. Draw the spoke on, until it hits the wall. The base is one again. Height over base is the tangent. So this height is the tangent itself. About zero point five four six."
+],
+[
+"f07",
+"Triangle, inside slice, inside triangle. So their areas come in this order, too. One half times the sine. One half times the angle. One half times the tangent. Drop the halves. The sine is less than theta, and theta is less than the tangent."
+],
+[
+"f08",
+"That holds in radians, between zero and a quarter turn. Now close the angle. The three crowd together. What that will tell us, we leave open. But remember this picture. We'll need it."
+],
+[
+"g01",
+"We can find the height at any one angle. But the ride was the riddle. Fast at first, then slower, then still. To see that, we need every height, in one picture."
+],
+[
+"g02",
+"On the left, the wheel, with a spoke of one. On the right, an empty graph. Its upright line is the height of the mark, from minus one to one. So a level thread can carry each height straight across."
+],
+[
+"g03",
+"Across goes the angle. In radians, that's the rim itself, rolled out straight. Half of pi. Pi. Three halves of pi. Two pi. The angle is our input now, so we call it x. Here, x means how far we've turned. Not how far across the mark stands."
+],
+[
+"g04",
+"Turn the spoke by a sixth of pi at a time. The thread carries the height across. One half. Zero point eight six six. One. And down again. Zero point eight six six. One half. Zero."
+],
+[
+"g05",
+"Now without stops. The dots close up into a curve. It starts steep, and lies flat at the top. There's our riddle. Five, three point six six, one point three four."
+],
+[
+"g06",
+"What comes next? The mark goes below the axle, so its height is negative. Down to minus one, at three halves of pi. And at two pi, it's back at zero."
+],
+[
+"g07",
+"Turn on, and the same heights come again. So the same curve comes again. The length of one repeat is called the period. Here, it's two pi."
+],
+[
+"g08",
+"Does the mark travel along this wave? No. It stays on its wheel. The wave is a record of its height."
+],
+[
+"g09",
+"And the step across? We'd like to see that as a height, too. So take a copy of the spoke, and turn it on by a quarter. What was across, is up now."
+],
+[
+"g10",
+"So the copy's height draws the cosine. It starts at one, because our spoke starts out to the right. And it's the same wave, a quarter turn ahead. The cosine of x is the sine of x plus half of pi."
+],
+[
+"g11",
+"Pull back. One wheel, two waves. When the one is at its top, the other passes zero."
+],
+[
+"h01",
+"This wave belongs to a spoke of one, that starts level. A real wheel is bigger. It has a pace of its own. And it may start somewhere else. How do we put that into the wave?"
+],
+[
+"h02",
+"Here's a rule with three new numbers. Three, times the sine of, two x minus one. Which number does what? Take them one at a time."
+],
+[
+"h03",
+"The three stands outside. So every height becomes three times as big. The tops stand at three now. The zeros stay where they were."
+],
+[
+"h04",
+"The two stands inside. When x is at one, the inside is already at two. So the wave runs through twice as fast. Two rounds fit, where there was one. Its period is pi."
+],
+[
+"h05",
+"Now the minus one. You might say, it moves the wave by one, to the right. It does move. But only by one half. Why?"
+],
+[
+"h06",
+"The wave starts its climb where the whole inside is zero. Two x, minus one, is zero when x is one half. You can also take the two out in front. Two, times x minus one half. Now you can read the shift."
+],
+[
+"h07",
+"Is that two the number of waves? In a stretch of two pi, yes. And the bigger it is, the shorter the period. Two pi, divided by the number inside."
+],
+[
+"h08",
+"Now the real wheel. A spoke of ten metres. The axle, twelve metres above the ground. One turn in forty seconds, always at the same pace. And at the start, the mark is at the bottom. How high is it, at any second?"
+],
+[
+"h09",
+"The spoke is ten, so it's ten times a sine. Time goes across now, t. In forty seconds, the inside has to grow by two pi. That's two pi over forty, each second. So pi over twenty, times t."
+],
+[
+"h10",
+"When does the climb pass the middle? At zero seconds, the mark is at the bottom. At ten, it passes the axle, going up. At twenty, it's at the top. A sine is zero, and climbing, at the middle one. So the inside has to be zero at ten seconds. That's t minus ten."
+],
+[
+"h11",
+"Last, the axle lifts everything by twelve. So the height is twelve, plus ten times the sine of, pi over twenty, times t minus ten."
+],
+[
+"h12",
+"Test it. At the start, the inside is minus half of pi, so the sine is minus one. Twelve minus ten. Two metres. At ten seconds, twelve. At twenty, twenty-two. The wheel agrees."
+],
+[
+"h13",
+"Waves like this are all around you. A pure tone is one, in the air pressure. Add a second one, half a round later. Height by height, they add up to zero. That's how headphones make silence out of sound. Real ones only come close."
+],
+[
+"h14",
+"So the riddle of the wheel is solved. Thirty degrees lift the mark by five metres. Thirty more, only by three point six six."
+],
+[
+"h15",
+"But it leaves another one. If I know the heights for two turns, what is the height for both together?"
+]
+]

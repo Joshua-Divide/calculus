@@ -1,0 +1,654 @@
+[
+[
+"a01",
+"Here's the road over the hill once more, with its purple line. Go in. Go in further. And nobody can tell the two apart."
+],
+[
+"a02",
+"So could we use the line, in the road's place? A line is much easier to work with. But how far would we get, before it lies?"
+],
+[
+"a03",
+"We'll test it with a machine. It can add, subtract, multiply and divide, and nothing else. We ask it for the number whose square is two."
+],
+[
+"a04",
+"After four short steps, it shows this. One point four one four, two one three, five six two. All nine places are right. Where does it get them from?"
+],
+[
+"a05",
+"We begin with something smaller. The root of four is two. What's the root of four point one?"
+],
+[
+"a06",
+"Here's the curve of all roots. At four, it's two high. And its slope there, we know. One over twice the root. That's one quarter."
+],
+[
+"a07",
+"Now the purple line, through this dot. We step sideways, by zero point one. The line climbs a quarter of that. So it stands at two, plus zero point zero two five."
+],
+[
+"a08",
+"Dividing and adding, the machine can do. Is it any good? Two point zero two five, squared, is four point one zero zero six two five. Nearly four point one."
+],
+[
+"a09",
+"How far off are we? We put a magnifier on this spot, with a grid of cells. The curve and the line light up the same cells."
+],
+[
+"a10",
+"Cells ten times finer. Still the same ones. Ten times finer again. Now they come apart."
+],
+[
+"a11",
+"The curve is at about two point zero two four eight five. The line is too high, by about zero point zero zero zero one five. This orange bar will always tell us, how far off."
+],
+[
+"a12",
+"Now walk away, to five. The line says two and a quarter. The curve is at about two point two three six. The gap has grown to about zero point zero one four."
+],
+[
+"a13",
+"The step became ten times as long. The gap became about ninety times as large. Keep that in mind."
+],
+[
+"a14",
+"And why too high? The slope of the root gets smaller, the further out we go. The line keeps the slope it had. So the curve falls behind."
+],
+[
+"a15",
+"Going left, the curve is steeper than the line, so it drops faster. The line is too high again. A curve that bends down, stays under its line."
+],
+[
+"a16",
+"It works for other curves, too. The sine starts with the slope one, in radians. So the sine of zero point one is about zero point one. That's too much by only zero point zero zero zero one seven."
+],
+[
+"a17",
+"Now for any curve. We know its height at a, and its slope there. One step further, the height is about the old height, plus the slope times the step."
+],
+[
+"a18",
+"Why can we rely on that? The curve's climb, divided by the step, closes in on the slope. That's what slope means. The line's climb, divided by the step, is the slope."
+],
+[
+"a19",
+"So what's left between them dies, even when we divide it by the step. At a step of one, the gap was about one point four percent of the step. At zero point one, only about zero point one five percent."
+],
+[
+"a20",
+"But my calculator does this better! For one number, yes. What we've won is a simple formula, in the place of a hard one. We can calculate on with it."
+],
+[
+"a21",
+"And the root of two? The nearest root we know is at one. The slope there is one half. So the line says one and a half. That's too high by about zero point zero eight six. We've gone too far from home."
+],
+[
+"b01",
+"There's something wrong with this orange bar. To measure it, we needed the right answer. And whoever has the right answer, doesn't need the line."
+],
+[
+"b02",
+"Can we say how wrong the line is at most, without knowing the truth?"
+],
+[
+"b03",
+"We start where we know everything. The ball we threw. After one second, it's fifteen metres up, and climbing ten metres each second."
+],
+[
+"b04",
+"From there, the line says, fifteen, plus ten h. Put one plus h into the ball's rule, and we get fifteen, plus ten h, minus five h squared. So the gap is exactly five h squared."
+],
+[
+"b05",
+"After a tenth of a second, that's five centimetres. After a whole second, five metres. Ten times the step, a hundred times the gap. The root came close to that."
+],
+[
+"b06",
+"But where does the five come from? Watch the slope, in a panel below. The line keeps ten. The ball loses ten in every second. So after h seconds, its slope is off by ten h."
+],
+[
+"b07",
+"At the start, it was off by nothing. At the end, by ten h. In between, it drifted evenly. So on average, it was off by half of that. Five h."
+],
+[
+"b08",
+"Off by five h, for h seconds. That's five h, times h. There's our gap."
+],
+[
+"b09",
+"Ten, in size, is the bend. It tells how fast the slope itself changes. So for an even bend, the gap is half the bend, times the step squared."
+],
+[
+"b10",
+"The root's bend isn't even. It's one over four times the root cubed, in size. At four, that's one over thirty-two. Further right, it gets weaker."
+],
+[
+"b11",
+"So we assume the worst. We take the strongest bend on the way, called M, and let it act all the way. That gives a parabola above the line, and one below. Half of M, times h squared. This is our fence."
+],
+[
+"b12",
+"Why can't the curve get out? At the start, it has the line's slope. With a bend of at most M, its slope can drift by at most M, times h. The fence's slope drifts by the full M, times h."
+],
+[
+"b13",
+"Now look at the room between the curve and the fence. It starts at zero. And its slope is never below zero. So it never shrinks. The curve can't cross. To the left, it's the same in a mirror."
+],
+[
+"b14",
+"At four point one, the fence stands zero point zero zero zero one five six away. The curve, about zero point zero zero zero one five four. At five, it's about zero point zero one five six, against zero point zero one three nine. Inside, both times."
+],
+[
+"b15",
+"Now the root of two, from one. To the right of one, the bend is at most a quarter. Half of that, times one squared, is zero point one two five."
+],
+[
+"b16",
+"The line said one and a half, and it's always too high. So the root of two lies between one point three seven five, and one and a half. And this time, nobody told us the answer."
+],
+[
+"b17",
+"So is the gap always as big as the fence? No. The fence speaks of the worst case. Only a curve with an even bend, like the throw, runs along it."
+],
+[
+"c01",
+"We keep saying, the climb of the line. Books have a name for it. They write d y, all by itself. But we said that d y by d x is one single symbol!"
+],
+[
+"c02",
+"It was one. It stood for a limit, not for a fraction. So may we take it apart? We enlarge one step on a curve."
+],
+[
+"c03",
+"Across goes the step, d x. Over it, the line climbs by d y. And the curve climbs by delta y."
+],
+[
+"c04",
+"Make the step longer, and both bars grow. Make it shorter, and both shrink. The piece between them is our gap. The d y is easy to work out. Delta y is the truth."
+],
+[
+"c05",
+"We may choose names as we like, if they keep their promise. So we set down. D y is the slope at x, times d x."
+],
+[
+"c06",
+"Now divide by d x. It mustn't be zero. Then d y over d x is the slope. And this time, it's a real fraction, of two changes we can see."
+],
+[
+"c07",
+"But the slope itself still comes from a limit. The d y only makes use of it. And is d x infinitely small? No. It's an ordinary number. We keep it small, so that the line is a good stand-in."
+],
+[
+"c08",
+"Here's what it's good for. We measure a cube. Ten centimetres each way. But the ruler is only sure to within one millimetre. How far off can the volume be?"
+],
+[
+"c09",
+"The volume is x cubed. Its slope is three, x squared. So d V is three, x squared, times d x. With ten, and zero point one, that's thirty cubic centimetres."
+],
+[
+"c10",
+"In the cube, those are the three slabs. Each is ten by ten, and a tenth thick. Three thin rods and a tiny corner are left out. The true growth is thirty point three zero one."
+],
+[
+"c11",
+"And if the true side is a millimetre shorter? Then the volume is twenty-nine point seven zero one less. Again, about thirty."
+],
+[
+"c12",
+"Thirty sounds like a lot. But it's thirty out of a thousand. Three percent. And the side was off by a tenth, out of ten. One percent."
+],
+[
+"c13",
+"One percent became three. Divide d V by the volume. Two of the x cancel, and it's three times d x over x. The exponent has become the factor."
+],
+[
+"d01",
+"Back to the root of two. One line took us from one, to one and a half. A poor answer. But it's nearer than one was."
+],
+[
+"d02",
+"So why stop? Why not start again, from there?"
+],
+[
+"d03",
+"We want a number whose square is two. So its square, minus two, is zero. That's where this curve crosses the axis. Somewhere between one and two."
+],
+[
+"d04",
+"Guess one. The curve is one below the axis. Its slope there is two. So the line needs one half across to reach the axis. That's at one and a half."
+],
+[
+"d05",
+"Now from there. The height is one quarter. The slope is three. Slide down the line. That's one twelfth to the left. About one point four one six seven."
+],
+[
+"d06",
+"Up again, and slide. About one point four one four two one six. And a fourth time. The guess hardly moves now."
+],
+[
+"d07",
+"Look at the orange bars. Off by zero point zero eight six. Then by zero point zero zero two five. By about two millionths. And then, by less than two in a million million."
+],
+[
+"d08",
+"Close to the goal, the number of right digits about doubles each time. The halving box we used before is much slower. If it starts one wide, it needs thirty cuts for nine places."
+],
+[
+"d09",
+"Now one slide in letters. We stand at the height f of x. The slope says how much height goes, for each one across. So the way across is the height, divided by the slope."
+],
+[
+"d10",
+"So the next guess is x, minus f of x, over f prime of x. If the height is below the axis, the sign turns by itself, and we go the other way."
+],
+[
+"d11",
+"For our curve, that's x, minus x squared minus two, over two x. Split the fraction. Half of x, minus one over x. Taken away from x, that leaves half of x, plus one over x."
+],
+[
+"d12",
+"Or, half of the sum, of x and two over x. Only dividing and adding. That's what our machine did, four times."
+],
+[
+"d13",
+"And why does it hurry so? Call the true root r. How far off is the next guess? Take r away from it, and bring everything over two x. On top, x squared, minus two x r, plus two."
+],
+[
+"d14",
+"But two is r squared. So the top is x minus r, all squared. The new error is the old error, squared, over two x."
+],
+[
+"d15",
+"If we're off by a hundredth, the next guess is off by less than a ten-thousandth. That's the line's fault again. It goes with the square of the step."
+],
+[
+"d16",
+"So when are we done? When two guesses agree? That's a good hint, but no proof. So we test it."
+],
+[
+"d17",
+"Take our nine places, and square them. That's below two. Put a five behind them, and square again. That's above two. So the root lies between. And everything between begins with the same nine places."
+],
+[
+"d18",
+"And the line on the curve of roots? We never left it. The root of a squared, is a. Take the line there, and read it at two. You get the same next guess. One step, seen in two pictures."
+],
+[
+"d19",
+"It's called Newton's method. It needs a slope that isn't zero, at every guess and at the goal. And it needs a start that's close enough. That sounds rather soft, doesn't it?"
+],
+[
+"e01",
+"So we do it wrong, on purpose. Three curves, each with a zero. And three bad starts."
+],
+[
+"e02",
+"The first is our own curve. We start at zero. There, it's at its lowest. The line lies level, and never meets the axis. There's no next guess at all."
+],
+[
+"e03",
+"Start at zero point one. The line is nearly level. It throws us out, to about ten. Then five point one. We do come back, but only slowly."
+],
+[
+"e04",
+"Start at minus one. We go to minus one and a half, and then towards minus the root of two. That's a zero, too. But not the one we wanted."
+],
+[
+"e05",
+"Now the second curve. x cubed, minus two x, plus two. We start at zero. The height is two, and the line falls by two for each one. So, down the line, and nearer to the goal?"
+],
+[
+"e06",
+"It lands on one. There, the height is one, and the slope is one. So the line leads back, to zero."
+],
+[
+"e07",
+"Zero, one, zero, one, for ever. And the curve does cross the axis. Over here, at about minus one point seven six nine. We never get there."
+],
+[
+"e08",
+"The third is the cube root of x. Its zero is at zero. We start at one. The height is one, the slope a third. So the line needs three across. We land on minus two."
+],
+[
+"e09",
+"Then four. Minus eight. Sixteen. Height over slope is always three x here. So x, minus three x, and we stand at minus two x. Every step takes us twice as far away."
+],
+[
+"e10",
+"It's one fault, three times. The step trusts the line all the way to the axis. But the curve has bent away long before. The line no longer stands for anything."
+],
+[
+"e11",
+"What helps? Take the curve that ran in a circle. At minus two, it's two below the axis. At minus one, it's three above. No break, and a change of sign. So the zero is inside this box."
+],
+[
+"e12",
+"We try the line from minus one. It leads to minus four. That's outside the box. So we don't go there. We halve the box instead."
+],
+[
+"e13",
+"From minus one and a half, the line stays inside. Minus one point eight four. Then minus one point seven seven three. Minus one point seven six nine. There it is."
+],
+[
+"e14",
+"So is halving better? It's slower, but it's sure, as long as there's a change of sign and no break. That's why programs like to join the two. The box keeps us safe, and the line makes us fast."
+],
+[
+"f01",
+"One curve gave way to its line. Now two curves at once. e to the x, minus one, over the sine of two x."
+],
+[
+"f02",
+"Where does it head, as x goes to zero? Put zero in, and it's zero over zero. And that picks no number. Every number would fit."
+],
+[
+"f03",
+"Until now, we looked for a shared factor, and cancelled it. But here, there's none to be seen."
+],
+[
+"f04",
+"So look at the two curves. Both go through zero. At the place x, a thread marks their two heights. Our fraction is one height, over the other."
+],
+[
+"f05",
+"Now go in, close to the zero. Both curves straighten. The blue one has the slope one, because e to the x has its own height as slope. The teal one has two. The sine starts with one, and the two x inside doubles it."
+],
+[
+"f06",
+"At zero point one, the heights are about zero point one zero five, and zero point one nine nine. The fraction is zero point five two nine. At zero point zero one, it's zero point five zero two five. It heads for one half."
+],
+[
+"f07",
+"One half. That's one over two. Slope over slope. Why? Go a step h away from the zero. The top is about one times h. The bottom, about two times h."
+],
+[
+"f08",
+"And there's the shared factor. The step! It was in both of them, all along. It cancels, and slope over slope is left."
+],
+[
+"f09",
+"But that's only about. We don't need the about. Both curves start at zero. So each height is a whole climb. Divide the top by h, and the bottom too."
+],
+[
+"f10",
+"Climb over step closes in on the slope. On top, that's one. Below, that's two, and not zero. So the whole fraction closes in on one half. Exactly."
+],
+[
+"f11",
+"So what did we need? Both are zero at the same place. Both have a slope there. And the slope below isn't zero."
+],
+[
+"f12",
+"So we take the slope of the fraction? No. Let's run both, on one that we can see through. Two x, plus x squared, over four x."
+],
+[
+"f13",
+"Away from zero, one x cancels. One half, plus a quarter of x, is left. A straight line, with a hole in it. The hole is one half high."
+],
+[
+"f14",
+"Slope over slope, at zero, is two over four. One half. That's the height of the hole."
+],
+[
+"f15",
+"The slope of the fraction is one quarter. It tells how the line leans. How high, and how fast it changes, are two questions. We ask how high. So top and bottom are treated each on its own."
+],
+[
+"g01",
+"One minus the cosine of x, over x squared. At zero, it's zero over zero. So take the slopes. Sine x, over two x. Zero over zero again."
+],
+[
+"g02",
+"Once more. Cosine x, over two. Now it reads one over two. If one row may answer for the row above, the answer is one half. And that's what the wheel once gave us."
+],
+[
+"g03",
+"But may it? Our reason needed a slope below that isn't zero. In the first row, it is zero. We need a better reason."
+],
+[
+"g04",
+"So here's a new kind of picture. One dot. How far across it stands is the bottom, x squared. How high it stands is the top, one minus cosine x. As x runs, the dot draws a path."
+],
+[
+"g05",
+"But x itself isn't written on this path. So we put a small ruler below. There we see where x is."
+],
+[
+"g06",
+"At zero, both numbers are zero. The dot starts in the corner. At one, it stands at one across, and about zero point four six up."
+],
+[
+"g07",
+"Draw a line, from the corner to the dot. Up, over across. Its slope is top over bottom. So the slope of this line is our fraction."
+],
+[
+"g08",
+"And the slope of the path itself? In a small step, the dot climbs by about the top's slope, times the step. It moves across by about the bottom's slope, times the same step. The step cancels. Slope over slope."
+],
+[
+"g09",
+"Now slide the line up, without tipping it, until it only touches the path. Here, the path has the line's slope. So here, slope over slope is the same as our fraction. On the ruler, that's at about zero point seven. We call it c."
+],
+[
+"g10",
+"Now pull x towards zero. The ruler gets shorter. And c is caught between its ends. It has to go to zero, too. So whatever slope over slope settles on, the fraction settles on the same."
+],
+[
+"g11",
+"That it touches, we only saw. Let's make sure. We hold x still. The line's slope is a fixed number now, called k. From the line to the path, we run an upright thread."
+],
+[
+"g12",
+"How far the path stands above the line, that's the top, minus k times the bottom. We draw it below, as a curve. At the corner, it's zero. At the dot, it's zero again."
+],
+[
+"g13",
+"Same height at both ends. So somewhere between, it's level. That's our c. Level there means, the top's slope is k times the bottom's slope. Divide, and slope over slope is k."
+],
+[
+"g14",
+"To divide, we need a bottom slope that isn't zero there. So we demand that, for every place near the zero. Only at the zero itself, it may fail. Then the bottom can't be zero at x either. Or it would be level on the way."
+],
+[
+"g15",
+"So the answer may climb. The third row settles on one half. Then the second row does. Then the first."
+],
+[
+"g16",
+"And may we go on like that for ever? Only as long as it reads zero over zero. Here, it reads one over two, so we stop. One row more, and the bottom would be zero, and the answer nonsense."
+],
+[
+"g17",
+"This is a famous rule. If you want to look it up, here's its name."
+],
+[
+"h01",
+"x to the tenth, against e to the x. At ten, that's ten thousand million, against about twenty-two thousand. The power is four hundred and fifty-four thousand times as big. Can it still lose?"
+],
+[
+"h02",
+"We can't watch this. Both bars shoot out of the picture. So divide both by e to the x. Then the second bar stays at one. And the first bar shows the ratio."
+],
+[
+"h03",
+"Now let x run. The ratio falls. Near thirty-five point eight, they're level. At fifty, the power has less than two parts in a hundred thousand."
+],
+[
+"h04",
+"Take a stronger power. x to the twentieth. It leads for longer, up to about ninety. To the thirtieth, up to about a hundred and fifty. It loses later each time. But it loses."
+],
+[
+"h05",
+"Why? Both grow past every bound. Infinity over infinity. That's as undecided as zero over zero. But there's no common zero here. Does slope over slope still help?"
+],
+[
+"h06",
+"It does. Here's the idea, as an outline. We start late. So late that slope over slope is already as close to its goal as we ask. From there on, the two gains stand in nearly that ratio, too. By the path we drew."
+],
+[
+"h07",
+"And what they had before that? It's a fixed amount. Against endless gains, it counts for less and less. The full reckoning, with all its fences, we leave out."
+],
+[
+"h08",
+"So, row by row. x to the tenth has the slope ten, x to the ninth. Then ninety, x to the eighth. Every time, the power comes down by one. And e to the x, stays e to the x."
+],
+[
+"h09",
+"After ten rows, there's no x left on top. A fixed number, over something endless. That goes to zero. And so the row above does. And the one above that, up to the first."
+],
+[
+"h10",
+"And x to the two point five? Past one, it lies below x cubed. If the bigger one loses, the smaller one does, too."
+],
+[
+"h11",
+"At the other end stands the natural log. Over x, it's about zero point two three at ten. At a thousand, zero point zero zero six nine. The slopes are one over x, over one. That dies."
+],
+[
+"h12",
+"Even against a weak power it loses. Take x to the p, with any p above zero. Slope over slope tidies up to one, over p times x to the p. That dies as well."
+],
+[
+"h13",
+"So the order is fixed. The log. Then every power above zero. Then e to the x. Each one, in the end, is beaten by the next."
+],
+[
+"h14",
+"But the power was so far ahead! For a while, yes. In the end means, for all large x. Not for the ones we happen to try."
+],
+[
+"i01",
+"x, times the natural log of x, close to zero, from the right. One part goes to zero. The other falls below every bound. Who wins?"
+],
+[
+"i02",
+"At zero point one, it's about minus zero point two three. At a hundredth, minus zero point zero four six. At a thousandth, minus zero point zero zero six nine. It looks as if the zero wins."
+],
+[
+"i03",
+"But our rule wants a fraction. So turn x over. Call one over x, u. Then the log of x is minus the log of u. So we have minus, log u, over u. And u runs out without end. That race, we know. It dies."
+],
+[
+"i04",
+"Next, infinity minus infinity. One over x, minus one over e to the x minus one. Again close to zero, from the right. Two bars, and both shoot out of the picture."
+],
+[
+"i05",
+"At zero point one, it's ten, minus about nine point five zero eight. That leaves zero point four nine two. Closer in, zero point four nine nine. The bars are endless. The piece between them hardly moves."
+],
+[
+"i06",
+"Give both one common bottom. On top, e to the x, minus one, minus x. Below, x times, e to the x minus one. Now it's a fraction. And at zero, it's zero over zero."
+],
+[
+"i07",
+"Slopes, once. Still zero over zero. Slopes, twice. e to the x, over two e to the x, plus x e to the x. At zero, that's one over two."
+],
+[
+"i08",
+"Now powers. One plus c over n, all to the n. The bottom number goes to one, the exponent runs off. With c equal to one, it heads for e. With two, for about seven point three nine. With minus one, about zero point three seven."
+],
+[
+"i09",
+"As long as the base is above zero, a logarithm brings the exponent down in front. n, times the log of one plus c over n. Call c over n, h. Then n is c over h. So we have c, times the log of one plus h, over h."
+],
+[
+"i10",
+"This fraction is the climb of the log, from one, over the step. It heads for the slope at one. And that's one. So the log of our power heads for c. And the power itself, for e to the c."
+],
+[
+"i11",
+"But one, to any power, is one! If it's exactly one, yes. Here, it's only on the way to one, while the exponent runs off. So one form gives three answers. It's open."
+],
+[
+"i12",
+"Zero to the zero. x to the x has the log, x times log x. That goes to zero, as we saw. So x to the x goes to e to the zero. That's one."
+],
+[
+"i13",
+"Now x, to the one over log x. Again, both go to zero. But its log is one over log x, times log x. That's one, at every place. So it's always e. Same form, another answer. Open."
+],
+[
+"i14",
+"Far out, infinity to the zero. x to the one over x heads for one, because log x over x dies. At a thousand, it's one point zero zero seven. But that other power is e out there, too. Open."
+],
+[
+"i15",
+"And zero to the infinity? A small number, times itself, again and again. One tenth, to the tenth, is already one part in ten thousand million. Both pull the same way. It's always zero."
+],
+[
+"i16",
+"It's the same with infinity plus infinity, and infinity times infinity. There's nothing to fight about."
+],
+[
+"i17",
+"So a form is open, when its two parts pull different ways. Then it matters how hard each one pulls. Turn one part over, find one common bottom, or take the logarithm. Each time, the fight becomes a fraction."
+],
+[
+"j01",
+"The rule works so well, that it's often used blindly. So we put up three gates. It must read zero over zero, or infinity over infinity. There must be slopes near the place, and the bottom one not zero. And slope over slope must settle."
+],
+[
+"j02",
+"x plus one, over x plus two, at zero. Put zero in. One half, and we're done. But the blind rule takes slopes. One over one. It says one. That's wrong."
+],
+[
+"j03",
+"Go in, and we see why. At zero, these two lines are not at zero. They stand at one and at two. So their heights aren't made of slopes alone. They had a head start. The first gate is closed."
+],
+[
+"j04",
+"x, plus the sine of x, over x. Far out. The sine never gets past one, in size. So this can't be further from one than one over x. At a hundred, it's zero point nine nine five. It settles on one."
+],
+[
+"j05",
+"But slope over slope is one, plus the cosine of x. That swings between zero and two, for ever, and never gets calmer. The third gate is closed."
+],
+[
+"j06",
+"So our fraction has no limit? It has. We've seen it. The rule only falls silent here. Another way may still give the answer."
+],
+[
+"j07",
+"The last one. The root of x squared plus one, over x. Far out, all gates are open. The slope on top is x over the root. The slope below is one. So the fraction has turned upside down."
+],
+[
+"j08",
+"Use the rule once more. And we're back where we began. Round and round. It's allowed, and it doesn't help."
+],
+[
+"j09",
+"Instead, divide the top and the bottom by x. That leaves the root of one, plus one over x squared. And that heads for one, right away."
+],
+[
+"j10",
+"So with all three gates open, the rule tells the truth. It isn't always the short way."
+],
+[
+"j11",
+"One more job for our tangents, from real life. You borrow a thousand. You pay back a hundred, at the end of each month, for a year. No fees. What rate is that, for each month?"
+],
+[
+"j12",
+"Every month, the debt is multiplied by one plus r. Then a hundred comes off. After the twelfth time, there must be nothing left. So we draw what's left, for each r. And we look for its zero."
+],
+[
+"j13",
+"The r sits inside twelve multiplications. No simple rearranging gets it out. But tangents do. We guess two percent. The first line leads to about two point nine nine. The second, to about two point nine two. And there it stays."
+],
+[
+"j14",
+"So how far can you trust a straight line? Close to home, very far. Far from home, the bend has had time to work. And at a level or an upright place, don't trust it at all, before you've looked."
+],
+[
+"j15",
+"A line needs only a start, and a slope. From one slope, we could tell where a curve is a little later."
+],
+[
+"j16",
+"Now suppose we're told the slope at every moment, and nothing else. Could we get the whole way back?"
+]
+]

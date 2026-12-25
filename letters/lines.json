@@ -1,0 +1,662 @@
+[
+[
+"a01",
+"A ball flies up. We film it, and stop the film. Now it stands still in the air. How fast is it going?"
+],
+[
+"a02",
+"The picture doesn't say. It only shows where the ball is. Let the film run on, and two questions remain."
+],
+[
+"a03",
+"The first one. Say a rule tells us where the ball is, at every time. How fast is it, at one single instant?"
+],
+[
+"a04",
+"And the second goes the other way. Say we know where it starts. And at every instant, how fast it goes, and which way. Where is it?"
+],
+[
+"a05",
+"Calculus is there to answer these two. But a film has far too many instants to ask them one by one. We need a way to ask about all of them at once. And that begins with a trick."
+],
+[
+"a06",
+"Think of a number. Double it. Add six. Halve that. Now take away the number you thought of. You have three."
+],
+[
+"a07",
+"Take seven. Fourteen. Twenty. Ten. And three. Take ten. Twenty. Twenty-six. Thirteen. And three."
+],
+[
+"a08",
+"Does it need whole numbers? Try two and a half. Five. Eleven. Five and a half. Three. And a hundred? Three again."
+],
+[
+"a09",
+"Four numbers, and each time a three. But what will the fifth one do? Even four hundred tries say nothing sure about the next. And we can't try them all."
+],
+[
+"a10",
+"So we don't try. We put the number in a bag, and close it. Nobody can see what's inside."
+],
+[
+"a11",
+"Double it. Now there are two bags, with the same number in each. Add six. That's six marbles, beside the bags."
+],
+[
+"a12",
+"Halve it. One bag to the left, one to the right. Three marbles here, three marbles there. And one side leaves."
+],
+[
+"a13",
+"Take away the number you thought of. That's the bag. Three marbles are left. And we never opened the bag."
+],
+[
+"a14",
+"That's why it's always three. No step ever asked what was in the bag. So it can be any number you like."
+],
+[
+"a15",
+"Drawing bags takes long. So let's write a letter in place of the bag. We call it x. Two bags are two x."
+],
+[
+"a16",
+"The letter isn't a secret. It's a place, kept free for a number."
+],
+[
+"a17",
+"Here's such a place, on a price list. The crate costs four. Each apple costs three. One apple makes three times one, plus four. Two apples make three times two, plus four."
+],
+[
+"a18",
+"Then three apples. Lay the lines on top of each other. Everything stays sharp, except in one place. That's where x goes. Three x, plus four."
+],
+[
+"a19",
+"Drop in ten. Three times ten, plus four, is thirty-four. One line does the work of an endless list."
+],
+[
+"a20",
+"And three x, when x is five? Not thirty-five. A number right beside a letter means times. Three times five is fifteen. Between two figures we keep the dot, because thirty-five already means something else."
+],
+[
+"b01",
+"Could one line hold the whole flight of our ball? Here are five pictures, one each second. It starts at zero metres. Then it's at fifteen. Then twenty. Then fifteen. And after four seconds, it's on the ground again."
+],
+[
+"b02",
+"We leave out the air, and we round a little, so the numbers stay friendly. What we want is one line, that gives all these heights."
+],
+[
+"b03",
+"But a line with several steps can be read in two ways. Two, plus three, times four. What is that?"
+],
+[
+"b04",
+"From left to right, it's five times four. Twenty. Or times first, then it's two plus twelve. Fourteen. We have to settle on one."
+],
+[
+"b05",
+"We settle on times first. So here are three rows of four. And two more dots beside them. Fourteen."
+],
+[
+"b06",
+"Why times first? It's an agreement, and a handy one. Think of a bill. Two for the bag, and three cakes at four each. Nobody would add the bag to the cakes first."
+],
+[
+"b07",
+"And if we do mean the other one? Then we put a bracket round two plus three. It says, this whole thing is one number. Use it as one. Now there are five rows of four. Twenty."
+],
+[
+"b08",
+"Letters have the same trap. Take three x. For x, we put in one plus four. Without a bracket, the three catches only the one. Three plus four. Seven."
+],
+[
+"b09",
+"With a bracket, it catches both. Three times five. Fifteen. So whatever goes in for a letter, brings its own bracket."
+],
+[
+"b10",
+"A long fraction line does that job, too. Remember the trick. Two x, plus six, and all of it halved. The line runs under the whole of it, so the whole of it is one number."
+],
+[
+"b11",
+"Now back to the ball. All its heights are made of fives. No fives, three fives, four fives, three fives, no fives."
+],
+[
+"b12",
+"And three is one times three. Four is two times two. Three is three times one. The first number is the seconds gone. The second is the seconds left."
+],
+[
+"b13",
+"The seconds gone keep changing, so they get a letter. t, for time. And what's left of the four seconds, is four minus t."
+],
+[
+"b14",
+"Five, times t, times four, minus t. Try one second. That's twenty, minus one. Nineteen. But the ball is at fifteen. What went wrong?"
+],
+[
+"b15",
+"The four and the t belong together. Seconds left is one number. So it needs a bracket. Five, times one, times three. Fifteen. That fits."
+],
+[
+"b16",
+"Beside a letter or a bracket, the dots may go. Five t, bracket, four minus t."
+],
+[
+"b17",
+"We made this line from five pictures. Now test it on one it hasn't seen. After half a second. Five, times one half, times three and a half. Eight point seven five. And there is the ball."
+],
+[
+"b18",
+"It even answers where we took no picture. After zero point seven seconds, eleven point five five metres."
+],
+[
+"b19",
+"So is the rule true? It fits our film. That's all we know so far. Why a thrown ball has to follow it, is a question for later."
+],
+[
+"c01",
+"We'd like to tie the height to our rule, with an equals sign. But what does that sign say? Many of us learned it on a calculator. Press it, and out comes the answer."
+],
+[
+"c02",
+"So you see lines like this one. Three plus four is seven. Plus one is eight. The eight is right. But read what it says."
+],
+[
+"c03",
+"Give each part a bar. Three plus four is seven long. Seven plus one is eight long. And eight is eight. The first two bars don't match."
+],
+[
+"c04",
+"So this line says that three plus four is eight. An equals sign doesn't mean, here comes the answer. It means, both sides are the same number."
+],
+[
+"c05",
+"Now with a letter. x plus two, equals five. We slide x. The upper bar grows. The lower one stays. And they match at one place only. When x is three."
+],
+[
+"c06",
+"x plus x, equals two x. Slide again. Both grow together, and match all the way. This one is true for every x."
+],
+[
+"c07",
+"And y, equals three x plus four. y is a new name. It has no number of its own. It takes whatever the other side gives."
+],
+[
+"c08",
+"One line is true for one x. One is true for every x. And one gives a name. But the sign says the same thing in all three. Both sides are the same number."
+],
+[
+"c09",
+"The letters do different jobs, too. Back to the apples. Let m be the price of one apple, and b the price of the crate. Then we pay m x, plus b."
+],
+[
+"c10",
+"In our shop, m is three, and b is four. The shop holds them still, while x runs. Turn m to five, and it's another shop. There, x can run again."
+],
+[
+"c11",
+"Now we hold something else. We've paid thirty-four. y is fixed. How many apples was that? We hunt for the x that fits. Ten. Here, x is an unknown."
+],
+[
+"c12",
+"How can you tell which letter does which job? Not from the letter. Only from the story round it. So we'll say it, each time."
+],
+[
+"c13",
+"Now the ball. y, the height, equals five t, bracket, four minus t. t runs, and y follows. The four is held still by this throw. It lands after four seconds."
+],
+[
+"c14",
+"A harder throw lands later. Say, after five seconds. Then a five goes into the bracket. The five in front stays the same. We only assume that here. A later film shows why."
+],
+[
+"c15",
+"Sometimes we need two moments at once. Then they get name tags. t one, and t two. The little number multiplies nothing. It only says which. After one second, and after three, the ball is at fifteen metres."
+],
+[
+"d01",
+"In our rule, t stands in two places. What do the two do to each other? We'd have to get into the bracket. But we can't work out four minus t, while we don't know t."
+],
+[
+"d02",
+"So we need a picture of times, that doesn't wait for the number. It starts with a square, one metre wide, and one metre high. That's one square metre."
+],
+[
+"d03",
+"Fill a rectangle with them. Three in a row. Two rows. So six. How many squares fit in, that's called the area."
+],
+[
+"d04",
+"What if the sides aren't whole? Two and a half, by one and a half. The big squares stick out. So we take smaller ones, half a metre wide."
+],
+[
+"d05",
+"Five in a row, three rows, makes fifteen. Four small ones make a big one. So that's fifteen quarters, three point seven five. And two point five, times one point five, is the same. Area is side times side."
+],
+[
+"d06",
+"It works backwards, too. Divide the area by one side, and you get the other. Only, that side mustn't be zero."
+],
+[
+"d07",
+"Now cut it, and push the two parts away from each other. No square got lost. Together, it's still three point seven five."
+],
+[
+"d08",
+"That's all we need. Three times, bracket, x plus two. A rectangle, three high. It's x wide, and then two more. We cut where x ends."
+],
+[
+"d09",
+"The left piece is three x. The right piece is three times two, six. Slide x. Both stay right. We never had to know it."
+],
+[
+"d10",
+"So three times the bracket, is three x, plus six. The three goes to each part. That's called opening the bracket."
+],
+[
+"d11",
+"Can we also put pieces together? Three x, and two x. One strip is three high, one is two high. Both are x wide. So they stack up to five x. Whatever x is."
+],
+[
+"d12",
+"And three x, plus two? Is that five x? The two is one high, and two wide. Slide x. When x is two, the widths match. But a little further, they don't. So three x plus two stays as it is."
+],
+[
+"d13",
+"Now a minus, in front of a bracket. Ten, minus, bracket, five minus two. We want to take away less than five. Take all five, and that's two too many. So two come back. Seven."
+],
+[
+"d14",
+"With letters, it's the same. Minus, bracket, a minus b, is minus a, plus b. The minus turns every sign in the bracket."
+],
+[
+"d15",
+"And if a side is negative? Then there's no rectangle. But from arithmetic, we know the rule still holds. Minus three, times, bracket, five minus two. That's minus three times three, minus nine. Opened, it's minus fifteen, plus six. Minus nine, too."
+],
+[
+"d16",
+"Now open the ball's bracket. A rectangle, four wide, and five t high. We cut off a piece, t wide. What's left is four minus t wide. That's our rule."
+],
+[
+"d17",
+"The whole one was twenty t. The slice is five t, times t. So the height is twenty t, minus five t times t."
+],
+[
+"d18",
+"Check it with the film. After one second, twenty minus five. Fifteen metres. After three, sixty minus forty-five. Fifteen again. The area is only our picture. What it stands for, is metres of height."
+],
+[
+"e01",
+"Where is the ball, half a second later? Then t plus one half goes in, wherever t stood. With its bracket. And at the end, we get t plus one half, times t plus one half."
+],
+[
+"e02",
+"A number times itself has a short name. Three times three makes a square. So we say three squared, and write a small two. Two threes, multiplied. And t times t is t squared."
+],
+[
+"e03",
+"Here's a tempting idea. Three plus one, squared, is three squared, plus one squared. Try it. On the left, four times four. Sixteen. On the right, nine plus one. Ten. Six are missing."
+],
+[
+"e04",
+"Where are they? Inside the big square, here's the three by three. And in the corner, the one by one. But two strips are left over. Three each. There are the missing six."
+],
+[
+"e05",
+"Now with letters. The side is x, and a small extra piece, called h. Slide it. The strips stay x times h. The corner is h times h. So x plus h, squared, is x squared, plus two x h, plus h squared."
+],
+[
+"e06",
+"The middle part is the one that gets forgotten. But x meets h twice. Once along the top, and once along the side."
+],
+[
+"e07",
+"It also works without a picture. Take two sums. a plus b. And c plus d. Multiply them. For a moment, we hold the second bracket shut. It's one number. So it goes to a, and to b."
+],
+[
+"e08",
+"Then we open it as well. a meets c, and a meets d. b meets c, and b meets d. Every part meets every part."
+],
+[
+"e09",
+"And with a minus? A square with side five, and we want one less. We take off a strip here. And a strip there. But they cross in the corner. We took that away twice. So we put it back, once."
+],
+[
+"e10",
+"Twenty-five, minus ten, plus one, is sixteen. Four squared. So x minus h, squared, is x squared, minus two x h, plus h squared."
+],
+[
+"e11",
+"The picture only knows lengths. But opening the bracket twice gives the same line. Minus h meets minus h, and that makes plus h squared. So it's true for negative numbers, too."
+],
+[
+"e12",
+"Now the ball again, every half second. How much does it gain, from one picture to the next? Eight point seven five. Six point two five. Three point seven five. One point two five. Then it sinks. Minus one point two five."
+],
+[
+"e13",
+"And how do these steps change? Two and a half less. Two and a half less. And again. Is that always so? We only have nine pictures."
+],
+[
+"e14",
+"This is a job for a letter. t is any moment. Half a second later, it's t plus one half. We square that. t squared. Twice t times one half, so one t. And one quarter."
+],
+[
+"e15",
+"So the new height is twenty t, plus ten. Minus five t squared, minus five t, minus one point two five."
+],
+[
+"e16",
+"Take away the old height. That's twenty t, minus five t squared. The twenty t meet, and leave. The t squared meet, and leave. And ten minus one point two five is eight point seven five. What's left is eight point seven five, minus five t."
+],
+[
+"e17",
+"So that's the gain, in the next half second. When t is zero, it's eight point seven five. When t is one, it's three point seven five. As in our row."
+],
+[
+"e18",
+"Now let t grow by one half. Then five t grows by two and a half. So the gain is two and a half less. No matter where we start. Not for nine pictures. For every t there is."
+],
+[
+"e19",
+"Careful, though. We've proved it for the rule. That a real ball follows the rule, still rests on the film."
+],
+[
+"f01",
+"Fifty-one times fifty-one, minus forty-nine times forty-nine. In your head. There's a way to see it."
+],
+[
+"f02",
+"Until now, we've opened brackets. But opening also hides something. Look at twenty t, minus five t squared. Can you see that it's zero after four seconds? With the bracket, you could. So we want the way back."
+],
+[
+"f03",
+"Start small. A square, five by five. Cut a two by two out of its corner. Twenty-five minus four leaves twenty-one. But it's an L now. Side times side won't work."
+],
+[
+"f04",
+"So we cut the L once. Turn this arm, and put it on the end of the other. Now it's a rectangle. Three high, and seven wide. Twenty-one."
+],
+[
+"f05",
+"The three is five minus two. The seven is five plus two. Try another corner. It's always the difference, times the sum."
+],
+[
+"f06",
+"So with a for the big side, and b for the small one. a squared, minus b squared, is a minus b, times a plus b."
+],
+[
+"f07",
+"And now our two numbers. Their difference is two. Their sum is a hundred. So two hundred. In your head."
+],
+[
+"f08",
+"Check it with letters. a squared, plus a b, minus b a, minus b squared. The two in the middle are the same number, once added, and once taken away. They leave."
+],
+[
+"f09",
+"And a squared, plus b squared? The middle only leaves when one bracket has a plus, and the other a minus. But then the last sign is a minus. So a sum of two squares doesn't split like this."
+],
+[
+"f10",
+"Here's another way back. x squared, plus five x. An x by x square, and a rectangle, five by x. They share a side, x. Turn them, until these sides meet. Now it's one rectangle. x high, and x plus five wide."
+],
+[
+"f11",
+"We pulled out the x, because both parts had it. With six x, plus nine, both have a three. So it's three times, bracket, two x plus three. Things that are multiplied are called factors. We pulled out a shared factor."
+],
+[
+"f12",
+"Is it right? Open it again. Three times two x, six x. Three times three, nine. There's always this check."
+],
+[
+"f13",
+"Now x squared, plus x. Pull out the x. What stays behind of the second one? Not nothing. x is x times one. So a one stays. x, times x plus one."
+],
+[
+"f14",
+"And do you remember these three? Two strips, x by h, and a small corner. All of them are h high, if we turn one. In a row, they make h, times two x plus h. Keep that one. We'll need it soon."
+],
+[
+"f15",
+"And the ball. Twenty t, minus five t squared. Both have five t in them. Pull it out, and there it is again. Five t, times four minus t. Zero at the start, and zero after four seconds."
+],
+[
+"g01",
+"A letter may be any number. So it may also be zero. In a sum, that does no harm. But what if it stands at the bottom of a fraction?"
+],
+[
+"g02",
+"First, what is a fraction? Take a bar, and cut it into three equal parts. Light up two. That's two thirds. A line marks how far the light goes."
+],
+[
+"g03",
+"Now cut each part into five. That makes fifteen parts, and ten are lit. The line hasn't moved. So two thirds, and ten fifteenths, are the same number."
+],
+[
+"g04",
+"There are five times as many parts, but each is five times as small. So you may multiply top and bottom by the same number. That's times five fifths, and five fifths is one. Only zero is not allowed."
+],
+[
+"g05",
+"May you also add the same number to both? Two plus five, over three plus five. Seven eighths. The line jumps. That's another number."
+],
+[
+"g06",
+"Now to dividing. Six divided by two asks, how many twos make six? One. Two. Three. And three times two is six again. Dividing undoes times."
+],
+[
+"g07",
+"Six divided by zero. So the piece has no length at all. Lay down one. Lay down ten. Lay down a thousand. The end doesn't move. No number, times zero, gives six. So there's no answer."
+],
+[
+"g08",
+"Isn't the answer endless, then? Six over a tenth is sixty. Six over a hundredth is six hundred. It grows and grows. But six over minus a hundredth, is minus six hundred. From the two sides, it runs off in opposite directions. No number waits there."
+],
+[
+"g09",
+"And zero divided by zero? Now the target is at zero, too. Lay down five pieces. We're there. Seven pieces. Also there. Every number fits."
+],
+[
+"g10",
+"So these are two different troubles. Six over zero has no answer. Zero over zero has too many. And both have one cause. Times zero turns every number into zero. So nothing tells us the way back."
+],
+[
+"g11",
+"That's why, when a letter stands at the bottom, we say what it mustn't be. Here, x is not zero. And what happens when a bottom comes close to zero? That will be a big question, later on."
+],
+[
+"h01",
+"Six plus two, over two. There's a two at the top, and a two at the bottom. So strike them out. Six is left. That was quick. And it's wrong."
+],
+[
+"h02",
+"Eight over two is four. The six is too long. So something here wasn't allowed. But what?"
+],
+[
+"h03",
+"Lay out the eight. Two rows, and in each row three, and one more. Halving keeps one whole row. Three, plus one. Four. So halving takes half of each part."
+],
+[
+"h04",
+"Now write it that way. Two times, bracket, three plus one, over two. Here the two stands in front of everything. It's a factor of the whole top. Two over two is one. And times one changes nothing. So the twos may leave. That's called cancelling."
+],
+[
+"h05",
+"In six plus two, the two was only one part of a sum. The six is not multiplied by it. So the whole top has no factor two in front, and nothing that turns into one."
+],
+[
+"h06",
+"Now a question that will come back all through this course. A square has side three. We let it grow, to side five. From nine to twenty-five. Sixteen more. The side grew by two. So that's eight, for each one of side."
+],
+[
+"h07",
+"Let it grow only one half. Then it's twelve point two five. Three point two five more, for one half of side. For a whole one, that would be six and a half. So it depends on how far we go."
+],
+[
+"h08",
+"So let's use letters. The side is x, and it grows by h. Then the square grows by two strips, and a corner. How much is that, for each one of side? We share it out. We divide by h."
+],
+[
+"h09",
+"We've seen these three pieces before. In a row, they're h high, and two x plus h wide. So h is a factor of the whole top. h over h is one. And two x plus h is left."
+],
+[
+"h10",
+"But one thing has to stay beside it. h is not zero. Or we'd have divided by zero. The new line would even take a zero. The old one doesn't. Everywhere else, they agree."
+],
+[
+"h11",
+"Test it. x is three, and h is two. Six plus two is eight. As we counted. And if you strike the h only in the first part? Then you get two x, plus h squared. That's ten. Caught."
+],
+[
+"h12",
+"But try it with h as one. Both give seven. The mistake slips through. So a test with numbers can catch a mistake. It can never prove that there is none."
+],
+[
+"h13",
+"A letter can. Here's the trick from the start. Two x, plus six, over two, minus x. Pull out the two. Two times x plus three, over two. The twos cancel. x plus three, minus x. Three."
+],
+[
+"h14",
+"Three short lines. And they hold for every number there is. That's what a letter can do, that a number can't."
+],
+[
+"i01",
+"One half, plus one third. Add the tops. Two. Add the bottoms. Five. So two fifths. But wait. Two fifths is less than the half we started with. We added something, and got less?"
+],
+[
+"i02",
+"The trouble is, the pieces have different sizes. And we can only count pieces of one size. So we cut finer. The half into three. The third into two. Now all of them are sixths."
+],
+[
+"i03",
+"Three of them, and two of them. Five sixths."
+],
+[
+"i04",
+"Now one third becomes one over x. x is not zero. What size fits both? Pieces of one over two x. The half, times x at top and bottom, is x over two x. The other one, times two, is two over two x. Together, x plus two, over two x."
+],
+[
+"i05",
+"Put three in for x. Three plus two, over six. Five sixths. Our first picture is back."
+],
+[
+"i06",
+"Now we ask it the same as the square. Take one over x. Let x grow by h. How much does it change? That's the new one, minus the old one."
+],
+[
+"i07",
+"With numbers first. x is two, and h is one. One third, minus one half. In sixths, that's two, minus three. One is missing. Minus one sixth. So it got smaller."
+],
+[
+"i08",
+"And with letters? We need one bottom for both. x, times x plus h. So the first fraction gets an x, top and bottom. The second gets x plus h, top and bottom."
+],
+[
+"i09",
+"At the top stands x, minus, bracket, x plus h. The minus reaches both. x, minus x, minus h. The x leaves. So it's minus h, over x times x plus h."
+],
+[
+"i10",
+"With two and one, that's minus one, over two times three. Minus one sixth. It fits."
+],
+[
+"i11",
+"And how much is that, for each one of x? Again, we divide by h. Now a fraction stands on top of another line. So we'd better see how fractions multiply, and divide."
+],
+[
+"i12",
+"Two thirds of four fifths. Take a square, one by one. Cut it into five, this way. Four are lit. Cut it into three, that way. Keep two of those. Eight small fields, out of fifteen. So top times top, and bottom times bottom."
+],
+[
+"i13",
+"Now two, divided by one third. How many thirds fit into two? Three in the first, three in the second. Six. So dividing can make a number bigger. Small pieces fit in many times."
+],
+[
+"i14",
+"And two divided by two thirds? The pieces are twice as big, so half as many fit. Three. That's the same as two, times three halves. The second fraction, turned over."
+],
+[
+"i15",
+"Why turned over? Write it as a stack. Two, over two thirds. Multiply top and bottom by three halves. At the bottom, two thirds times three halves is six sixths. That's one. And what stays at the top, is two times three halves."
+],
+[
+"i16",
+"We do the same with our stack. Minus h, over x times x plus h. And all that over h. Multiply top and bottom by x times x plus h. The small line at the top goes away. And at the bottom, there's h, times x, times x plus h."
+],
+[
+"i17",
+"Now h is a factor above, and below. It cancels. Minus one, over x times x plus h. And beside it, still, h is not zero. Keep this one. It will come back."
+],
+[
+"j01",
+"x times x, is x squared. What about three of them? Make a chain. Each link is one factor x. Three links, so we write a small three. It counts the links. It's called the exponent."
+],
+[
+"j02",
+"It isn't times three. Two, with the exponent three, is two times two times two. Eight. Two times three would be six."
+],
+[
+"j03",
+"Now join a chain of three, to a chain of two. That's five links. So when we multiply, the exponents add."
+],
+[
+"j04",
+"And x to the three, all squared? That's the chain of three, two times. Six links. Here the exponents multiply. And x times y, squared? Then each comes twice. x squared, times y squared."
+],
+[
+"j05",
+"But with a plus in between, nothing joins. Let x be two. Eight, plus four, is twelve. But chains of twos give two, four, eight, sixteen. Never twelve. So x to the three, plus x squared, stays as it is."
+],
+[
+"j06",
+"Now divide. Five links on top, two at the bottom. x is not zero. One pair makes one, and leaves. Another pair leaves. Three links are left. Five minus two. So the exponents are taken away from each other."
+],
+[
+"j07",
+"And two links, over five? Two minus five is minus three. But what are minus three links? You can't lay them down. So has the counting broken?"
+],
+[
+"j08",
+"Look at the powers of two. Sixteen, eight, four, two. The exponent goes four, three, two, one. Each step down takes one from it, and halves the number. So keep going. Zero gives one. Minus one gives a half. Then a quarter. Then an eighth."
+],
+[
+"j09",
+"So two, with the exponent minus three, isn't a negative number. It's one eighth. The minus sits on the counting. It says, turn it over. One over two to the three."
+],
+[
+"j10",
+"Does the chain say the same? Two links, over five. Two pairs leave. On top a one is left. At the bottom, three links. One over x to the three. So yes."
+],
+[
+"j11",
+"Why do we choose it like this? We want one rule to stay true. Joining adds the exponents. So x to the zero, joined to x to the three, has to give x to the three again. Then x to the zero must be one. As long as x is not zero."
+],
+[
+"j12",
+"And minus three with three makes zero. So x to the minus three, times x to the three, has to be one. Then it must be one over x to the three. No other choice would keep the rule."
+],
+[
+"j13",
+"Watch where the exponent sits. Minus three squared. The two sees only the three. So minus nine. With a bracket, it sees the minus as well. Minus three, times minus three. Nine."
+],
+[
+"j14",
+"And zero to the zero? Every other number, to the zero, is one. But zero squared is zero, and zero to the three is zero. The two rules pull in different directions. So neither one settles it. In long formulas, it's read as one. That's an agreement."
+],
+[
+"j15",
+"You'll meet lines with letters all over. In a table on a computer, one cell says, take the number next to me, times three, plus four. Copy it down a thousand rows, and it works in each. Because it never asks which number is there."
+],
+[
+"j16",
+"And our ball has a line, too. Twenty t, minus five t squared. Give it a time, and it gives you the height. But now ask it the other way round. When is the ball at fifteen metres?"
+],
+[
+"j17",
+"From the film, we know two answers. After one second, and after three. The rule should find them both. But take care. There's a step that looks perfectly fine, and it loses an answer."
+]
+]

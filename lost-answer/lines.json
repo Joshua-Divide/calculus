@@ -1,0 +1,890 @@
+[
+[
+"a01",
+"Here's a thrown ball. It leaves the ground, climbs, and lands. So it's on the ground twice."
+],
+[
+"a02",
+"We ask its rule for both moments. We make two steps, and each one looks right. And one of the two answers is gone."
+],
+[
+"a03",
+"Which step ate it? And how can we trust any step at all?"
+],
+[
+"a04",
+"Let's do it slowly. The rule of the last film. The height, called y, is twenty t, minus five t squared. The letter t stands for the seconds since the throw."
+],
+[
+"a05",
+"So far we put in a time, and out came a height. Now we know the height. On the ground, it's zero. We want the time."
+],
+[
+"a06",
+"Twenty t, minus five t squared, is zero. So the two parts are equally big. Twenty t equals five t squared."
+],
+[
+"a07",
+"Five t squared is five, times t, times t. So there's a t on both sides. Divide both by t."
+],
+[
+"a08",
+"Twenty is left here, five t there. So t is four."
+],
+[
+"a09",
+"And yes, after four seconds the ball lands. The last frame nods."
+],
+[
+"a10",
+"But look at the first frame. At zero seconds the ball was on the ground, too. Put in zero, and it fits. Zero equals zero."
+],
+[
+"a11",
+"Every step looked right, and an answer is missing. To find the thief, we must know what a step does."
+],
+[
+"a12",
+"Take an easier line. Three x, plus four, is thirty-four. Two names for one number. So two bars of the same length."
+],
+[
+"a13",
+"What do we want? The x, alone. But things were done to it. First times three. Then plus four."
+],
+[
+"a14",
+"We undo them, the last one first. Shoes come off before socks."
+],
+[
+"a15",
+"Cut four off both bars. The ends still agree. Three x is thirty."
+],
+[
+"a16",
+"Now split both into three equal parts, and keep one of each. x is ten."
+],
+[
+"a17",
+"That's all a step is. Equal things stay equal, if the same is done to both."
+],
+[
+"a18",
+"You may have learned it another way. Bring the four over, and change its sign."
+],
+[
+"a19",
+"But nothing jumps. We take four from both sides. Here, it cancels the plus four. There, it leaves a minus four."
+],
+[
+"a20",
+"Ten, we could have guessed. In a line full of letters, nobody can guess. But the same two cuts still work. y is m times x, plus b. The unknown is x. All the others are held still."
+],
+[
+"a21",
+"Take b from both sides. Then divide both by m."
+],
+[
+"a22",
+"One thing we must add. m may not be zero, for nobody can divide by zero."
+],
+[
+"a23",
+"Put the numbers back. Thirty-four, minus four, over three. Ten again."
+],
+[
+"b01",
+"The throw at zero seconds is still lost. Before we hunt for the thief, let's find a way that keeps both answers."
+],
+[
+"b02",
+"A small case first. x squared is three x. Take three x from both sides, so that one side is zero."
+],
+[
+"b03",
+"And pull out the x that both parts share. x, times x minus three, is zero."
+],
+[
+"b04",
+"A product is a rectangle. One side is x. The other is three shorter."
+],
+[
+"b05",
+"Let x be five. Five by two, that's an area of ten. Let it slide down to four. Four by one."
+],
+[
+"b06",
+"At three, one side closes. No width, no area. Zero."
+],
+[
+"b07",
+"Go on, below three. Now x minus three is negative. The side comes out again, pointing the other way."
+],
+[
+"b08",
+"At one, it's one times minus two. The picture still shows one and two. But the product is minus two, so its bar points down."
+],
+[
+"b09",
+"And at zero, the other side closes. Zero again. So there are two answers. Three, and zero."
+],
+[
+"b10",
+"Does it have to be zero on the right? Try five. Two sides, any lengths we like, and an area of five."
+],
+[
+"b11",
+"One by five. Two by two and a half. Ten by one half. And so on, without end. From a five, we learn nothing about the sides."
+],
+[
+"b12",
+"Only zero forces one of them to close. For if one side isn't zero, we may divide by it. And then the other side is zero."
+],
+[
+"b13",
+"Now the ball. Twenty t, minus five t squared. Both parts share five t. What's left in the bracket is four minus t."
+],
+[
+"b14",
+"So either t is zero. Or four minus t is zero, and then t is four. Both frames light up."
+],
+[
+"b15",
+"Then what was wrong with dividing by t? It's only allowed if t isn't zero. And zero was one of the answers. That step threw it out, without a word."
+],
+[
+"c01",
+"So a product that's zero gives its answers away. Let's ask for more. When is the ball fifteen metres up?"
+],
+[
+"c02",
+"Twenty t, minus five t squared, is fifteen. We need a zero. So bring everything to one side."
+],
+[
+"c03",
+"Now all three parts share a five. Divide by it. Five isn't zero, so nobody gets lost. t squared, minus four t, plus three, is zero."
+],
+[
+"c04",
+"And here we're stuck. The three parts share nothing more. And we still have no product."
+],
+[
+"c05",
+"Let's learn it on tiles first, with plus signs only. x squared, plus five x, plus six."
+],
+[
+"c06",
+"We want a product. So these tiles have to make one rectangle."
+],
+[
+"c07",
+"Four strips here, one strip there. The corner between them has room for four small squares. We have six. Two are left over."
+],
+[
+"c08",
+"Then two strips here, and three there. The corner needs two times three. Six. It closes."
+],
+[
+"c09",
+"Read off the sides. x plus two, and x plus three."
+],
+[
+"c10",
+"So how do we find the two numbers? Call them p and q, and open the brackets."
+],
+[
+"c11",
+"The strips add up. p plus q. The corner multiplies. p times q. So look for two numbers, with the sum in the middle, and the product at the end."
+],
+[
+"c12",
+"Back to the ball. The sum must be minus four, the product three."
+],
+[
+"c13",
+"One and three? The product fits. But the sum is plus four. Take minus one, and minus three. The product is three again, and the sum is minus four."
+],
+[
+"c14",
+"So it's t minus one, times t minus three. And a product that's zero, we can read. t is one, or t is three."
+],
+[
+"c15",
+"After one second, on the way up. After three, on the way down. Both times, fifteen metres."
+],
+[
+"c16",
+"Does that always work? x squared, plus five x, plus five."
+],
+[
+"c17",
+"One times five is five, but the sum is six. Minus one, and minus five, make minus six. There are no other whole numbers. The corner never closes."
+],
+[
+"c18",
+"Does that mean there's no answer? No. It only means that this road ends here. A later film brings a road that always decides."
+],
+[
+"d01",
+"We could check our answers by putting them in. Could we check a whole rule that way? One that claims to hold for every number?"
+],
+[
+"d02",
+"Here's a claim. For every x, x squared is two x."
+],
+[
+"d03",
+"Zero walks through. Zero equals zero. Two walks through. Four equals four."
+],
+[
+"d04",
+"It looks good. Then comes three. Nine, and six. The gate falls. One failure is enough."
+],
+[
+"d05",
+"Then let's test more, before we believe. Would that save us? Look at this one. x, times x minus one, times x minus two, is zero."
+],
+[
+"d06",
+"Zero passes. One passes. Two passes. Three tests, no failure. And three gives six."
+],
+[
+"d07",
+"We could hang on one more bracket, x minus three. That buys one more pass, and then it falls at four. However long the list of tests, some false claim passes them all."
+],
+[
+"d08",
+"Now change the sign on the gate. There is an x, with x squared equal to two x. That's a much smaller promise. The first one that fits is enough, and it stands."
+],
+[
+"d09",
+"So how can anybody promise something for every number? Try this claim. x plus one, squared, is x squared, plus two x, plus one."
+],
+[
+"d10",
+"We don't let the numbers in one by one. We send in the closed bag. Any number may be inside."
+],
+[
+"d11",
+"The square of the bag. The bag, once more the bag, and one. Both sides end in the same pieces. And nobody opened the bag."
+],
+[
+"d12",
+"The gate opens, and the whole queue walks through, untested. That's a proof. We used nothing special about the number, so it holds for each one."
+],
+[
+"d13",
+"Then what are examples good for? To understand. To find a rule. And to knock down a false one. Not to finish a proof."
+],
+[
+"d14",
+"One more kind of sentence. If this, then that. Take whole numbers, as rows of tiles. A number is even, if its tiles go into pairs. Six does. Eight does."
+],
+[
+"d15",
+"Now sort them into fours. Eight works. Six leaves two over. So eight can be divided by four, and six can't."
+],
+[
+"d16",
+"Every four is two pairs. So if a number goes into fours, then it's even. One region lies inside the other."
+],
+[
+"d17",
+"From inside to outside is safe. But turn the sentence round. If it's even, then it goes into fours? Six says no. An if-then doesn't have to run backwards."
+],
+[
+"e01",
+"That's the clue to our thief. A step says, if this line is true, then the next one is. But can we walk back?"
+],
+[
+"e02",
+"Start with the shortest line there is. x is three. Now square both sides. That's allowed, it's the same on both."
+],
+[
+"e03",
+"x squared is nine. But now minus three fits, too. We did nothing wrong, and a stranger came in."
+],
+[
+"e04",
+"Let's watch the step itself. On the left, all numbers, as dots. In the middle, the step. On the right, what comes out."
+],
+[
+"e05",
+"Times itself. Three goes to nine. And minus three goes to nine as well. They land on one dot. Send nine back, and it can't tell where it came from."
+],
+[
+"e06",
+"Plus four. Every dot moves along by four, and all of them stay apart. Each one finds its way back. This step is safe."
+],
+[
+"e07",
+"Times zero. Now all of them fall onto zero. After that, nobody knows anything."
+],
+[
+"e08",
+"And now the thief, in slow motion. From twenty t equals five t squared, to twenty equals five t. Divide by t."
+],
+[
+"e09",
+"Every time may pass, except one. At zero, there's no way through, because nothing is divided by zero. So zero stays behind. That's how the answer got lost."
+],
+[
+"e10",
+"Walk the other way, times t. Then zero slips in. A lost answer in one direction, an invented one in the other."
+],
+[
+"e11",
+"So here's what we can trust. A step that can be undone keeps every answer, and adds none. A step that can't be undone may lose one, or bring in a stranger."
+],
+[
+"e12",
+"Is squaring forbidden, then? No. Every true answer survives it. It may only bring company. The same goes for times t. So after such a step, we send each answer back to the very first line."
+],
+[
+"e13",
+"Three is three. It stays. Minus three isn't three. The stranger goes."
+],
+[
+"f01",
+"Minus three was a stranger there. But it's a number. Where does it live? No bar is shorter than nothing."
+],
+[
+"f02",
+"So lay the bar down, and stretch it to a line, right across the screen. One place on it is called zero. And one step is called one."
+],
+[
+"f03",
+"Now walk. One, two, three. Always the same step. Then turn round, and walk back, past zero. Minus one, minus two."
+],
+[
+"f04",
+"Which is greater, minus five or minus two? On this line, further right means greater. Minus two stands right of minus five. So it's the greater one."
+],
+[
+"f05",
+"But isn't five a bigger debt than two? It is. Its distance from zero is bigger. The number is smaller. Those are two different questions."
+],
+[
+"f06",
+"What's between the steps? Go in, between one and two. There's one point five. Go in again. One point four two. We never run out of new places."
+],
+[
+"f07",
+"And how do we write a move, from one place to another? From two to five, that's an arrow, three long, to the right. Five minus two. The end, minus the start."
+],
+[
+"f08",
+"Swap the ends. From five to two. Two minus five, minus three. The same length, but it points left. The sign tells the direction."
+],
+[
+"f09",
+"And the change is exactly what we add to the start. Five, plus minus three, is two. We stand at the end."
+],
+[
+"f10",
+"Now hold the start still, and pull the end. The start is x. The move is h. So the end is always called x, plus h."
+],
+[
+"f11",
+"Pull it back, through the start. The move shrinks to nothing, and comes out on the other side. At minus zero point one, the end stands at zero point nine. It's still called x, plus h."
+],
+[
+"f12",
+"The ball, once more. After three seconds, it's at fifteen metres. After four, at zero. Zero minus fifteen. Its height changed by minus fifteen metres."
+],
+[
+"f13",
+"And for times, we take the later one, minus the earlier. Four minus three. One second."
+],
+[
+"f14",
+"A change is needed so often that it gets a sign of its own. A triangle, and then the letter. We say, delta x. It means, the change of x."
+],
+[
+"f15",
+"It's not delta times x. It's one name, made of two signs, and we never pull it apart. For the height, delta y was minus fifteen."
+],
+[
+"g01",
+"When is the ball at fifteen metres? That gave two places on the line. When is it higher than fifteen? That will be a whole piece of the line."
+],
+[
+"g02",
+"We need a sign for that. Two is less than five. The narrow end points at the smaller one. The open side faces the greater."
+],
+[
+"g03",
+"Which steps keep that order? Add three to both. The pair slides along. Five is less than eight."
+],
+[
+"g04",
+"Take two and five again, times two. The pair moves apart. Four is less than ten. So far, it's like an equation."
+],
+[
+"g05",
+"Now times minus one. Both swing over zero, to the other side. And look who's in front."
+],
+[
+"g06",
+"Minus two is now the greater one. So the sign must turn round with them. Zero is a mirror, and a mirror swaps left and right."
+],
+[
+"g07",
+"Use it. Minus two x is less than six. Divide both sides by minus two. That's halving, and mirroring. So the sign turns. x is greater than minus three."
+],
+[
+"g08",
+"That's not one answer. It's everything to the right of minus three. Minus three itself isn't in, for it gives exactly six. So it gets an empty ring."
+],
+[
+"g09",
+"Test it. Zero gives zero, and that's less than six. Minus four gives eight. It isn't."
+],
+[
+"g10",
+"May we multiply by x as well? Only if we know that it's above zero, or below. And times zero, both dots fall onto zero. Then there's no order left."
+],
+[
+"g11",
+"Now the ball. Twenty t, minus five t squared, is greater than fifteen. Take fifteen from both sides, and pull out minus five."
+],
+[
+"g12",
+"Divide by minus five, and the sign turns. t minus one, times t minus three, is less than zero."
+],
+[
+"g13",
+"When is a product less than zero? When one factor is positive, and the other negative."
+],
+[
+"g14",
+"And each factor is a move. t minus one is the arrow from one to t. t minus three is the arrow from three to t."
+],
+[
+"g15",
+"Let t walk. Left of one, both arrows point left. Two minuses, that's a plus. Right of three, both point right. Plus again."
+],
+[
+"g16",
+"Only between them do they point against each other. So the ball is above fifteen metres from one second to three. Both ends left out, for there it's exactly at fifteen."
+],
+[
+"g17",
+"We write t between the two signs. Or shorter, one and three in round brackets. Round means, the end isn't in."
+],
+[
+"g18",
+"The whole flight goes from zero to four, and both ends belong to it. So the brackets are square. And the sign gets a bar. We say, less or equal."
+],
+[
+"g19",
+"And a piece that never ends? Then we write the sign for infinity. It's not a number, nobody ever stands there. So its bracket is always round."
+],
+[
+"g20",
+"One warning. One and three in round brackets can also mean a point, in a later film. The words around it will say which."
+],
+[
+"h01",
+"Which is closer to three? Two point nine, or three point two? Take the moves. Minus zero point one. And zero point two."
+],
+[
+"h02",
+"Minus zero point one is the smaller number. But that's not the question. We don't want the direction. We only want how far."
+],
+[
+"h03",
+"So here's a bar that only measures. Let x slide past the pin. The bar shrinks, touches zero, and grows again. It's never negative."
+],
+[
+"h04",
+"We write it with two upright lines. x minus three, between them. It means, the distance between x and three. For two point nine, that's zero point one."
+],
+[
+"h05",
+"Now the other way round. The distance is two. Where's x? Hold the bar at two, and swing it round the pin. It reaches five. And it reaches one."
+],
+[
+"h06",
+"With nothing taken away, it's the distance from zero. For five, that's five. For minus five, that's five as well. It's called the absolute value."
+],
+[
+"h07",
+"So do the two lines delete a minus sign? On a figure, yes. On a letter, be careful. Let x be minus four. Then minus x is plus four."
+],
+[
+"h08",
+"So we say it like this. If x is zero or more, take x. If x is below zero, take minus x. Either way, it's not negative."
+],
+[
+"h09",
+"The ball likes this, too. Its table reads the same from both ends. Why? Its top is at two seconds."
+],
+[
+"h10",
+"Write the rule like this. Twenty, minus five, times t minus two, squared. Open it. t squared, minus four t, plus four. Times five, and taken from twenty. The twenties leave."
+],
+[
+"h11",
+"It's our old rule. And now we see it. The height only asks how far t is from two, not on which side."
+],
+[
+"h12",
+"At fifteen metres, that distance is one. So t is one second before the top, or one second after. One, or three."
+],
+[
+"h13",
+"Now a word that everybody uses. Close. Close to three. Is a tenth of a metre close? For a bridge, maybe. For the lens of a camera, it's far off."
+],
+[
+"h14",
+"So we never say close without saying how close. We pick a distance, d, greater than zero. And we put up two fences, that far from three, on both sides."
+],
+[
+"h15",
+"Let d be zero point one. Then we can say it in three ways. The distance from x to three is less than zero point one. Or, x is between two point nine and three point one. Or, this lit piece."
+],
+[
+"h16",
+"x may move in there as it likes. At a fence, it's stopped. The fence itself isn't in. And if we ask for more, d is zero point zero one, and the fences move in."
+],
+[
+"h17",
+"One third is about zero point three three three. Go in. They are two different places."
+],
+[
+"h18",
+"The wavy equals sign says, about. It doesn't say how far off. A fence does. One third is less than zero point zero zero one away."
+],
+[
+"i01",
+"One number has its fence. But we add numbers. Two boards are measured, each a little wrong. By less than one centimetre, too long or too short. How wrong can the sum be?"
+],
+[
+"i02",
+"Walk it on the line. Three to the right. Then two to the right. We've walked five, and we're five from where we started."
+],
+[
+"i03",
+"Now turn the second arrow round. Three to the right, two to the left. We've walked five again. But we're only one away."
+],
+[
+"i04",
+"Turning an arrow never takes us further. So the distance of the sum is at most the two distances together. Three, plus minus two, is one away from zero. And one is at most five."
+],
+[
+"i05",
+"When are the two equal? When both arrows point the same way. Or when one of them is nothing."
+],
+[
+"i06",
+"Now the boards. Two error arrows, each shorter than one centimetre. Together. Against each other. One of them nothing. The end never gets out of two centimetres."
+],
+[
+"j01",
+"Squaring sent three and minus three to nine. And nine didn't know the way back. Now we need that way. From the area, back to the side."
+],
+[
+"j02",
+"Put a square on the line. One corner at zero. Its side is a length, so it isn't negative. Pull it, and the area grows along."
+],
+[
+"j03",
+"Area nine, side three. Area four, side two. And area two? The side lies somewhere between one and two."
+],
+[
+"j04",
+"One point four gives one point nine six. Too little. One point four two gives a bit over two point zero one. Too much. So there's a fence on each side."
+],
+[
+"j05",
+"One point four one four, still too little. One point four one five, too much. The fences move in."
+],
+[
+"j06",
+"The area grows without skipping anything. So somewhere in between, it's two. That there's really a place there, with no hole in the line, we take as given. We come back to it much later."
+],
+[
+"j07",
+"This side gets a name. The square root of two. It's about one point four one four. And there's only one such side. If the side grows, the area grows, and it's never the same twice."
+],
+[
+"j08",
+"A tempting thought. The root of nine plus sixteen. Take each root alone. Three plus four is seven."
+],
+[
+"j09",
+"But nine and sixteen are twenty-five. And one square of twenty-five has side five, not seven. So a root of a sum may not be split."
+],
+[
+"j10",
+"And minus three? Its square is nine, too. So is the root of nine also minus three? Then one sign would name two numbers. And we could never write equals after it."
+],
+[
+"j11",
+"So we agree. The root sign names the one that isn't negative. The root of nine is three. If we want both, we write plus or minus in front."
+],
+[
+"j12",
+"Now send minus three through. Squared, nine. Back, three. It didn't come home. What came back is its distance from zero. So the root of x squared is the size of x."
+],
+[
+"j13",
+"The same question, with three factors. What, taken three times as a factor, gives eight? Two. That's the cube root of eight."
+],
+[
+"j14",
+"And minus eight? Minus two, times minus two, is four. Times minus two, minus eight. So here, a negative number works as well."
+],
+[
+"j15",
+"But the square root of minus nine? Two equal factors have the same sign, so their product is never below zero. That root has no place on this line."
+],
+[
+"k01",
+"The fences on the root of two closed in. And no decimal we tried hit it. Maybe we only need a finer fraction?"
+],
+[
+"k02",
+"There are plenty. Between any two of them, there's another one. So surely one of them sits on this place. Let's suppose it does."
+],
+[
+"k03",
+"Call it p over q. Two whole numbers, and q isn't zero. And we cancel, until nothing is left to cancel. Keep that in mind."
+],
+[
+"k04",
+"Its square would be two. p squared, over q squared, is two. Multiply both sides by q squared. p squared is two q squared."
+],
+[
+"k05",
+"So p squared is twice a whole number. That makes it even. But what about p itself? Can an odd number have an even square?"
+],
+[
+"k06",
+"Lay it in tiles. Three by three. Pair the tiles in each row, and one column is left. Pair that column. One tile stays alone, in the corner. Odd."
+],
+[
+"k07",
+"Five by five. Two rows and two columns more. And again, exactly one is left. It works for every odd side. Pairs, a column, one tile."
+],
+[
+"k08",
+"In letters. An odd number is two n, plus one. Its square is four n squared, plus four n, plus one. The first two parts are even. And then one."
+],
+[
+"k09",
+"So an odd p is out. p is even. Then it's twice some whole number. Call that one k. p is two k."
+],
+[
+"k10",
+"Put it in. Two k, squared, is four k squared. That's two q squared. Halve both sides. q squared is two k squared."
+],
+[
+"k11",
+"We've seen that line before. It's the same one, one floor down. So q is even, too."
+],
+[
+"k12",
+"So there's a two on top, and a two below. But this was a fraction with nothing left to cancel. Both can't be true."
+],
+[
+"k13",
+"So what we supposed is false. No such fraction exists. Not only this one. We never said which one it was. So all of them are out at once."
+],
+[
+"k14",
+"And still, the line is crowded with them. Take any stretch. Say, one that's a thousandth long. Is there a fraction inside?"
+],
+[
+"k15",
+"Walk along the line, in steps of one two-thousandth. The step is shorter than the stretch, so it can't jump over it. It must land inside."
+],
+[
+"k16",
+"For a shorter stretch, take shorter steps. One over n, with n as large as we like. Some step is always short enough."
+],
+[
+"k17",
+"Now walk again, with the same steps. But start at the root of two. One of these stops lands in the stretch as well."
+],
+[
+"k18",
+"And no stop on this walk is a fraction. For if one were, we'd take our steps back, and they're fractions. Then the root of two would be a fraction after all."
+],
+[
+"k19",
+"So every stretch, however short, holds both kinds. Fractions, and numbers that no fraction hits."
+],
+[
+"l01",
+"Here are the stairs from the last film. One, two, four. And below them, the count of factors. Zero, one, two."
+],
+[
+"l02",
+"Between zero and one, there's a gap. What would stand over one half?"
+],
+[
+"l03",
+"What do we want of it? Joining should still add the counts. A half and a half make one. So two equal jumps should take us from one to two. And each jump is a multiplication by the same number."
+],
+[
+"l04",
+"Halfway up looks like one point five. Try it. One point five, times one point five, is two point two five. Too high."
+],
+[
+"l05",
+"Lower the factor, until two jumps meet the two. What, times itself, gives two? We've met that number. It's the root of two."
+],
+[
+"l06",
+"So two, to the power one half, is the root of two. Minus the root would square to two as well. But the stairs stay above zero, so we keep the positive one."
+],
+[
+"l07",
+"And thirds? Eight is two times two times two. Three equal factors. One of them is eight, to the power one third."
+],
+[
+"l08",
+"Two of them are eight, to the power two thirds. That's four. The bottom says, into how many equal factors. The top says, how many we take."
+],
+[
+"l09",
+"And a minus still turns things over. x to the minus one half is one over the root of x. At four, that's one half."
+],
+[
+"l10",
+"Why write a root like that? Because now one set of rules serves powers, roots, and one-over. We keep x above zero here. Below zero, some of these roots are missing."
+],
+[
+"m01",
+"In the last film, a square grew a little, and we asked how much area comes for each bit of side. Now we ask it the other way round. The area grows, from nine, by h. How much does the side grow?"
+],
+[
+"m02",
+"The new side is the root of nine plus h. Take away the old one, three. And share that over h. That's what we want."
+],
+[
+"m03",
+"Last time, the h below could be cancelled. Here, the upper h sits inside a root. And a root of a sum doesn't open."
+],
+[
+"m04",
+"So look at the picture. h is one. The big square has area ten, the small one nine. Between them, there's an L, with the area h."
+],
+[
+"m05",
+"We've met an L before. Cut it once, turn one arm, and dock it on. It's a rectangle. The thin side is the difference of the sides. The long side is their sum."
+],
+[
+"m06",
+"So the thin side, times the long side, is h. And the thin side is h, over the long side."
+],
+[
+"m07",
+"Now shrink h. A tenth. A hundredth. The rectangle gets thinner and thinner. But its long side hardly moves. It stays near six."
+],
+[
+"m08",
+"In our fraction, both the top and the bottom shrink towards zero. Written like this, it hides what it does. So we write it differently."
+],
+[
+"m09",
+"Take the long side, the root plus three. Multiply the top by it, and the bottom as well. That's multiplying by one, so the value stays."
+],
+[
+"m10",
+"On top stands a difference, times a sum. That gives the difference of the squares. Both roots are gone. Nine, plus h, minus nine. Only h is left."
+],
+[
+"m11",
+"Now h stands above and below, as a factor. h isn't zero, so it cancels. One, over the root of nine plus h, plus three."
+],
+[
+"m12",
+"Try both, with h equal to one. The first gives about zero point one six two three. The second gives the same."
+],
+[
+"m13",
+"Now there's a root below. Is that any better? Yes. This bottom is near six, when h is small. The old one was near zero."
+],
+[
+"m14",
+"And nothing was special about nine. Put x there. One, over the root of x plus h, plus the root of x. What stands under a root mustn't be negative. And h may still not be zero."
+],
+[
+"n01",
+"One last wall. x plus h, and that ten times as a factor. Opening bracket after bracket would take all day. But we only want to know how it begins, when h is small."
+],
+[
+"n02",
+"Start with two. We know the four pieces. The big square, two strips, and the corner. Now watch how each one is made."
+],
+[
+"n03",
+"From each bracket, pick one letter. x, x, the big square. x, h, one strip. h, x, the other strip. h, h, the corner. Four paths, four pieces."
+],
+[
+"n04",
+"A third bracket docks on. Every path forks, into x, and into h. So eight paths. Only one of them never takes h. That's x cubed."
+],
+[
+"n05",
+"How many take h exactly once? It can sit in the first bracket, the second, or the third. Three paths. Three x squared h."
+],
+[
+"n06",
+"The others take it twice, or three times. Three x h squared, and h cubed."
+],
+[
+"n07",
+"Check it. x is one, h is a tenth. One, and three tenths, and three hundredths, and one thousandth. That's one point three three one. And so is one point one, times itself, three times as a factor."
+],
+[
+"n08",
+"More brackets. And we tie the paths into three bundles. No h. One h. Two or more."
+],
+[
+"n09",
+"At each new bracket, the one path without h sends one branch across, into the second bundle. And the paths already there stay, by picking x. So the bundle grows by one. Four. Five. Up to ten."
+],
+[
+"n10",
+"Ten brackets make a thousand and twenty-four paths. Only eleven of them stay bright. x to the ten. And ten times, x to the nine, times h."
+],
+[
+"n11",
+"All the others have picked h at least twice. So h squared is a factor of every one. We pull it out in front, and dim the rest."
+],
+[
+"n12",
+"The same for n brackets. x to the n. Then n, times x to the n minus one, times h. And everything else holds h squared."
+],
+[
+"n13",
+"How good is the beginning? One point zero one, to the ten. The first two pieces say one point one. The full number is about one point one zero four six."
+],
+[
+"n14",
+"Don't we need the rest exactly? Not for what's coming. It holds h squared, and that shrinks faster than h. That will turn out to be enough."
+],
+[
+"n15",
+"So, back to the ball. We can ask its rule for a time now, and we know which steps to trust. The ground. Fifteen metres. Everything above that."
+],
+[
+"n16",
+"But ask for eighteen metres. t squared, minus four t, plus three point six, is zero. No whole numbers fit. The ball is there twice, and our tiles can't find it. That road is still to come."
+],
+[
+"n17",
+"A fence, though, you can use today. A kitchen scale says, accurate to one gram. That's no promise of the true weight. It's two fences, and the weight stands between them."
+],
+[
+"n18",
+"One thing we've never asked. Somebody wrote heights beside these frames. How did they get them?"
+],
+[
+"n19",
+"How do you find the height of something you can't climb?"
+]
+]

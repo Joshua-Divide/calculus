@@ -1,0 +1,878 @@
+[
+[
+"a01",
+"Type a one, and press the sine key. Out come ten digits. But the chip inside can add, and multiply, and do very little else."
+],
+[
+"a02",
+"It has no wheel to turn. It has no height to measure. So where do the digits come from?"
+],
+[
+"a03",
+"One, plus x, plus x squared, and so on. That row needs only plus and times, and it equals a function. So the sine needs a row like that, too. But with which numbers?"
+],
+[
+"a04",
+"One is an angle here, in radians. That's a little over fifty-seven degrees. We want its sine, by plus and times only."
+],
+[
+"a05",
+"And what do we know? One place. At zero, we know everything about the sine. Its height, its slope, its bend, and every slope after that."
+],
+[
+"a06",
+"Sine, cosine, minus sine, minus cosine, and round again. So at zero, the counters read zero, one, zero, minus one. And the same four again, for ever."
+],
+[
+"a07",
+"Next to it we put a second column. It belongs to a polynomial that we build ourselves. So far, all its counters stand at zero."
+],
+[
+"a08",
+"The first sheet is the tangent, x. Now height and slope agree. At one, it says one. The truth lies near zero point eight four."
+],
+[
+"a09",
+"The line is straight. It has no bend, and never gets one. The sine has already begun to bow."
+],
+[
+"a10",
+"So we look down the columns. The bend is zero in both. The first counter that differs is the third. The sine has minus one there. We have zero."
+],
+[
+"a11",
+"We need a piece that changes the third counter, and leaves the others alone. Try some number c, times x cubed. Its slopes are three x squared, then six x, then six, each times c."
+],
+[
+"a12",
+"At zero, the first ones still have an x in them, so they are zero there. Only the third is left. It says six c."
+],
+[
+"a13",
+"It should say minus one. So c is minus one sixth. We lay the sheet on, and at one, we get zero point eight three three three."
+],
+[
+"a14",
+"The fifth counter wants plus one. The slopes of x to the fifth bring down a five, a four, a three, a two and a one. Together, a hundred and twenty. That's five factorial, the orders of five blocks."
+],
+[
+"a15",
+"So we divide by it. Plus x to the fifth, over a hundred and twenty. Zero point eight four one seven."
+],
+[
+"a16",
+"Then minus x to the seventh, over five thousand and forty. Zero point eight four one four six eight. And each sheet hugs the wave a little further out."
+],
+[
+"a17",
+"Why can each number be set by itself? Look at one counter. The lower powers are already worn down to nothing. The higher ones still hold an x, and x is zero. Only one power speaks."
+],
+[
+"a18",
+"So the recipe is always the same. The number in front of x to the n, is the n-th slope at the centre, over n factorial. The slopes make the factorial, and dividing takes it away again."
+],
+[
+"a19",
+"Try it on the cosine. Height one. Slope zero, so nothing to add. Bend minus one, over two factorial. So, one, minus half of x squared."
+],
+[
+"a20",
+"That's a parabola. But hold on. A parabola keeps its bend of minus one for ever. The bend of the cosine changes. At one, it's only about minus zero point five four."
+],
+[
+"a21",
+"That's what the next sheet is for. Plus x to the fourth, over twenty-four. Now our bend is minus one, plus half of x squared. At one, that's minus one half. It takes in how the last sheet went wrong."
+],
+[
+"a22",
+"And the value goes from zero point five, up to zero point five four one seven. The true cosine of one is about zero point five four zero three."
+],
+[
+"a23",
+"The centre doesn't have to be zero. At any other place, called a, we use the steps from there. x minus a, its square, its cube. They're all zero at a, so the recipe works as before."
+],
+[
+"a24",
+"Height, plus slope times step, plus half the bend times step squared, up to the n-th slope. This is the Taylor polynomial, of degree n."
+],
+[
+"a25",
+"It asks two things of the function. It must have all the slopes that we use. And for sine and cosine, the angle is in radians. In degrees, all these slopes would be different."
+],
+[
+"a26",
+"So why stop after two sheets, or three, if the row goes on? We don't have to. We may stop, when what's missing is too small to matter. But how small is it?"
+],
+[
+"b01",
+"Three sheets gave zero point eight four one seven. We called it good, because we peeked at the true value. The chip has nothing to peek at."
+],
+[
+"b02",
+"So we need a promise about the miss, without knowing the truth. Take what's missing. The sine, minus our three sheets. We call it the leftover."
+],
+[
+"b03",
+"It's so thin that we have to enlarge it. And it starts at zero, because at the centre, we agree."
+],
+[
+"b04",
+"Above it, we stack floors. Its slope. The slope of that. And so on, up to the seventh. On every floor except the top one, the curve starts at zero. For height and six slopes, the columns agree."
+],
+[
+"b05",
+"Now the top. Our highest power was the fifth, so its seventh slope is nothing at all. What's left is the sine's own. Minus the cosine. And that never passes one, up or down."
+],
+[
+"b06",
+"Go down one floor. Here the curve starts at zero, and its slope stays between minus one and one. So it can't climb faster than the line x, and can't fall faster than minus x."
+],
+[
+"b07",
+"A curve that starts from nothing can only get as far as its slope lets it. We add up the slope, and that's an area. So each lid turns into its own area so far."
+],
+[
+"b08",
+"Next floor. Half of x squared. Then x cubed over six. The same dividing as before, two, then three, then four. We go down and down, and the lids close in."
+],
+[
+"b09",
+"Seven floors down, we're back at the leftover. In size, it's at most x to the seventh, over five thousand and forty. We call that line the fence."
+],
+[
+"b10",
+"At one, the fence stands below zero point zero zero zero one nine nine. Uncover the truth, and the real miss is about zero point zero zero zero one nine six. The promise holds."
+],
+[
+"b11",
+"It works for every function whose next slope never passes some size, called M. It has to be a slope without breaks. Then the fence is M, times x to the n plus one, over n plus one factorial."
+],
+[
+"b12",
+"To the left of the centre, the same holds for the sizes. And round another centre a, the distance from a takes the place of x."
+],
+[
+"b13",
+"Now we can answer the old question. Why stop at two terms? Take the cosine, and one, minus half of x squared. Its third slope at zero is zero too, so this parabola fits one slope more than it shows."
+],
+[
+"b14",
+"So the fence is x to the fourth, over twenty-four. Slide x outwards, and watch it."
+],
+[
+"b15",
+"At zero point one, the miss is below five millionths. At a half, below zero point zero zero three. At one, zero point zero four two. At two, it may be as much as zero point six seven."
+],
+[
+"b16",
+"The same two terms. Splendid near the centre, and worthless at two. So nobody can say that two terms are enough. Enough for where, and for how exact?"
+],
+[
+"b17",
+"Turn it round. Name the miss you can bear. Say, one thousandth. For the sine of one, three terms do it. For the sine of two, it takes five."
+],
+[
+"b18",
+"And ten digits, for the sine of one? Seven terms. That's a handful of multiplications."
+],
+[
+"b19",
+"It works for the number e, too. Every slope of e to the x is e to the x again. Up to x equals one, it never passes three. So M is three."
+],
+[
+"b20",
+"Five sheets on the level one give about two point seven one six six seven. The leftover is at most three over seven hundred and twenty. About zero point zero zero four two. Really, it's zero point zero zero one six."
+],
+[
+"b21",
+"Wait. We used that e is below three, to find e. Isn't that a circle?"
+],
+[
+"b22",
+"No. We need only a rough bound, and it comes from elsewhere. Strips under one over x, from one to three, already hold more than one. So the natural log of three is above one, and e is below three."
+],
+[
+"b23",
+"So something rough goes in, and something sharp comes out. Dividing by seven hundred and twenty does that."
+],
+[
+"c01",
+"We stopped when it was good enough. But nothing forces us to stop. What kind of thing is a polynomial with no last term?"
+],
+[
+"c02",
+"Take the plainest one. One, plus x, plus x squared, plus x cubed, and so on. We may choose x. Let's see what comes out."
+],
+[
+"c03",
+"x is one half. The bars halve each time, and the totals settle on two."
+],
+[
+"c04",
+"x is minus one half. Now every second bar points down. The totals hop, and settle at about zero point six six seven."
+],
+[
+"c05",
+"x is two. One, three, seven, fifteen. They run away."
+],
+[
+"c06",
+"So each x has a series of its own. The whole row is a machine. x goes in, and the sum comes out. If there is one."
+],
+[
+"c07",
+"It's called a power series. It's a function, but only for those x where its totals settle."
+],
+[
+"c08",
+"Now look at all places at once. Degree one is a line. Degree two, five, twenty. Between minus one and one, they lie down on one curve, sheet by sheet. One over one minus x."
+],
+[
+"c09",
+"They aren't equally fast everywhere. At zero point nine, degree twenty has reached eight point nine one. The curve stands at ten."
+],
+[
+"c10",
+"And at one and a half, they fly off. Degree five is already at twenty point eight. The curve is at minus two."
+],
+[
+"c11",
+"But the curve does go on, beyond one. At two, it's minus one. So is one, plus two, plus four, plus eight, equal to minus one?"
+],
+[
+"c12",
+"No. The totals grow without end, and no formula can change that. The two are equal only where the series settles. At two, the curve still speaks. The series is silent."
+],
+[
+"d01",
+"This row worked from minus one to one. Is it always one stretch, the same to both sides? Or could there be islands, and holes?"
+],
+[
+"d02",
+"Take any row at all, with any numbers in front of its powers. Suppose we know only this. At three, it settles. At zero it settles too, because only the first term is left."
+],
+[
+"d03",
+"Here's a map somebody might draw. Light at zero, light at three, darkness between. Is that possible?"
+],
+[
+"d04",
+"Look at the bars at three. The totals settle, so the bars must die away. From some place on they're all small, and before it, there are only finitely many. So none is higher than some size M. We put a hollow frame of that height over each."
+],
+[
+"d05",
+"Now pull x in, from three to two. The first power shrinks to two thirds. The second, to two thirds, twice. The n-th, to two thirds, n times. Each bar shrinks by that, and so does its frame."
+],
+[
+"d06",
+"And now the frames are a geometric series. Each is two thirds of the one before. Their totals settle, and our bars stand inside. So the bars settle too. The lamp at two goes on."
+],
+[
+"d07",
+"At minus two, every other power turns its sign. The sizes don't change. And when the sizes settle, the series settles. The lamp goes on."
+],
+[
+"d08",
+"The same goes for every place that's nearer to zero than three. The factor is below one, and the frames shrink. So the map was wrong. There are no holes."
+],
+[
+"d09",
+"And if a place further out settles, everything inside it lights up as well. So the lit part is one stretch, with the centre in the middle. Only the distance counted. Never the side."
+],
+[
+"d10",
+"Half its length, we call the reach. Books say, radius of convergence."
+],
+[
+"d11",
+"To find it, we ask each bar how large its neighbour is. Take x to the n, over n. The factor is the size of x, times n over n plus one. That heads for the size of x. Below one it settles, above one it can't. The reach is one."
+],
+[
+"d12",
+"With n factorial below, the factor is the size of x, over n plus one. Whatever x is, that goes to zero. So this row settles everywhere."
+],
+[
+"d13",
+"And with n factorial on top? The factor grows and grows, for every x except zero. Only the centre is lit. No reach at all."
+],
+[
+"d14",
+"What about exactly at the end? There, the shrinking factor is one. The frames don't shrink, and our argument says nothing. So each end needs a test of its own."
+],
+[
+"d15",
+"At one, we get one, plus a half, plus a third. The second bouncing ball, and it runs away. At minus one, the signs change and the steps shrink. That settles. One end is dark, and one is lit."
+],
+[
+"e01",
+"So the reach tells us where a row settles. But nobody has said on what. It was built from a function's slopes, at one point. Does it have to come back to that function?"
+],
+[
+"e02",
+"Here's a curve that puts it to the test. e, to the minus one over x squared. At zero that has no value, so we put in zero."
+],
+[
+"e03",
+"It lies very flat in the middle. At a half, it's zero point zero one eight three high. At zero point three, about fifteen millionths."
+],
+[
+"e04",
+"Read its counters at zero. Height zero. Slope zero. Bend zero. And so on, all the way down. Nothing but zeros."
+],
+[
+"e05",
+"We only make that plausible. Each slope is this e part, times some powers of one over x. Near zero, those powers get huge. But the e part dies faster than any power can grow, and it wins."
+],
+[
+"e06",
+"So lay down its row. Zero, plus zero x, plus zero x squared. It settles for every x, without any trouble. On zero."
+],
+[
+"e07",
+"And the curve climbs away from it. Every counter fits. The row settles everywhere. And it's wrong everywhere, except at the centre."
+],
+[
+"e08",
+"How can a curve leave a line, if all its slopes fit? Because all those slopes sit at one single point. Near zero, this curve is smaller than every power of x. So no power can feel it."
+],
+[
+"e09",
+"So there are two questions. Does it settle? And does it settle on our function? Only the leftover can answer the second."
+],
+[
+"e10",
+"Send e to the x through. The leftover is at most M, times x to the n plus one, over n plus one factorial. And M is one fixed number, the greatest height on the stretch up to x."
+],
+[
+"e11",
+"Such terms may climb at first. Ten to the n, over n factorial, goes above two thousand seven hundred. But then n outgrows the ten, and they die. So the leftover goes to zero, for every x. Here, the row really is the function."
+],
+[
+"f01",
+"If a row is a function, we want its slope, and its area. For sums we have a rule. Slope of each part, then add. But that rule was made for finitely many parts."
+],
+[
+"f02",
+"And endless sums have fooled us before. We put the same numbers in another order, and got another sum. So we're careful."
+],
+[
+"f03",
+"So first we try it, and watch. The slopes of one, x, x squared, x cubed, are zero, one, two x, three x squared. So we get one, plus two x, plus three x squared."
+],
+[
+"f04",
+"At one half, the totals go one, two, two point seven five, three point two five, and settle on four. And the slope of one over one minus x, is one over one minus x, squared. At one half, also four. Was that luck?"
+],
+[
+"f05",
+"To find out, look at what we leave out. We cut the row after n terms. All that's still to come is the tail. It's the thin sliver between the polynomial and the curve."
+],
+[
+"f06",
+"We stay on a stretch strictly inside the reach. Say, from minus zero point nine, to zero point nine. Nowhere on it is the tail larger than at the right end. There it's zero point nine to the n, over one minus zero point nine."
+],
+[
+"f07",
+"So one lid covers all places at once. After a hundred terms, it's lower than zero point zero zero zero three."
+],
+[
+"f08",
+"That settles the area. The sliver's area is at most the lid, times the width. The lid dies, and the area dies with it. So the area of the whole, is the sum of the areas of the terms."
+],
+[
+"f09",
+"Slopes are harder. A tail can be very thin, and still be steep. So we do it another way round. We look at the row of slopes, and show that it has a lid, too."
+],
+[
+"f10",
+"Take any power series, and a place s inside its reach. There the terms stay below some size M, as before. Our own x stays nearer to the centre, no further out than r."
+],
+[
+"f11",
+"So each term shrinks by r over s, again and again. Its slope brings one new factor, n. That grows, but slowly. From one term to the next, it's n plus one over n, which heads for one."
+],
+[
+"f12",
+"So the factor between neighbours heads for r over s. That's below one, and the lids settle. The row of slopes has a tail that shrinks to zero, for all our x at once."
+],
+[
+"f13",
+"That also makes its sum an unbroken curve. The first terms are a polynomial, and that has no break. The tails at both places are as small as we like. So a small step can only make a small change."
+],
+[
+"f14",
+"Now we use what we know about areas. Under an unbroken curve, the area so far grows as fast as the curve is high."
+],
+[
+"f15",
+"We take that area term by term, which we're now allowed to do. Two x gives back x squared. Three x squared gives back x cubed. So below, our old row appears, without its first number."
+],
+[
+"f16",
+"So the slope of the old row, is the height of the row of slopes. It was no luck. Inside its reach, a power series may be treated like a polynomial. Slope by slope, and area by area."
+],
+[
+"f17",
+"We can use that at once. The bouncing ball left us a sum with no number. n squared, over two to the n. It settles, but on what?"
+],
+[
+"f18",
+"Start with the row of slopes. One, plus two x, plus three x squared. Times x, that's x, plus two x squared, plus three x cubed. Now each power has its own number in front."
+],
+[
+"f19",
+"Slope once more, and again times x. The numbers become one, four, nine, sixteen. The squares. And the other side becomes x, times one plus x, over one minus x, cubed."
+],
+[
+"f20",
+"Put in one half. On the left stands our sum. On the right, three quarters, over one eighth. Exactly six."
+],
+[
+"f21",
+"At the end of the reach, the promise stops. x, plus half of x squared, plus a third of x cubed, settles at minus one. Its slopes there are one, minus one, one, minus one. They never settle."
+],
+[
+"f22",
+"And for other kinds of endless sums, it can fail anywhere. Power series behave this well, because inside the reach, one geometric series can cover the tail everywhere at once."
+],
+[
+"g01",
+"Three functions have carried us a long way. The exponential, the cosine, and the sine. Now let's see all three, written in powers."
+],
+[
+"g02",
+"e to the x. All its slopes at zero are one. So it's one, plus x, plus x squared over two, plus x cubed over six, and so on."
+],
+[
+"g03",
+"Take its slope. x cubed over six becomes x squared over two. That becomes x. That becomes one. Each term hands itself to the place before it, and nothing is missing, because there's no last one. So that's what being its own slope looks like, from inside."
+],
+[
+"g04",
+"The cosine uses the even powers, with changing signs. The sine uses the odd ones. Below and between them, there are gaps."
+],
+[
+"g05",
+"Slope of the sine's row. x becomes one, minus x cubed over six becomes minus x squared over two. That's the cosine's row. Once more, and it's the sine's, with every sign turned over."
+],
+[
+"g06",
+"Do the rows really equal the wave? No slope of the sine or cosine ever passes one. So the fence is the size of x to the n plus one, over n plus one factorial."
+],
+[
+"g07",
+"And that dies, whatever x is. As soon as n has passed twice x, each new factor cuts it at least in half. So all three rows hold for every x there is."
+],
+[
+"g08",
+"Watch it. Degree one, three, five, seven, nine. The row follows the wave, each time a little further out."
+],
+[
+"g09",
+"Even at a hundred? It's true there too. But first, the terms climb to a one with forty-two zeros. It all has to cancel again. No machine should do that."
+],
+[
+"g10",
+"It's better to take off sixteen full turns. What's left is about minus zero point five three one. And three terms give about minus zero point five zero six four."
+],
+[
+"g11",
+"Now push the two lower rows together. The odd powers slip into the gaps, and every gap closes. They're the same terms as in e to the x."
+],
+[
+"g12",
+"Only the signs differ. Plus, plus, minus, minus, plus, plus, minus, minus. Growth, and going round, made of the same pieces. Why? We leave that lying on the table, lit."
+],
+[
+"h01",
+"Our recipe needs every slope at the centre. For the sine, that's easy. Now try the arctangent."
+],
+[
+"h02",
+"Its slope is one over one plus x squared. The next one is minus two x, over one plus x squared, squared. The next one already has a cube below. They turn into monsters. We stop."
+],
+[
+"h03",
+"There's a side door. We already own a row. One over one minus x, for x between minus one and one. Think of its x as a window. It's the same window, everywhere in the row."
+],
+[
+"h04",
+"Whatever we put into one window, we put into all of them. So put in minus x squared. On the left, we get one over one plus x squared."
+],
+[
+"h05",
+"On the right, one, minus x squared, plus x to the fourth, minus x to the sixth. One swap, and we have the row for the arctangent's slope."
+],
+[
+"h06",
+"Now take the area from zero, term by term. The arctangent of x, is x, minus a third of x cubed, plus a fifth of x to the fifth, and so on. Not one high slope was needed."
+],
+[
+"h07",
+"At one half, four terms give zero point four six three five. The true value is about zero point four six three six."
+],
+[
+"h08",
+"There's a third move. Multiply. x squared, times e to the x, shifts every term two places along. x squared, plus x cubed, plus half of x to the fourth."
+],
+[
+"h09",
+"But is that the Taylor row, the one our recipe would have found? Or is it another row, for the same function?"
+],
+[
+"h10",
+"There can't be two. Suppose two rows make the same function. Put in zero, and their first numbers must agree. Take the slope of both, put in zero, and the second numbers agree. And so on. So through whichever door we came, it's the same row."
+],
+[
+"h11",
+"One odd thing remains. Look at one over one plus x squared. A calm hill. No gap, no wall, all the way out."
+],
+[
+"h12",
+"At zero point nine, its row works. At one point one, the hill is about zero point four five two high. The row up to x to the fortieth says twenty-five. Up to the eightieth, more than a thousand."
+],
+[
+"h13",
+"The reach is one, and nothing on the hill warns us. There is a wall. But it isn't on this line. To see it, we need numbers that have a second direction. That's the second thing on our table."
+],
+[
+"i01",
+"There's a debt to pay. A point jumped one forward, a half back, a third forward. It settled near zero point six nine three. Which number is that, exactly?"
+],
+[
+"i02",
+"A third, a quarter, a fifth. Such numbers come from areas under powers. So take one over one plus t, from zero to x. The area under it is the natural log of one plus x."
+],
+[
+"i03",
+"Put minus t into our windows, and take areas. We get x, minus half of x squared, plus a third of x cubed, and so on."
+],
+[
+"i04",
+"At zero point one, three terms give zero point zero nine five three three. The true value is about zero point zero nine five three one."
+],
+[
+"i05",
+"And now put in one. One, minus a half, plus a third, minus a quarter. Our jumping point. It would have to be the log of two. But one is the end of the reach. And there, nobody promised us anything."
+],
+[
+"i06",
+"So we don't use the endless row at all. We cut it, and lay it over the curve in sheets. One. One minus t. One minus t, plus t squared. By turns they lie too high, and too low."
+],
+[
+"i07",
+"How far off are they? The shifted copy told us, for every geometric series. After n terms, what's missing has exactly the size t to the n, over one plus t."
+],
+[
+"i08",
+"Let n grow. At the right edge, the sliver stays one half high. Always. But look how it's squeezed against that edge. Thinner, and thinner."
+],
+[
+"i09",
+"It lies below the curve t to the n. The area under that is one over n plus one. So the sliver's area is smaller still, and it dies."
+],
+[
+"i10",
+"Now compare the areas, from zero to one. On one side, the natural log of two. On the other, n terms of our jumps, and the sliver. The sliver dies. So the jumping point settles, exactly, on the natural log of two."
+],
+[
+"i11",
+"Why did that work at the end? We only ever added finitely many pieces, and we measured the rest. Nowhere did we go term by term through an endless row."
+],
+[
+"i12",
+"The same honest cut works for the arctangent at one. That's an eighth of a turn. So one, minus a third, plus a fifth, minus a seventh, settles on pi over four."
+],
+[
+"i13",
+"And the log of three? Then x would be two, far outside the reach. But the log of three is minus the log of one third. And one third is one, minus two thirds. That's inside."
+],
+[
+"i14",
+"So we use the row there, and turn the sign. Ten terms give one point zero nine six. The true value is about one point zero nine nine."
+],
+[
+"i15",
+"Is the jumping point a good way to compute the log of two? No. Three safe digits take about a thousand terms. It tells us which number it is. To compute it, go inside. The log of two is minus the log of one half."
+],
+[
+"j01",
+"One plus x, squared, opens exactly. So does the fifth power. But what opens the square root of one plus x? That's the power one half."
+],
+[
+"j02",
+"For the fifth power, we counted choices. One, five, ten, ten, five, one. But nobody can choose from half a thing. So we ask the slopes instead."
+],
+[
+"j03",
+"Take one plus x, to any fixed power k. The first slope brings down k. The next brings k minus one. The next, k minus two. At zero, the bracket is one, so only these numbers are left. Over n factorial, as always."
+],
+[
+"j04",
+"With k equal to five, that's one, five, ten, ten, five, one. The same numbers. And the sixth slope brings the factor five minus five. Zero. So the row ends by itself."
+],
+[
+"j05",
+"Now slide k down to one half. A half, minus a half, minus three halves. None of them is ever zero. So the row never ends. One, plus half of x, minus an eighth of x squared, and on it goes."
+],
+[
+"j06",
+"The root of one point one. One, plus zero point zero five, minus zero point zero zero one two five. That's one point zero four eight seven five. The true root is about one point zero four eight eight one."
+],
+[
+"j07",
+"How far does it reach? The factor between neighbours is k minus n, over n plus one, times x. For large n, the k no longer matters, and its size heads for the size of x. So the reach is one, whenever the row doesn't end."
+],
+[
+"j08",
+"And does it settle on the root? Between minus one and one, yes. We only state that here. The leftover is harder to catch in this row, and we stop above that proof."
+],
+[
+"k01",
+"Another debt. The area under the bell curve. e to the minus x squared. We know the area is there. But none of the formulas we have can write it down."
+],
+[
+"k02",
+"Now it takes one line. Into the windows of the exponential goes minus x squared. One, minus x squared, plus half of x to the fourth, and so on. Each piece is a plain power."
+],
+[
+"k03",
+"And each has an easy area. One, minus a third, plus a tenth, minus one over forty-two, plus one over two hundred and sixteen. About zero point seven four seven five."
+],
+[
+"k04",
+"The signs change, and the sizes shrink. So we're off by less than the next jump, one over one thousand three hundred and twenty. The true value is about zero point seven four six eight."
+],
+[
+"k05",
+"It clears up old troubles, too. One minus the cosine of x, over x squared. At zero, that's zero over zero, and tells us nothing."
+],
+[
+"k06",
+"Write the row on top. The one cancels. What's left all has x squared in it, and that cancels below. One half, minus x squared over twenty-four, and so on. As x goes to zero, one half remains. The answer was in there all the time."
+],
+[
+"k07",
+"And people say, for small angles, the sine of x is about x. How small is small? The fence tells us. The miss is at most x cubed, over six."
+],
+[
+"k08",
+"At zero point one, not quite six degrees, that's zero point zero zero zero one seven. At a half, it's zero point zero two one, about four of every hundred. We'll need this, for things that swing."
+],
+[
+"k09",
+"And now, back to the sine key. We put in one. The sheets go down, one by one. And round each total stand two fences, one above, one below."
+],
+[
+"k10",
+"A digit lights up only when both fences agree on it. After three terms, zero point eight four one. After four, one more digit. After seven, all ten. And nobody ever looked up the truth."
+],
+[
+"k11",
+"For a large angle, full turns come off first. Then mirrors and quarter turns on the wheel bring it down to an eighth of a turn at most. A quarter turn swaps sine and cosine, so a short row of one or the other does the rest."
+],
+[
+"k12",
+"Real chips and libraries change the numbers in front a little. That spreads the error evenly over the whole stretch. But the idea is the same. Plus, and times."
+],
+[
+"k13",
+"So is a series a formula after all? It's an exact rule, that reaches any accuracy we ask for. For the sine, too, that's all we ever had."
+],
+[
+"l01",
+"Two things still lie on the table. A calm hill, whose row stops at a wall that nobody sees. And growth and a wave, with the same terms, and signs in pairs. Plus, plus, minus, minus."
+],
+[
+"l02",
+"The sign flips after every second step. So there may be something that needs two steps to make a minus. What, done twice, turns you round?"
+],
+[
+"l03",
+"Here's the number line, in the dark. One arrow, from zero to one. A number is something that acts on this arrow."
+],
+[
+"l04",
+"Times two stretches it. We let it spring back. Times minus one swings it round, half a turn. Times minus one again, and it's back. So a minus is a turn."
+],
+[
+"l05",
+"Then we want half of that half turn. Look for it on the line. Times three, twice, is nine. No turn at all. Times minus three, twice, is nine again. Turned, and turned back."
+],
+[
+"l06",
+"Whatever we take from the line, used twice, it never ends on the left. The line only knows, turn, or don't turn."
+],
+[
+"l07",
+"So we leave the line. From one, swing the arrow a quarter turn to the left. It points straight up. Once more, the same quarter turn, and it lies on minus one."
+],
+[
+"l08",
+"The arrow that points up gets a name. i. And times i means, a quarter turn to the left. That i times i is minus one, nobody had to decree. It's two quarter turns."
+],
+[
+"l09",
+"Go on. One, i, minus one, minus i, and one again. Four quarter turns, and we're home."
+],
+[
+"l10",
+"But that number doesn't exist! Not on the line. Minus one didn't either, as long as numbers only counted things. In the plane, i is as real as a quarter turn. To the right would do as well. We choose left, once and for all."
+],
+[
+"l11",
+"Now add arrows, tip to tail. The parts along add up, and so do the parts up. So every place in the plane is a number. Three along and two up, is three plus two i."
+],
+[
+"l12",
+"Times i, and the whole arrow turns. What was three along, is now three up. What was two up, is now two back. Minus two, plus three i."
+],
+[
+"l13",
+"Opening the bracket says the same. i times three is three i. i times two i is minus two. The old rules still work. Turn two arrows, then add them, or add them and then turn. You get to the same place."
+],
+[
+"l14",
+"Next, times one plus i. That's one copy, plus one turned copy. So the arrow becomes the long side of a right triangle with equal legs. An eighth of a turn, and the root of two in length."
+],
+[
+"l15",
+"Do it twice. One, plus two i, minus one. That's two i. Two eighths of a turn made a quarter. And the lengths multiplied. The root of two, times the root of two, is two."
+],
+[
+"l16",
+"Is that always so? Times a plus b i, means a copies along the arrow, and b copies square to it. That's a right triangle again. So every arrow is stretched by the same number, the root of a squared plus b squared. The length of a plus b i."
+],
+[
+"l17",
+"Now the hidden wall. One over one plus x squared. On the line, one plus x squared never gets down to zero. But let x leave the line, and climb to i."
+],
+[
+"l18",
+"i squared is minus one. One plus minus one is zero, and we'd divide by zero. There's the wall. It stands at distance one from the centre, straight above it."
+],
+[
+"l19",
+"Does our argument about the reach hold out here? The terms are arrows now. Their lengths lie under a geometric series, as before."
+],
+[
+"l20",
+"And no arrow is shorter than its part along, or its part up. So both parts settle, and the tip settles with them. Again, only the distance from the centre counts. So out here, the reach is a round disc."
+],
+[
+"l21",
+"Put i into the row. One, plus one, plus one, plus one. It runs away. So i can't lie inside the disc, and the disc can't grow past it. That's why the row stops at one, on a hill that shows nothing."
+],
+[
+"m01",
+"One card is still lit. Growth and going round, from the same terms. Growth, that was e to the k t. It starts at one, and its rate is always k times itself."
+],
+[
+"m02",
+"Until now, k was a stretch. Now we own a number that turns. What if k is i?"
+],
+[
+"m03",
+"e, multiplied by itself i times? No. That says nothing at all. We keep what the function does. Start at one, and change at k times yourself. Then we ask what must follow."
+],
+[
+"m04",
+"The blue arrow is where we are. At its tip, a purple arrow shows the rate. Which way the tip is moving now, and how fast. A rate has two parts, one along and one up, each an ordinary slope."
+],
+[
+"m05",
+"First the old cases. With k equal to one, the rate points along the arrow. It grows, faster and faster. With minus one, the rate points back at zero. It shrinks."
+],
+[
+"m06",
+"And now, i. The rate is as long as the arrow, but a quarter turn from it. It pulls neither out, nor in. Stop here for a moment. Where will the tip go?"
+],
+[
+"m07",
+"Let's walk it, in straight steps, for a time of pi. Four steps first. The rate is i. For a quarter of pi, that carries us zero point seven eight five, straight up."
+],
+[
+"m08",
+"Now the arrow is a new one, so the rate is new. Again a quarter turn from it. We follow that, and so on. After four steps, we've turned by about a hundred and fifty-three degrees. But we're two point six one away from the centre."
+],
+[
+"m09",
+"The straight steps carry us off. So make them smaller. Ten steps, and we end at one point six zero. A hundred, one point zero five one. A thousand, one point zero zero five, and very nearly half a turn."
+],
+[
+"m10",
+"The ends seem to close in on minus one. That's only a guess, so far. Now without steps."
+],
+[
+"m11",
+"Say the tip stands at x along, and y up. A quarter turn makes that, minus y along, and x up. That's the rate. So x changes at minus y. And y changes at x."
+],
+[
+"m12",
+"How does the length change? Its square is x squared, plus y squared. That changes at two x times minus y, plus two y times x. The two cancel. Exactly zero."
+],
+[
+"m13",
+"The length was one, so it stays one. A rate that stands square to the arrow, can change its direction, and never its length. So the tip runs on a circle."
+],
+[
+"m14",
+"How fast? In a tiny time, it goes a little along and a little up, and its way is the long side of that small triangle. Divide the sides by the time, and that's the triangle of the rate. Its long side is one. So the tip moves at pace one."
+],
+[
+"m15",
+"Pace one, on a circle of radius one, and always to the left. After a time t, it has gone an arc of length t. And that's an angle of t, in radians. We know this point. It's the mark on the wheel."
+],
+[
+"m16",
+"Cosine t along, and sine t up. So e to the i t, is the cosine of t, plus i, times the sine of t. Growing sideways, is going round."
+],
+[
+"m17",
+"And at a time of pi, it has gone half round. e to the i pi, is minus one. The pi is there, because half the way round this circle is pi long."
+],
+[
+"m18",
+"Could another motion follow the same rule? Take two that do. The gap between them obeys that rule as well. So the gap can't change its length. And it began at zero. So there's only one."
+],
+[
+"m19",
+"There's a second witness, and it knows nothing about motion. The row of e to the x. Put i t into its windows. One. Then i t. Then minus half of t squared. Then minus i, t cubed over six."
+],
+[
+"m20",
+"Each i turns its link by one more quarter. For t equal to pi, the links are one, three point one four, four point nine three, five point one seven long. Then they shrink. The chain winds in like a square spiral, and settles on minus one."
+],
+[
+"m21",
+"It has to settle, because the lengths alone are the row of e to the pi. The links along are the cosine's row. The links up are the sine's. And there are our signs. Plus, plus, minus, minus."
+],
+[
+"m22",
+"Does it still behave like a power? Turning by s, and then by t, is turning by s plus t. So e to the i s, times e to the i t, is e to the i, s plus t. Exponents add, as they always have."
+],
+[
+"m23",
+"Open that bracket. Along, we get cosine s cosine t, minus sine s sine t. Up, sine s cosine t, plus cosine s sine t. The rules for adding angles. They fall out of one multiplication."
+],
+[
+"m24",
+"And if k has both parts? Say, minus zero point one, plus i. Then the arrow shrinks while it turns. One part of the rate pulls in, the other pushes sideways."
+],
+[
+"m25",
+"It's e to the minus zero point one t, times e to the i t. By the product rule, the slope of the first gives minus zero point one times the arrow. The slope of the second gives i times the arrow. Together, k times itself."
+],
+[
+"m26",
+"So the sine key held more than ten digits. One point, with all its slopes, gave a row. And that row showed that growth and going round are one thing."
+],
+[
+"m27",
+"And look at how little the last motion needed. A start, and a rule for the rate. That fixed every moment of it."
+],
+[
+"m28",
+"How much of the world can be told that way, if all we know is how it changes?"
+]
+]

@@ -1,0 +1,1 @@
+import g from"./late-g.js";import h from"./late-h.js";import i from"./late-i.js";import j from"./late-j.js";import k from"./late-k.js";import l from"./late-l.js";import m from"./late-m.js";var stdin_default=st=>{for(const part of[g,h,i,j,k,l,m])part(st)};export{stdin_default as default};

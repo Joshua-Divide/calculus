@@ -1,0 +1,586 @@
+[
+[
+"a01",
+"Here's the ball, stopped in the air, one second after the throw. Look as long as you like. It doesn't move."
+],
+[
+"a02",
+"Let it run, and it climbs on. Go back to our frame. In this instant, it has a speed, like the one a car's needle shows you right now. But a speed of what, if nothing moves?"
+],
+[
+"a03",
+"We only ask how fast it goes up. So the ball gets its upright path. Up counts as plus."
+],
+[
+"a04",
+"What do we have? Its height, at every moment. After t seconds, that's twenty t, minus five t squared, in metres. The pull of the Earth is rounded, and there's no air."
+],
+[
+"a05",
+"On the graph, our frame is one dot. One second across, fifteen metres up."
+],
+[
+"a06",
+"A rate needs two moments. The rise, over the step in time. From the start to one second, that's fifteen metres a second. From one to two, it's five."
+],
+[
+"a07",
+"From one to three, it's zero over two. So zero. Yet the ball went up, and came back."
+],
+[
+"a08",
+"Each stretch mixes faster and slower moments into one number. None of the three speaks about our one instant."
+],
+[
+"a09",
+"So take no stretch at all. Slide the second dot onto the first. The step is zero. The rise is zero. And the line has lost its second dot."
+],
+[
+"a10",
+"Which slope should it have? Stop it at five. It goes through our dot, and five times zero is zero. Stop it at seven. That fits, too. So does ten."
+],
+[
+"a11",
+"One dot can't hold a line. And zero over zero can't pick a number, because every number, times zero, gives zero."
+],
+[
+"a12",
+"But nothing moved. Isn't the speed zero, then? No. Zero metres in two seconds, that says something. There are two dots, and they hold the line level. Zero metres in zero seconds says nothing."
+],
+[
+"a13",
+"And five over zero? Then the second dot would hang straight above the first. The ball would be in two places at once. No number, times zero, gives five. So no slope fits."
+],
+[
+"a14",
+"So one moment alone gives no speed. Not because the ball stands still. Because one dot leaves every slope open."
+],
+[
+"b01",
+"A long stretch blurs. No stretch says nothing. What lies between, we haven't tried. A very short one."
+],
+[
+"b02",
+"Pin the first dot at one second. The second stands one step away, at one plus h. To the right, h is plus. To the left, it's minus."
+],
+[
+"b03",
+"One place is forbidden. h is never zero. And we stay inside the flight, so h lies between minus one and three."
+],
+[
+"b04",
+"A step of one gives five. We know that. Now a step of zero point one. The ball gets from fifteen metres to fifteen point nine five."
+],
+[
+"b05",
+"That's a rise of zero point nine five, over zero point one. So nine point five metres a second."
+],
+[
+"b06",
+"A step of zero point zero one gives nine point nine five. The line hardly turns any more."
+],
+[
+"b07",
+"Now an earlier moment. A tenth of a second before, the ball is at thirteen point nine five. The rise is minus one point zero five. The step is minus zero point one. Minus over minus is plus. Ten point five."
+],
+[
+"b08",
+"A hundredth before, it's ten point zero five. From this side, the numbers come down."
+],
+[
+"b09",
+"Go in, until the gap fills the screen again. Make it ten times smaller. Go in again. There's always a gap. The second dot never lands on the first."
+],
+[
+"b10",
+"From below, nearly ten. From above, nearly ten. But these are four gaps, and there are endlessly many. So let's take them all at once."
+],
+[
+"b11",
+"The second height comes first. For the time, put in one plus h. Twenty times that, minus five times its square. Take away the fifteen we started from. That's the rise."
+],
+[
+"b12",
+"Open the brackets. Twenty, plus twenty h. Then minus five, minus ten h, minus five h squared. And minus fifteen."
+],
+[
+"b13",
+"Twenty, minus five, minus fifteen. That's zero, and it had to be. It's the height at the pin, minus itself. Twenty h, minus ten h, is ten h. So the rise is ten h, minus five h squared."
+],
+[
+"b14",
+"Now divide by the step. Pull the h out in front. h is not zero, so h over h is one, and leaves. What stays is ten, minus five h."
+],
+[
+"b15",
+"That's the rate for every gap. Ten is a bar that stands still. Five h is cut off its end. It's always five times the gap. So when the gap shrinks, the cut shrinks with it."
+],
+[
+"b16",
+"For an earlier moment, h is minus. Then the piece is added. So every row of our table is one of these bars."
+],
+[
+"b17",
+"Who says that it's ten? Why not nine point nine nine? Take every gap smaller than a thousandth. Then every rate is within five thousandths of ten. The rival is a hundredth away. All of them have left it behind."
+],
+[
+"b18",
+"Every other rival falls the same way. However near to ten it stands, a small enough gap leaves it outside. Only ten is never left out."
+],
+[
+"b19",
+"So we call this the speed at the instant. Ten metres a second."
+],
+[
+"b20",
+"But didn't we put in zero for h at the end, and that was forbidden? We never did. We asked which number ten minus five h closes in on. That question only looks at gaps that aren't zero."
+],
+[
+"b21",
+"The same moves work for t times t, at one second. One plus h, squared, minus one. That's two h, plus h squared. Over h, it's two plus h. And that closes in on two."
+],
+[
+"c01",
+"That ten belongs to a gap of zero. And there, our fraction has no value. How can we speak of a height, when nothing stands there?"
+],
+[
+"c02",
+"We draw a new graph. Across goes the gap, h. It's the input now, and it stays green. Up goes the average rate, in metres a second."
+],
+[
+"c03",
+"So a whole line over there, becomes one dot here. A gap of one had slope five. So here's a dot at height five."
+],
+[
+"c04",
+"Zero point one, nine point five. Minus zero point one, ten point five. More gaps, more dots, and they close up into a straight line. It's ten, minus five h."
+],
+[
+"c05",
+"At a gap of zero, there's no rate. So there's no dot. The line has an open ring."
+],
+[
+"c06",
+"Send two walkers along the line, one from each side. At nine point five, and ten point five. At nine point nine five, and ten point zero five. Their heights close in on ten."
+],
+[
+"c07",
+"Now drop a loose dot over the zero, at height four. Do the walkers care? No. Lift it to thirteen. They still head for ten. Take it away. Still ten."
+],
+[
+"c08",
+"The number that the outputs head for is called the limit. It's made by the neighbours. The place itself has no vote."
+],
+[
+"c09",
+"We write three letters of the word, and below them, which input goes where. The limit, as h goes to zero, of this rate, is ten."
+],
+[
+"c10",
+"Why are we so sure of the neighbours? Beside the ring, the height misses ten by five times what h misses zero. So the nearer the walker is to zero, the nearer it is to ten."
+],
+[
+"c11",
+"In everyday speech, a limit is a border you can't pass. Here it's different. Take the line without its ring. At zero it sits on ten, and then it goes past. The limit is still ten."
+],
+[
+"c12",
+"And a rule that always gives three? It sits on its limit all the time."
+],
+[
+"c13",
+"The place needn't be zero, either. Take x squared minus one, over x minus one. At one, that's zero over zero. So there's a ring."
+],
+[
+"c14",
+"The top is x minus one, times x plus one. So beside the ring, the output is x plus one. At zero point nine, it's one point nine. At one point one, it's two point one. The limit, as x goes to one, is two."
+],
+[
+"c15",
+"You've seen such a chase before. A disc, cut into thinner and thinner wedges, laid out as a block. That area, pi r squared, was a limit, too."
+],
+[
+"d01",
+"So far, our two walkers have always met. Does anything force them to?"
+],
+[
+"d02",
+"The parking fee. Two, for any time up to one hour, and the hour is included. Beyond it, four, at once."
+],
+[
+"d03",
+"The left walker comes. After half an hour, two. After fifty-nine minutes, two. One second before the hour, still two."
+],
+[
+"d04",
+"The right one comes back from two hours. Four. One minute past the hour, four. One second past, four."
+],
+[
+"d05",
+"Perhaps they meet further in. So stretch the time, again and again, and leave the fee as it is. A tenth of a second. A thousandth. They come closer sideways. But the drop between them stays two."
+],
+[
+"d06",
+"Can one number serve both? Slide a level line up and down. At two, it serves the left walker only. At four, only the right one. At three, neither."
+],
+[
+"d07",
+"So each side gets a limit of its own. From the left, it's two, written with a small minus. From the right, it's four, with a small plus."
+],
+[
+"d08",
+"But at exactly one hour, you pay two. Isn't two the limit? No, that's the value. Wait one moment more, however short, and you pay four."
+],
+[
+"d09",
+"The places near one hour are the ones on the left and the ones on the right, together. One limit has to serve them all. So it exists exactly when both sides have a limit, and the two agree."
+],
+[
+"d10",
+"Some places have one side only. The square root of x, near zero. Left of zero, nothing may go in. So there's no left walker."
+],
+[
+"d11",
+"The right one walks alone. At a hundredth, the root is a tenth. At a ten-thousandth, it's a hundredth. It heads for zero. At such an edge, the limit means this one side."
+],
+[
+"e01",
+"Up to now, each side settled on something. How did we know? Often from two or three rows of a table. Is that enough?"
+],
+[
+"e02",
+"Take the wheel with radius one, and its running mark. For an input x, turn it by pi over x. Its height is our output. The sine of pi over x."
+],
+[
+"e03",
+"Beside it stands an empty graph, and an empty table. We let x come to zero from the right. Where do the heights head?"
+],
+[
+"e04",
+"Put in a tenth. Pi over a tenth is ten pi. That's five whole turns, and the mark is back on the level line. Height zero."
+],
+[
+"e05",
+"A hundredth gives fifty turns. Zero. A thousandth gives five hundred turns. Zero again."
+],
+[
+"e06",
+"Zero, zero, zero. So what's the limit? Everything here says zero."
+],
+[
+"e07",
+"Now try other places, just as near. Two fifths. That's one turn, and a quarter. Two over forty-one. Ten turns, and a quarter. Two over four hundred and one. A hundred, and a quarter."
+],
+[
+"e08",
+"Each time, the mark stops at the top. One, one, one. This table is as neat as the first, and it says something else."
+],
+[
+"e09",
+"So don't let x jump. Let it slide. The mark turns faster, and faster. It draws its waves closer and closer together. Soon it's too fast to follow. The mark becomes a ring of light, and the waves a solid band, from minus one to one."
+],
+[
+"e10",
+"Does it calm down further in? Lay a thin window beside zero, and stretch it. At its left end, it's just as crowded."
+],
+[
+"e11",
+"Then mark one single turn in there, and stretch only that. One clean wave. Up to one, and down to minus one. In a window ten times thinner, there's another whole turn. Just as tall."
+],
+[
+"e12",
+"It can't calm down. As x shrinks, pi over x grows past every number. So there are always more whole turns to come, and each one brings back both one and minus one. No single number is approached. There's no limit, not even from one side."
+],
+[
+"e13",
+"So why did our first table say zero? It only stopped after whole turns. A table shows the places we picked, and nothing about the places between."
+],
+[
+"e14",
+"Then why use tables at all? To guess. For the throw, we had a reason as well. Ten minus five h. That spoke about every gap at once."
+],
+[
+"f01",
+"A table can't be trusted. And a fresh reason for each new formula is slow. But formulas are built from parts. If we know where the parts head, do we know where the whole one heads?"
+],
+[
+"f02",
+"Take two quantities. One heads for two, the other for three. We take it as given that both do settle."
+],
+[
+"f03",
+"First, their sum. Lay them end to end. Say, two point one, and three point one. That's zero point two more than five. Two extra bits, side by side. Both bits shrink, so together they shrink. The sum heads for five."
+],
+[
+"f04",
+"Now their product. Make them the sides of a rectangle. Its area is the product. The finished one, two by three, waits as a faint frame. Area six."
+],
+[
+"f05",
+"At two point one by three point one, the area sticks out. One strip of zero point three. One of zero point two. And a corner of a hundredth."
+],
+[
+"f06",
+"When the sides settle, the strips get thin, and the corner goes even sooner. The area settles on six."
+],
+[
+"f07",
+"And if one side is too short? One point nine, by three point one. Then one strip is missing, and one is extra. Both still shrink."
+],
+[
+"f08",
+"For any slip, call them p and q. Two plus p, times three plus q. That's six, plus three p, plus two q, plus p q. When p and q go to zero, plus or minus, all three extras go with them."
+],
+[
+"f09",
+"Now a quotient. Start with one over the bottom. That's the height of a rectangle whose area is always one. Its base is the bottom, near three. If the base slips by a hundredth, the height hardly moves. It settles on one third."
+],
+[
+"f10",
+"Any quotient is the top, times one over the bottom. That's a product, and we know products. So ours heads for two, times one third. Two thirds."
+],
+[
+"f11",
+"But push the base towards zero. At a hundredth, the height is a hundred. At a thousandth, it's a thousand. Now a tiny slip throws it far out of the frame. So here, the rule stops. The bottom must not head for zero."
+],
+[
+"f12",
+"So small slips in the parts make small slips in the whole. In a sum, they add. In a product, they make strips and a corner. In a quotient, that holds as long as the bottom stays away from zero."
+],
+[
+"f13",
+"And if a part has no limit, does the sum have none? That's not settled. One over x, and minus one over x, both run off beside zero. But their sum is zero, at every place except zero itself. The rules only speak when both parts settle."
+],
+[
+"g01",
+"A rate, at an instant, has a step at the bottom. And the step always goes to zero. So the rule for quotients is silent, exactly where we need it."
+],
+[
+"g02",
+"We've met this trouble as a hole. x squared minus four, over x minus two. At two, both are zero. Which height should the hole have, and by what right?"
+],
+[
+"g03",
+"Draw the top as a blue bar, and the bottom as a green one. At two point one, that's zero point four one, over zero point one. At two point zero one, zero point zero four zero one, over zero point zero one."
+],
+[
+"g04",
+"Both shrink to nothing. But enlarge them together. The blue one is four point one times as long. Then, four point zero one times. They die, but not their ratio."
+],
+[
+"g05",
+"Why do they die together? The top is x minus two, times x plus two. So the same factor is zero, above and below."
+],
+[
+"g06",
+"Beside two, that factor is an ordinary number. Small, but not zero. So we may divide top and bottom by it, and nothing changes. x plus two is left."
+],
+[
+"g07",
+"Lay the two graphs on each other. The same line. Only one has a ring. The walkers stand beside the ring. So they can't tell which line they're on. Both times, they head for four."
+],
+[
+"g08",
+"That's our right to swap. A limit only looks beside the place, and there, the short formula agrees with the long one. So the hole belongs at height four."
+],
+[
+"g09",
+"Are the two formulas equal, then? Everywhere, except at two. There, the long one has no value. For the limit, that makes no difference. For the function, it does."
+],
+[
+"g10",
+"Will there always be such a factor? With whole powers of x, yes. A zero at two means a factor x minus two. If top and bottom are both zero there, both have one. Cancel it, and look again."
+],
+[
+"g11",
+"One warning. Zero over zero doesn't tell you the answer. For the throw, it hid a ten. Now take h squared, over h. That's h. It heads for zero."
+],
+[
+"g12",
+"Turn it over. h, over h squared. That's one over h. From the right, it grows past every number. From the left, it falls below every number. No limit at all."
+],
+[
+"g13",
+"The same zero over zero, and three different ends. What counts is how the top compares with the bottom, on the way there."
+],
+[
+"h01",
+"Sometimes, the factor doesn't show itself. The square root of four plus h, minus two. All over h. Put in zero, and it's zero over zero. But the h we'd like to cancel is locked in, under the root."
+],
+[
+"h02",
+"For a step of zero point one, a calculator gives about zero point two four eight five. That's a guess. We want a reason."
+],
+[
+"h03",
+"So draw it. A square with the area four, plus h. Its side is the root. In its corner, a square with side two, and area four. What sticks out is a thin L. Its area is h."
+],
+[
+"h04",
+"How wide is the L? The big side, minus the small side. The root, minus two. That's the top of our fraction."
+],
+[
+"h05",
+"Now cut the L, and lay its two arms end to end. One arm is as long as the big side. The other, as long as the small one. So the strip is the root, plus two, long. And its area is still h."
+],
+[
+"h06",
+"So the width is the area, over the length. h, over the root plus two. Now divide by h, as our fraction says. The h leaves. One, over the length."
+],
+[
+"h07",
+"Let h shrink. The width is h, over something longer than two. So it has to die with h. Then the root settles on two, and the length on four. The limit is one quarter."
+],
+[
+"h08",
+"If h is below zero, the L is missing, instead of extra. The algebra is the same. So is the quarter."
+],
+[
+"h09",
+"In signs, we multiplied top and bottom by the root plus two. Isn't that a trick? It's multiplying by one. And the strip shows why we chose this one. It's the length that belongs to the width."
+],
+[
+"h10",
+"The step can hide in fractions, too. One over two plus h, minus one half. All over h. On the curve one over x, those are two heights, at two, and one step further. The top is the drop between them."
+],
+[
+"h11",
+"To subtract, give both the same bottom. Two, times two plus h. Then the top is two, minus, two plus h. The twos are gone. Minus h is left. There it is."
+],
+[
+"h12",
+"It cancels with the h below. Minus one, over two, times two plus h. The bottom heads for four, not for zero, so the rule may speak again. The limit is minus one quarter. The minus is the drop."
+],
+[
+"i01",
+"We found one speed, for one ball, at one moment. But look at what we did. Two heights. Their difference. Over the step. Then the step goes to zero. Where in that is a ball?"
+],
+[
+"i02",
+"So try it on the last curve, one over x. How steep is it at two? A straight line has one steepness, the same everywhere. A curve has none ready."
+],
+[
+"i03",
+"Pin a dot at two. Call the rule f. Then the height here is f of two. One step further, it's f of, two plus h. The rise is the second, minus the first."
+],
+[
+"i04",
+"Careful. f of, two plus h, isn't f of two, plus h. Take a tenth. The curve gives about zero point four seven six. Lifting the old height gives zero point six. The first walks along, and asks again. The second only lifts."
+],
+[
+"i05",
+"Now the second dot comes nearer. A step of one. The slope is about minus zero point one six seven. A tenth. Minus zero point two three eight. And from the left, a tenth before. Minus zero point two six three."
+],
+[
+"i06",
+"Where do they head? We know that already. This is the very fraction we took apart. Minus one quarter."
+],
+[
+"i07",
+"Go in with the camera, the same in both directions. The curve gets straighter, until we can't tell it from the purple line. A line that falls by one, for each four across."
+],
+[
+"i08",
+"Now for any curve, and any place, called a. f of, a plus h. Minus f of a. Over h. And the limit, as h goes to zero."
+],
+[
+"i09",
+"This number is what we call the slope of the curve, at the place a. It's the number on which the slopes of the lines settle."
+],
+[
+"i10",
+"For that, the curve needs a height at a, and all around it. And the lines must settle on the same number from both sides. At a corner, the lines from the left settle on one slope, and those from the right on another. So a corner has no slope."
+],
+[
+"i11",
+"Does it fit what we had? On a straight line, every two dots give the same slope. So the limit is that slope. The old meaning is kept."
+],
+[
+"i12",
+"Try it on x times x, at three. Three plus h, squared, minus nine. That's six h, plus h squared. Over h, six plus h. So the slope there is six."
+],
+[
+"i13",
+"Is it always a speed? Only if the output is a place, and the input is time. The unit is always output, for each input. If the curve shows the temperature along a road, its slope is in degrees for each kilometre."
+],
+[
+"j01",
+"A slope is only a number. But going in, we saw a line appear. Which line is it, exactly?"
+],
+[
+"j02",
+"Back to the throw. The point is one second, fifteen metres. The slope is ten. A point and a slope fix a line. Start, plus slope, times step. Fifteen, plus ten, times t minus one."
+],
+[
+"j03",
+"At two seconds, the line is at twenty-five metres. The ball is at twenty. So the line shows where the ball would be, if it had kept the speed it had at one second."
+],
+[
+"j04",
+"You may have heard, such a line touches the curve once, and never crosses it. Let's test that. The curve x cubed, at one. The rise is three h, plus three h squared, plus h cubed. Over h, that heads for three."
+],
+[
+"j05",
+"So the line is one, plus three, times x minus one. Now follow it to the left. It falls, the curve bends down after it, and at minus two, they meet again. Both are at minus eight."
+],
+[
+"j06",
+"And at zero? The rise is h cubed. Over h, that's h squared, and it heads for zero. So the line lies level. And the curve comes from below, and passes right through it."
+],
+[
+"j07",
+"One line meets its curve twice. The other is crossed. That test would throw out both. So we need a better one."
+],
+[
+"j08",
+"Go back to one, and turn the line a little, to three point one. Beside the dot stands a thin bar. The height of the curve, minus the height of the line. Below the line, it counts as minus."
+],
+[
+"j09",
+"Shrink h, and the bar shrinks. Does that make it the right line? No. The bar shrinks for every line through our dot. They all start there, together."
+],
+[
+"j10",
+"So don't ask how small the bar is. Ask how small it is, compared with the step. Bar over h. That's the rise of the curve, minus the rise of the line, over the step. So it's the slope between the dots, minus the slope of the line."
+],
+[
+"j11",
+"Shrink the step, and each time, enlarge the picture, until the step is as long as before. With three point one, the bar stays. Bar over h heads for three, minus three point one. Minus a tenth."
+],
+[
+"j12",
+"Now with slope three. The threes cancel. Bar over h is three h, plus h squared. The same shrinking, the same enlarging. And the bar melts away."
+],
+[
+"j13",
+"This line is called the tangent. Of all lines through the point, only this one leaves a gap that vanishes, even compared with the step. Any other slope is off by a fixed amount, and that amount stays."
+],
+[
+"j14",
+"But the tangent of a circle does touch once, and never cross. For a circle, that's true. In general, the word is about the direction at the point, not about how often they meet."
+],
+[
+"j15",
+"And the tangent of an angle? That was a number, the slope of a line at that angle. This tangent is a line. The two are related, but they aren't the same thing."
+],
+[
+"j16",
+"Where is this used? A bicycle computer times whole turns of the wheel. Two metres in zero point four seconds, that's five metres a second. It's an average, over a stretch. Not the limit. But the stretch is short, so it's good."
+],
+[
+"j17",
+"And where does it break? At a jump. At an endless swing. And at a corner. There, the lines never settle on one number."
+],
+[
+"j18",
+"Now back to our frame. A speed of what, if nothing moves? One frame alone has no speed. Its neighbours give it one, and they allow only one. Ten metres a second."
+],
+[
+"j19",
+"Two tables are left. Nine point five, nine point nine five, nine point nine nine five. And zero, zero, zero. One told the truth. One lied."
+],
+[
+"j20",
+"We said, closes in on. But that's still only a picture. What exactly does it promise?"
+]
+]

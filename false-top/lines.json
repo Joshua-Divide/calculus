@@ -1,0 +1,582 @@
+[
+[
+"a01",
+"The steepest way up. Our walker followed it, metre after metre. And here, at the stone, it ran out."
+],
+[
+"a02",
+"Under her, the ground is level. So is this the top? No. The top is two kilometres away, and a hundred metres higher."
+],
+[
+"a03",
+"Then what is this place? And could she have known, from the ground around her?"
+],
+[
+"a04",
+"The gradient has two parts. Eastward, a hundred and fifty x, minus seventy-five x squared. Northward, minus a hundred y."
+],
+[
+"a05",
+"At the stone, x and y are both zero. So both parts are zero. The flat sheet lies level, and the needle reads zero, whichever way it turns."
+],
+[
+"a06",
+"So let the cell ask its neighbours. A tenth of a kilometre north, the ground is half a metre lower. South, the same."
+],
+[
+"a07",
+"East, it's about three quarters of a metre higher. West, too."
+],
+[
+"a08",
+"For a road that crosses here, this is the highest point. For the ridge, it's the lowest. This is a mountain pass."
+],
+[
+"a09",
+"Where else is our land level? The east part is seventy-five x, times two minus x. That's zero at x equals zero, and at x equals two. The north part is zero only on the road, where y is zero."
+],
+[
+"a10",
+"So there are two level places. The stone, and this one. Here, every neighbour is lower. It's a top."
+],
+[
+"a11",
+"And in a bowl, the middle is level too. But there, every neighbour is higher."
+],
+[
+"a12",
+"Now the other way round. Could a smooth top slant?"
+],
+[
+"a13",
+"Then a small step along the arrow leads higher. A step against it leads lower. With a higher neighbour, it's no top. With a lower one, it's no bottom. So inside the map, a smooth top or bottom has to be level."
+],
+[
+"a14",
+"One kind slips past. A cone, standing on its tip. The tip is the lowest place, but no flat sheet fits there."
+],
+[
+"a15",
+"So two kinds of places go on our list. Level ones, and those without a flat sheet. They're called critical points. They're candidates, no more."
+],
+[
+"a16",
+"Being level is only the entrance test. A top gets through, a bottom gets through, and so does the pass. What tells them apart?"
+],
+[
+"b01",
+"Look at the three flat sheets alone. They're all the same. So the difference must lie in what a flat sheet leaves out."
+],
+[
+"b02",
+"To see what that is, take a small surface with some twist in it. Its height is x squared, times y. We stand at one, one. The height there is one."
+],
+[
+"b03",
+"Step h to the east, and k to the north. The flat sheet says, one, plus two h, plus k."
+],
+[
+"b04",
+"Let both steps be a tenth. Then the sheet promises one point three. But the ground is at one point three three one."
+],
+[
+"b05",
+"What fills that gap? Write the true height. One plus h, squared, times one plus k. And open the brackets."
+],
+[
+"b06",
+"One, two h, and k. The flat sheet had those. The rest, it left out. h squared, and two h k. And one last crumb, h squared times k."
+],
+[
+"b07",
+"How much does each part give? With steps of a tenth, the two squares add zero point zero three. The crumb adds one thousandth."
+],
+[
+"b08",
+"And it fades faster. Make the steps ten times smaller. The squares get a hundred times smaller. The crumb, a thousand times."
+],
+[
+"b09",
+"So keep the squares. The flat sheet starts to bend. First along the east, by h squared. Then it twists, by two h k. And now it clings to the ground."
+],
+[
+"b10",
+"We found this by opening brackets. But most rules have no brackets to open. So where do h squared and two h k come from?"
+],
+[
+"b11",
+"Walk straight through the point. In each unit of time, h to the east, and k to the north. After one unit, we've made the whole step."
+],
+[
+"b12",
+"Along that line, the height is an ordinary curve. And every smooth curve has its parabola. Height, plus slope, plus half the bend."
+],
+[
+"b13",
+"The slope of this walk has two branches. The slope east, times h. And the slope north, times k."
+],
+[
+"b14",
+"For the bend, we ask how each branch changes, while we walk on. The slope east changes because we go east, and because we go north. So this branch splits in two. The other one does too."
+],
+[
+"b15",
+"Four ends. The bend along the east, with h squared. The bend along the north, with k squared. And twice a twist, with h k. East then north, and north then east."
+],
+[
+"b16",
+"The four corners showed that these two twists are equal, as long as the second slopes don't jump. So they join. That's where the two comes from."
+],
+[
+"b17",
+"And the parabola takes half of it all. So here's the bent sheet. The flat sheet, plus one half of this. Bend east times h squared, plus two twists times h k, plus bend north times k squared."
+],
+[
+"b18",
+"Try it on our small surface. Its bend east is two, its bend north is zero, and its twist is two."
+],
+[
+"b19",
+"Two branches of two h k make four. Half of that is two h k. And half of two h squared is h squared. Both are back."
+],
+[
+"b20",
+"Now to the stone. The bend east is a hundred and fifty. The bend north is minus a hundred. No twist. We take the halves. Seventy-five h squared, minus fifty k squared. One goes up, one goes down."
+],
+[
+"b21",
+"At the top, the bend east is minus a hundred and fifty. So it's a hundred, minus seventy-five h squared, minus fifty k squared. Both go down."
+],
+[
+"b22",
+"At both places, our land differs from its bent sheet by the same leftover. Minus twenty-five h cubed. For a tenth of a kilometre, that's two and a half centimetres."
+],
+[
+"b23",
+"Why stop at squares? Because we only ask the close neighbours. There, a cube is far smaller than a square. It matters only where the squares say nothing."
+],
+[
+"b24",
+"So each straight walk has its own parabola. All of them together are one bent sheet. And three numbers hold it. Two bends, and one twist."
+],
+[
+"c01",
+"On our land, the two squares stood apart. One look told us up or down. But what if there's a twist between them?"
+],
+[
+"c02",
+"Here's a surface, still covered. Its rule is x squared, plus y squared, minus three x y. In the middle both slopes are zero, so it's level there."
+],
+[
+"c03",
+"Through the middle stands a glass wall that can turn. It runs east. There y is zero, so the cut is x squared. A valley."
+],
+[
+"c04",
+"Now north. There x is zero, and the cut is y squared. A valley again."
+],
+[
+"c05",
+"Up to the east and west. Up to the north and south. What would you say this place is?"
+],
+[
+"c06",
+"Turn the wall slowly. The valley gets flatter. It lies level. And then, it becomes an arch."
+],
+[
+"c07",
+"On the diagonal, go one east and one north. One, plus one, minus three. That's minus one. The ground has gone down."
+],
+[
+"c08",
+"Take the cover off. It's a pass again, only lying askew. Along the axes, one of the two steps is zero, so the twist is silent. In between, it speaks. And here, it wins."
+],
+[
+"c09",
+"So looking along the axes isn't enough. Must we look along every direction? No. We can get rid of the twist, by completing the square."
+],
+[
+"c10",
+"Take x minus one and a half y, all squared. That gives x squared, and minus three x y. But also two and a quarter y squared. We only had one. So one and a quarter y squared has to go."
+],
+[
+"c11",
+"Now there are two squares, and no twist. One counts up. The other counts down. That's a pass, whatever way it lies."
+],
+[
+"c12",
+"Which number decides? Make the three smaller, and watch the second curve. It gets flatter. At two, it's level. Only x minus y, squared, is left. The surface is a trough."
+],
+[
+"c13",
+"Below two, the second curve opens upward too. Now both count up, and the pass has become a bowl. At zero, the twist is gone."
+],
+[
+"c14",
+"We want that for every surface. So call the bend east a, the twist b, and the bend north c. The bent sheet has a half in front. A half never changes a sign, so we leave it out."
+],
+[
+"c15",
+"The same fold. Pull out a, and make a square, of h plus b k over a. It brings its own b squared over a, times k squared. That's too much again, so we take it away."
+],
+[
+"c16",
+"What's left with k squared, is c, minus b squared over a. On one line, that's a c minus b squared, all over a."
+],
+[
+"c17",
+"So the first square carries a. The second carries this fraction. If a c minus b squared is above zero, dividing by a gives the sign of a. Both squares pull the same way. If it's below zero, they pull opposite ways."
+],
+[
+"c18",
+"Run the slider again. a and c are two, and the twist is minus the slider's number. So we get four, minus its square. At three, it's minus five. At two, it's zero, and there the curve turns over. Below two, it's above zero."
+],
+[
+"c19",
+"That's the test. Work out a c minus b squared. Below zero, it's a pass. Above zero, look at a. If a is positive, it's a bottom. If it's negative, a top."
+],
+[
+"c20",
+"We've seen this number before. It's the area of the tile from two arrows, a d minus b c. Here, both cross numbers are the twist."
+],
+[
+"c21",
+"The stone. A hundred and fifty, times minus a hundred. Far below zero. So it's a pass. The top. Minus a hundred and fifty, times minus a hundred. Above zero, and a is negative. So it's a top."
+],
+[
+"c22",
+"So she could have known. The slopes said nothing. The bends told her."
+],
+[
+"c23",
+"But wait. We judged the bent sheet. The real ground has leftovers. Can they spoil it?"
+],
+[
+"c24",
+"Draw a small disc round the place. The second slopes don't jump. So if this number is above zero in the middle, it's above zero in the whole disc, if the disc is small enough. And a doesn't jump either, so it keeps its sign."
+],
+[
+"c25",
+"Now turn the wall once more. Say a is positive. In every cell of the disc, the squares pull up, in all directions. So every cut starts level, and keeps bending upward. It can only rise. That's a real bottom, leftovers and all. For a top, turn it over."
+],
+[
+"c26",
+"And below zero? Then one cut bends up, and another bends down. Both start level. So close by, there's higher ground and lower ground. That's all a pass needs."
+],
+[
+"c27",
+"One gap is left. We divided by a. What if a is zero? Then the number is minus b squared. With any twist at all, it's below zero."
+],
+[
+"c28",
+"And it is a pass. Set k to one. Two b h, plus c is left. That's a slanted line, so it goes above zero, and below. The plainest case is x times y."
+],
+[
+"d01",
+"Above zero, and below zero, are settled. But at two, the slider passed through zero itself. What does zero tell us?"
+],
+[
+"d02",
+"Three surfaces, and we stand very close to each middle. They all look dead level. For all three, every second slope is zero. So the test gives zero, three times."
+],
+[
+"d03",
+"Now step back. The first is a bottom. The second is a top. The third is a pass."
+],
+[
+"d04",
+"So zero doesn't mean flat. It means the test can't see. It only looks at squares, and in some direction, it finds none. Here, it finds none at all. So the fourth powers decide."
+],
+[
+"d05",
+"Then ask the function itself. x to the fourth, plus y to the fourth, is never below zero. In the middle it is zero. So that's a bottom, and it needs no test."
+],
+[
+"d06",
+"Could we also walk through the middle, along every straight line, and see whether we go up? Careful. Here's a surface that catches us out."
+],
+[
+"d07",
+"It's a product of two factors. y minus x squared, and y minus three x squared. Each is zero on a parabola. Between the two parabolas, one factor is positive, and one is negative. So the ground there is low."
+],
+[
+"d08",
+"Take a straight line through the middle. Leaving the middle, it runs on high ground, until it meets the sickle. Mark that place."
+],
+[
+"d09",
+"Now a flatter line. High ground again, but the mark sits closer. Still flatter, closer still. Each line has its safe stretch, and these stretches shrink towards nothing."
+],
+[
+"d10",
+"And the two axes? They never enter the sickle at all. So along every straight line, we first go up."
+],
+[
+"d11",
+"But bend your path. Walk along y equals two x squared, inside the sickle. There, the height is x squared, times minus x squared. Minus x to the fourth. Down, however close we stay."
+],
+[
+"d12",
+"So it's no bottom. When the test says zero, compare the values near the place. Along lines, and along curves as well."
+],
+[
+"e01",
+"Every test so far has asked the neighbours. But often, we want the best of a whole region. So, where's our land lowest of all?"
+],
+[
+"e02",
+"Not at the stone. Not at the top. The darkest cells sit out here, on the border. A hundred and twelve and a half metres below zero."
+],
+[
+"e03",
+"Why there? Going away from the road, we lose fifty times y squared. That's most at the northern and southern border. And along the road itself, the height is lowest at the stone, and three kilometres east. It's zero there."
+],
+[
+"e04",
+"But is it level there? At the first of these places, the ground still falls northward. A hundred and fifty metres for each kilometre. The land doesn't end its fall. Only our map stops."
+],
+[
+"e05",
+"So on a border, a best place needn't be level. We can be stopped there, while still climbing, or still falling. That's why the border needs a search of its own."
+],
+[
+"e06",
+"Let's do one completely. A round metal plate, with radius two. Its warmth, compared with the room, is x squared, plus y squared, minus two x."
+],
+[
+"e07",
+"Is there surely a warmest place? The plate is limited. It includes its rim. And the warmth has no jump. Those are the same three promises as for a curve between two ends. So yes. And a coldest place, too."
+],
+[
+"e08",
+"First the inside. Both slopes must be zero. Two x minus two, and two y. That's one place only, at one, zero. There, the warmth is minus one."
+],
+[
+"e09",
+"Now the rim. It's a path of its own. On it, x squared plus y squared is always four. So the warmth is four, minus two x."
+],
+[
+"e10",
+"Along the rim, x runs from minus two to two. So the warmth runs from eight, down to zero."
+],
+[
+"e11",
+"Now compare. Minus one, zero, eight. The coldest place is at one, zero. The warmest is at minus two, zero, on the rim."
+],
+[
+"e12",
+"And we can see why. Complete the square. The warmth is the squared distance from the coldest place, minus one. The warmest place is the one farthest away."
+],
+[
+"e13",
+"Is there always a highest? Without a border, not always. Take x plus y, on a map with no end. Whoever stands high can step north-east, and stand higher."
+],
+[
+"f01",
+"A rim allows only some places. So does a track. Here's one, straight across our land. We may not leave it, however tempting the ground beside it."
+],
+[
+"f02",
+"On this track, x plus y is two and a half. It passes north-east of the top. How high does it get?"
+],
+[
+"f03",
+"Try the old test. Where is the gradient zero? At the top, and at the stone. But neither lies on the track. So the old test is no help."
+],
+[
+"f04",
+"Then let's walk, and watch only the contours, the lines of equal height. Here, we're at thirty-four metres. We cut the forty. The sixty. The eighty."
+],
+[
+"f05",
+"Each cut means, we're still changing height. We come from lower ground, and go over to higher. At two, one half, it's eighty-seven and a half. But later, at two and a half, zero, only seventy-eight."
+],
+[
+"f06",
+"So somewhere between, it must turn. Let one contour rise, like the edge of a sheet moving up. At eighty-five, it cuts the track twice. At ninety, twice again, but closer together."
+],
+[
+"f07",
+"At about ninety-two point three, the two cuts become one. The contour only touches the track. Any higher, and it doesn't reach the track at all. So this is the best place."
+],
+[
+"f08",
+"Now bring in the arrows. Where they touch, contour and track run in the same direction. And the gradient stands square on its contour."
+],
+[
+"f09",
+"The track is a contour too. It's the line where x plus y equals two and a half. So the gradient of x plus y, the arrow one, one, stands square on the track."
+],
+[
+"f10",
+"Two arrows, both square to the same direction. On a flat map, that leaves only one line for them. They can point the same way, or opposite ways. But they lie on one line."
+],
+[
+"f11",
+"And at a wrong place? At two, one half, the gradient points straight south. Its shadow falls along the track. So a step that way still gains height."
+],
+[
+"f12",
+"Now slide towards the touch. The shadow shrinks, and it's gone. No step along the track gains anything more. That's the reason behind it all."
+],
+[
+"f13",
+"Now we can calculate. On one line means, the land's arrow is some number, times the track's arrow. We call that number lambda."
+],
+[
+"f14",
+"The track's arrow is one, one. So both parts of the land's arrow are equal to lambda. And the third condition is the track itself."
+],
+[
+"f15",
+"Set the first two equal, and put two and a half, minus x, in for y. Divide by twenty-five, and collect. Three x squared, minus two x, minus ten, is zero."
+],
+[
+"f16",
+"The formula gives x, about two point one nine. So y is about zero point three one. That's our touching place. The height is about ninety-two point three metres, and lambda is about minus thirty-one."
+],
+[
+"f17",
+"It has a second answer. x is about minus one point five two. But that's west of our border, so it isn't on our piece of track."
+],
+[
+"f18",
+"And like every such test, this gives only candidates. A track with ends can be best at an end. So we look there, too. Minus sixty-two and a half metres, and minus twelve and a half. So our place is the highest."
+],
+[
+"f19",
+"Why not put two and a half minus x into the height from the start? Here, that works, and gives the same place. But on a curved track, or with three inputs, we often can't solve for one letter. The arrows don't need that."
+],
+[
+"f20",
+"This factor has a name. It's called a Lagrange multiplier. It says how many times the limit's arrow fits into the other one. It works where the slopes have no jumps, and where the limit's own arrow isn't zero."
+],
+[
+"f21",
+"But minus thirty-one. We needed it on the way, and then we dropped it. Does that number mean anything?"
+],
+[
+"g01",
+"To find out, take a limit that costs something. A field lies against a wall. We have twelve metres of fence, for the other three sides."
+],
+[
+"g02",
+"One side, x, runs along the wall. Two sides, y, run outwards. So x plus two y is twelve. We want the largest area, x times y."
+],
+[
+"g03",
+"Now draw the map of all fields. x across, y up. Every point is one field. All fields we can afford lie on one straight line."
+],
+[
+"g04",
+"The contours are the fields of equal area. Ten cuts the line twice. Sixteen, twice. Eighteen touches it. Six along the wall, three outwards."
+],
+[
+"g05",
+"Check the arrows. For the area, the slopes are y and x. So, three, six. For the fence, one, two. Three times as long, on one line. Lambda is three."
+],
+[
+"g06",
+"Now buy one more metre. The line moves outwards. The touching place slides along, to six and a half, by three and a quarter. The area goes from eighteen, to twenty-one point one two five."
+],
+[
+"g07",
+"That's about three more, for one more metre. A tenth of a metre brings zero point three zero one. Shared by that tenth, it's three point zero one. With a hundredth, three point zero zero one."
+],
+[
+"g08",
+"It closes in on three. On our factor. So lambda is a rate. Square metres of area, for each extra metre of fence."
+],
+[
+"g09",
+"Why must that be so? When the limit moves a little, the best place takes one small step. The extra area is nearly the area's arrow, dot that step. The extra fence is the fence's arrow, dot the same step."
+],
+[
+"g10",
+"One step, and two arrows on one line. But one arrow is three times the other. So the extra area is three times the extra fence."
+],
+[
+"g11",
+"Then why did a whole metre bring three point one two five? Because three is the rate at the start. A whole metre isn't a small step, and the field grows on the way."
+],
+[
+"g12",
+"Now we can read our minus thirty-one. Move the track outwards, away from the top, until x plus y is a hundredth more. Its highest place loses about thirty-one hundredths of a metre."
+],
+[
+"g13",
+"That's how such a factor is used. With a fixed budget, the factor tells what a little more budget would bring. And if it's near zero, more budget hardly helps."
+],
+[
+"h01",
+"One limit left us a line to walk on. In space, one limit leaves a whole surface. And there may be a second one."
+],
+[
+"h02",
+"Here's a pipe. x squared plus y squared is twenty-five. A slanted plane cuts through it. Three x, plus four y, plus five z, is fifty. We must stay on both."
+],
+[
+"h03",
+"So only their cut is left, like a bent wire. Where is it highest?"
+],
+[
+"h04",
+"What we want to be large is z. Its gradient is zero, zero, one. That's an arrow straight up, the same everywhere."
+],
+[
+"h05",
+"Will one limit's arrow do, as before? The pipe's arrow always lies level. So it's never a multiple of up. The plane's arrow is three, four, five. It always slants. So that isn't one, either."
+],
+[
+"h06",
+"So set both arrows at one point of the wire. Each stands square on its own surface. The wire lies in both surfaces. So both arrows are square to the wire."
+],
+[
+"h07",
+"Mix the two, so much of one, so much of the other, and we reach a whole flat fan. It holds every arrow that's square to the wire. The wire runs straight through it."
+],
+[
+"h08",
+"Now slide the bead up. Its up arrow leans out of the fan. So part of it lies along the wire, and there's still height to gain."
+],
+[
+"h09",
+"The lean gets smaller. And here, up falls into the fan. Nothing of it is left along the wire. The bead has stopped gaining. This is minus three, minus four, fifteen."
+],
+[
+"h10",
+"So up must be a mixture of the two arrows. A tenth of the pipe's arrow, and a fifth of the plane's. The level parts cancel. What's left is zero, zero, one. Two limits, two factors."
+],
+[
+"h11",
+"But is it the highest? On the other side of the wire, the lowest point passes the same check. So we take one more look."
+],
+[
+"h12",
+"On the pipe, three x plus four y is a dot product of two arrows, each five long. It's smallest when they point opposite ways. Then it's minus twenty-five. So five z is at most seventy-five, and z at most fifteen. This is the top."
+],
+[
+"h13",
+"The factors are rates again. Raise the plane's fifty by one, and five z may grow by one. So the top rises by a fifth. That's the plane's factor."
+],
+[
+"h14",
+"And if the two arrows lie on one line? Then they span no fan, and the argument breaks. Such points must be checked one by one, like the cone's tip."
+],
+[
+"h15",
+"A machine that learns has the same trouble as our walker. Near a pass, its gradient is almost zero. So its steps get tiny, although the way down goes on."
+],
+[
+"h16",
+"Being level was a question, never the answer. The bends answer it inside. The edge gets its own search. And on a track, the arrows do."
+],
+[
+"h17",
+"So we've found the pass, the top, and the best place on the track. Each is a single point."
+],
+[
+"h18",
+"And the hill is still standing there. How much earth is in it?"
+]
+]

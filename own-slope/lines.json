@@ -1,0 +1,662 @@
+[
+[
+"a01",
+"Two to the x doubles with every step to the right. So how steep is it? There's a rule for powers. The exponent comes down in front, and one is taken off."
+],
+[
+"a02",
+"Try it at zero. Then a zero stands in front. So the rule says, slope zero. Flat. Lay a level line through the dot, and go in."
+],
+[
+"a03",
+"The curve gets straighter and straighter. But it stays tilted. It isn't flat here. The rule is wrong."
+],
+[
+"a04",
+"Why? That rule was made for x squared. There, the base moves, and the exponent stands still. Here, it's the other way round. That's a different kind of curve."
+],
+[
+"a05",
+"So back to the step. We stand on the curve, and go one to the right. From height one, we rise by one. From two, by two. From four, by four."
+],
+[
+"a06",
+"The rise is always the height we stood on. It has to be. One step doubles the height, so it adds the same height once more."
+],
+[
+"a07",
+"And a smaller step, called h? It doesn't double. But it still multiplies, by two to the h. Adding in the exponent means multiplying."
+],
+[
+"a08",
+"That this holds for every x, not only for fractions, and that the curve has no break, we have borrowed. We keep that in mind."
+],
+[
+"a09",
+"Now the rise. New height, minus old height. The old height sits in both parts, so we pull it out. Two to the x, times a bracket. Two to the h, minus one."
+],
+[
+"a10",
+"Divide by the step h. The height stays outside. And look at what's left. There's no x in it. This part doesn't know where we are."
+],
+[
+"a11",
+"What does it do, as h shrinks? From the right, we get one. Then zero point seven one eight. Zero point six nine five six. Zero point six nine three four."
+],
+[
+"a12",
+"From the left, one half. Zero point six seven zero. Zero point six nine zero eight. Zero point six nine two nine."
+],
+[
+"a13",
+"The two rows close in, on about zero point six nine three one. The exact number they head for, we call L."
+],
+[
+"a14",
+"But a table has lied to us before. Right. That this number settles, we've read from a table, and from a picture. We haven't proved it."
+],
+[
+"a15",
+"What we have shown is this. If it settles, then the slope is the height, times L. Everywhere."
+],
+[
+"a16",
+"At zero, the height is one. So L itself is the slope there. That's the tilt we saw. At height two, the slope is two times L. At four, four times."
+],
+[
+"a17",
+"The dots join up. And now, push the purple curve over the blue one. It's the same curve, at zero point six nine three times its height."
+],
+[
+"a18",
+"That's new. An arch turned into a straight line. A sine turned into a cosine. This one stays itself. Only that number is in the way. Is there a curve without it?"
+],
+[
+"b01",
+"So let the base slide. Call it a. The same steps work for any base above zero. Each has a fixed number of its own. Could one of them have the number one?"
+],
+[
+"b02",
+"At two, the purple curve runs below the blue one. Jump to three. Now it runs above. One point zero nine nine."
+],
+[
+"b03",
+"So somewhere in between, they should meet. Two and a half. Below. Two point seven five. Above. Two point seven. A hair below."
+],
+[
+"b04",
+"And at about two point seven one eight, there's only one line left."
+],
+[
+"b05",
+"At height one, the slope is one. At height five, it's five. The slope isn't always one. It's always the height. How steep it is, is how high it is."
+],
+[
+"b06",
+"You can see it on the ground, too. Lay the tangent at the dot, and follow it down to the axis. The rise is the height. The slope is the height as well. So the run must be one."
+],
+[
+"b07",
+"Wherever the dot goes, the foot of its tangent stays exactly one step behind."
+],
+[
+"b08",
+"For two to the x, the foot stays behind too, but further. There, the slope is only L times the height. So the run is one over L. About one point four four three."
+],
+[
+"b09",
+"We found this base with a slider. That gives digits, but never the exact number. Can we get it without searching?"
+],
+[
+"b10",
+"All these curves are one curve, at different paces. So squeeze two to the x sideways, with our old knob, k. Every rise stays. Every run gets k times shorter. So every slope grows k times."
+],
+[
+"b11",
+"The number was L. Now it's k times L. We want that to be one. So k is one over L."
+],
+[
+"b12",
+"And the base? Two to the k times x, is two to the k, all to the x. So the base is two, to the one over L. That's exact."
+],
+[
+"b13",
+"Only now, the digits. One over L is about one point four four two seven. And two to that power, is about two point seven one eight two eight."
+],
+[
+"b14",
+"This number gets a name. e. It's the base whose curve has its own height as its slope."
+],
+[
+"b15",
+"Why such an odd number? The question is clean. Which growth is as fast as it is big? The digits are only our way of writing the answer."
+],
+[
+"b16",
+"And is it the only one? Any slower pace is too flat. Any faster pace, too steep. So among these curves, yes."
+],
+[
+"b17",
+"But five times e to the x is its own slope as well. Stretch the heights five times, and the slopes stretch along. The flat line at zero does it too. Height zero, slope zero."
+],
+[
+"b18",
+"And these digits. We've seen them. One coin, at a bank that pays in ever smaller pieces. An accident? We leave the coin's number lying here, and come back for it."
+],
+[
+"c01",
+"For e, the fixed number is one. Two had zero point six nine three. Three had one point zero nine nine. Do we need a new table for every base?"
+],
+[
+"c02",
+"Let's build the others out of e. Two boxes in a row. The first makes x into k times x, with k a fixed number. The second takes e to that power."
+],
+[
+"c03",
+"Now a small step runs through. The first box makes it k times as big. The second multiplies by its own height. Rates in a chain multiply. So the slope is k, times e to the k x."
+],
+[
+"c04",
+"So that's all we need. Write two to the x as e to the k x, and its fixed number is k. Which k turns e into two?"
+],
+[
+"c05",
+"Ask the curve. Go across at height two, and down to the axis. We land at about zero point six nine three one. That's the number from the table!"
+],
+[
+"c06",
+"It must be. We made e, as two to the one over L. Take both to the power L. Then e to the L, is two."
+],
+[
+"c07",
+"So this number was an exponent all along. Which exponent makes two out of e? That's a question for a logarithm, with the base e."
+],
+[
+"c08",
+"It's used so often that it has its own name. The natural logarithm. On the screen, two letters. l, n."
+],
+[
+"c09",
+"Now the others are easy to find. Height three lies above one point zero nine nine. Height one, above zero. And one half lies to the left, above minus zero point six nine three."
+],
+[
+"c10",
+"And four? Guess first. Four is two doublings. So it's twice the number of two. One point three eight six."
+],
+[
+"c11",
+"So for any base above zero. a to the x is e, to the x times the natural log of a. And its slope is the natural log of a, times a to the x."
+],
+[
+"c12",
+"That's why it's called natural. Take ten as the base, and a factor of two point three zero three comes along. We've had such a guest before, when we measured angles in degrees."
+],
+[
+"c13",
+"Is every exponential e, then? Yes, with its input stretched. If k is above zero, it grows. Below zero, it dies away. And the slope is still k times the height."
+],
+[
+"c14",
+"Take money that grows smoothly, by five per cent a year. A hundred, now. How fast is it growing at this moment? Five a year? No. About four point eight eight."
+],
+[
+"c15",
+"The missing zero point one two come during the year. They're the growth of what has only been added since."
+],
+[
+"c16",
+"And below zero. Here's the coffee again. Two hundred milligrams, and after five hours, half of it. How fast does it leave, at one moment? e, to the five k, must be one half."
+],
+[
+"c17",
+"Then five k is minus zero point six nine three. And k is minus zero point one three eight six an hour."
+],
+[
+"c18",
+"At two hundred, it falls by twenty-seven point seven milligrams an hour. At a hundred, by thirteen point nine. Half as much there, half as much lost."
+],
+[
+"d01",
+"Put our slopes in a row. x cubed gives three x squared. x squared gives two x. x gives one. And one over x, gives minus one over x squared."
+],
+[
+"d02",
+"In the lower row, there's a gap. After the plain number should come one over x. It isn't there. No power has it as its slope."
+],
+[
+"d03",
+"The one that should stand above it is x to the zero. But that's one everywhere. A flat line, with slope zero."
+],
+[
+"d04",
+"So we need a new curve. And there's one that we haven't turned over yet. This is e to the x. Take the dot at height five. Its slope is five. One across, five up."
+],
+[
+"d05",
+"Now turn the sheet, over the slanted line where both sides are equal. Across and up change places. So now it's five across, and one up. The slope is one fifth."
+],
+[
+"d06",
+"What went in, now comes out. So this is the natural log. And the dot that stood at height five, now stands at x equals five."
+],
+[
+"d07",
+"May we do that at every dot? Yes. The first curve is never level, so the turned one is never upright. And as with the root, a curve that always climbs without a break has a way back without a break."
+],
+[
+"d08",
+"At height two, the slope was two. Now it's one half. At a hundred, one hundredth."
+],
+[
+"d09",
+"It's always one over the place where the dot stands. For the old slope was the height. And the old height is the new x. So the slope of the natural log of x, is one over x."
+],
+[
+"d10",
+"And the gap in the row is closed. Not by a power, but by a logarithm. For x above zero."
+],
+[
+"d11",
+"Far out, the curve looks almost level. At a hundred, one more step across lifts it by only about zero point zero one. Is there a ceiling?"
+],
+[
+"d12",
+"No. To get one higher, you have to go e times as far. From a hundred, to about two hundred and seventy-two. Then e times as far again."
+],
+[
+"d13",
+"Height ten comes at about twenty-two thousand and twenty-six. Name any height. The place is e to that height. It only gets later, and later."
+],
+[
+"d14",
+"But the slope goes to zero! Doesn't the curve have to stop? No. A slope that fades isn't a height that ends. What counts is how fast it fades. And one over x fades too slowly."
+],
+[
+"d15",
+"Left of zero, the natural log has nothing to say. e to a power never gets down there. But take the distance from zero instead, and you get the mirror picture."
+],
+[
+"d16",
+"At minus two, it falls, with slope minus one half. That's one over x, once more."
+],
+[
+"d17",
+"The chain agrees. Left of zero, the distance is minus x. That gives one over minus x, times minus one. The two minuses cancel."
+],
+[
+"d18",
+"And other bases? The logarithm to base two counts doublings, and each doubling is zero point six nine three of ours. So divide by the natural log of two. The slope is one over, x times the natural log of two."
+],
+[
+"d19",
+"It works for every base above zero, except one. One to any power stays one, so it has no logarithm. And only with e is there nothing extra."
+],
+[
+"e01",
+"Back to the coin. The year is cut into n pieces, and each piece multiplies by one, plus one over n. Twelve pieces give two point six one three. A hundred give two point seven zero four eight. A thousand, two point seven one six nine."
+],
+[
+"e02",
+"Two things pull at it. Each factor heads for one, and one to any power is one. But there are more and more factors, and they push it up."
+],
+[
+"e03",
+"People write it as, one to the infinity. That isn't a sum we can do. It's a contest."
+],
+[
+"e04",
+"And such contests can end anywhere. With one over n squared in the bracket, it stays near one. With two n as the exponent, it goes past seven. With n squared, it runs away. So looking won't do."
+],
+[
+"e05",
+"Take ours apart. The exponent is in the way. A logarithm brings it down in front. n, times the natural log of one, plus one over n."
+],
+[
+"e06",
+"Its values. Zero point six nine three. Zero point eight one one. Zero point nine six one. Zero point nine nine five. It looks like one. But why one?"
+],
+[
+"e07",
+"One over n is a small piece. Call it h, our old name for a small step. Then n times, is the same as, divided by h."
+],
+[
+"e08",
+"Do you recognise it? Take the curve of the natural log, at x equals one. Its height there is zero. Go h further, and its height is the natural log of one plus h. So that's a rise, over a run."
+],
+[
+"e09",
+"Now let n grow. Then h shrinks. The second dot runs in, and the line becomes the tangent at one. Its slope is one over x, and x is one. So it's one."
+],
+[
+"e10",
+"So the logarithm of our bar goes to one. And the bar is e, to its logarithm. e to the x has a slope everywhere, so it has no break. If the exponent goes to one, the bar goes to e to the one."
+],
+[
+"e11",
+"And that's e. It was no accident."
+],
+[
+"e12",
+"It makes sense. Paid in ever finer pieces, money grows at every moment by what is there now. That's the curve whose slope is its height. After one year, it stands at e."
+],
+[
+"e13",
+"And the other three? Their logarithms hold the same ratio, that goes to one. But times one over n. Times two. Times n. So they go to zero, to two, and past every bound."
+],
+[
+"e14",
+"And the contests end at one. At e squared, about seven point three nine. And nowhere."
+],
+[
+"e15",
+"Is the bank's open card done? That it settles on one number, yes. That it climbs at every single step, and so never passes three, not yet. For that we need to know how the log curve bends, and that's for the next film."
+],
+[
+"e16",
+"And let's be honest about what it stands on. One number that we read from a table. And one thing we borrowed, that the powers have no break, and keep their rules between the fractions. Everything about e rests on those two."
+],
+[
+"f01",
+"In x squared, the base moves. In two to the x, the exponent. And if both move? x, to the x."
+],
+[
+"f02",
+"Take x above zero. The curve comes from near one, sinks to about zero point six nine two, and then climbs. At two, it's four high."
+],
+[
+"f03",
+"How steep is it there? The rule for powers offers four. The rule for exponentials offers x to the x, times the natural log of x. That's about two point seven seven."
+],
+[
+"f04",
+"But the curve is steeper than both. We measure. A step of zero point one gives seven point five. A step of a thousandth, six point seven eight."
+],
+[
+"f05",
+"Each rule let one x stand still. So we need a way where both can move. The exponent is in the way again. A logarithm brings it down. The natural log of y, is x times the natural log of x."
+],
+[
+"f06",
+"Now it's a plain product. And does y have a slope at all? Yes. It's e, to this product. A chain of parts that all have one."
+],
+[
+"f07",
+"Take slopes on both sides. On the left, y is itself a function of x. So it's one over y, times the slope of y."
+],
+[
+"f08",
+"On the right, a product. One, times the natural log of x. Plus x, times one over x. Together, the natural log of x, plus one."
+],
+[
+"f09",
+"Multiply by y. The slope is x to the x, times, the natural log of x plus one. At two, that's about six point seven seven."
+],
+[
+"f10",
+"And that's four, plus two point seven seven. The two wrong answers, added up! Each rule had seen one half of it."
+],
+[
+"f11",
+"See why. Move the base alone by a small step. A rise. Then the exponent alone. A second rise, on top. Its start is a hair higher, but as the step shrinks, that hair shrinks away, even when divided by h."
+],
+[
+"f12",
+"Something useful was left over on the way. The slope of y, divided by y. What is it? It's how fast a thing grows, as a share of its size. Five a year is a lot for a hundred. For a million, it's hardly anything."
+],
+[
+"f13",
+"Take a sheet. In one small step, its width grows by three per cent, and its height by two. How much does its area grow?"
+],
+[
+"f14",
+"Three, plus two, plus a tiny corner. Five point zero six per cent. The corner is a share of a share. Divide by the step, let it shrink, and the corner dies."
+],
+[
+"f15",
+"So in a product, the shares add. The product rule says the same, once you divide it by f times g. f prime over f, plus g prime over g."
+],
+[
+"f16",
+"And in a fraction, the share of the bottom is taken away. The bigger the bottom gets, the smaller the whole."
+],
+[
+"f17",
+"Now this one. x plus one, cubed, times the root of x, over x squared plus one. With the product rule, we'd be busy for a page. With shares, we go part by part, at x equals one."
+],
+[
+"f18",
+"The cube is the same factor three times. So it counts the share of that factor three times. The factor is two, and its slope is one. A share of one half. Three times that, is three halves."
+],
+[
+"f19",
+"At one, the share of x is one over one. Two roots together make x, so one root has half of that. And the bottom has slope two, on a size of two. That's a share of one, and we take it away."
+],
+[
+"f20",
+"Three halves, plus one half, minus one. Together, one. So the slope is as big as the thing itself. Eight, times one, over two. That's four."
+],
+[
+"f21",
+"Does it always work? Where the thing itself is zero, there's no share of its size, and no logarithm. Where it's below zero, we take its distance from zero, and it works as before."
+],
+[
+"g01",
+"The power rule holds for whole exponents, below zero, and for fractions. But between the fractions there are more numbers. The root of two, for one. No rule of ours covers it."
+],
+[
+"g02",
+"Slide the exponent, called r. One half, the root. Two, the square. Now stop at the root of two. The curve is there. At two, it's about two point six six five high. But how steep?"
+],
+[
+"g03",
+"Write x differently. x is e, to the natural log of x. So x to the r, is e, to the r times the natural log of x. That's a chain, and we know both boxes."
+],
+[
+"g04",
+"The outer slope is its own height, x to the r. The inner slope is r over x."
+],
+[
+"g05",
+"Multiply. Dividing by x takes one off the exponent. So it's r, times x to the r minus one. The old pattern, in one line, for every r."
+],
+[
+"g06",
+"At two, with the root of two, that's about one point eight eight five."
+],
+[
+"g07",
+"Now slide through all of them. Both curves move without a jump. At r equals zero, the blue one lies level, and the purple one lies on zero. The factor r wipes it out. That's why one over x never came from a power."
+],
+[
+"g08",
+"Then why did we work through all the others? Because squares and cubes show why the rule is so. And for some exponents it also holds left of zero, where the logarithm has nothing to say."
+],
+[
+"h01",
+"e to the x is unchanged by one slope. So also by a hundred. What becomes of the others, if we go on, and on?"
+],
+[
+"h02",
+"x cubed goes down first. Three x squared. Six x. Six. Then zero. And zero for ever."
+],
+[
+"h03",
+"Each step takes one power away, and leaves its exponent in front, as a factor. In the end, only a number is left. And a number has slope zero. In e to the x, there's no power of x to take away."
+],
+[
+"h04",
+"Our thrown ball gets there even sooner. Height, velocity, then minus ten, for the pull. And from there on, zero."
+],
+[
+"h05",
+"The sine becomes the cosine. Then minus sine. Minus cosine. And sine again. And the hundredth? That's twenty-five rounds of four. The sine itself."
+],
+[
+"h06",
+"One over x never ends, either. Minus one over x squared. Two over x cubed. Minus six over x to the fourth. The exponent starts below zero, and only moves further down. And each one that comes down brings a minus."
+],
+[
+"h07",
+"Watch what gathers in front. x to the fifth. Five. Five times four. At the end, five times four, times three, times two, times one. A hundred and twenty."
+],
+[
+"h08",
+"For so many slopes, we'd need too many little primes. So we write the number, in brackets. That's the fifth slope. Not the fifth power."
+],
+[
+"h09",
+"What is a third slope good for? The first slope of a place is velocity. The second, acceleration. The third says how fast the acceleration changes. When a bus brakes, and then stands, that's the jerk."
+],
+[
+"h10",
+"But the great use of the whole row is still to come."
+],
+[
+"i01",
+"The sine comes back after four slopes. e to the x, after one. Is there something that comes back after two?"
+],
+[
+"i02",
+"e to the x is lopsided. It runs away on the right, and dies away on the left. So lay its mirror picture over it. e to the minus x. They cross at height one."
+],
+[
+"i03",
+"At every x, an upright bar joins the two. Mark its middle. The marks draw a bowl, lowest at one, and the same on both sides. For the mirror only swaps the ends of a bar, and its middle stays."
+],
+[
+"i04",
+"The middle is half of the sum. e to the x, plus e to the minus x, over two. It's called, cosh."
+],
+[
+"i05",
+"What's missing, up to e to the x, is half of the bar. e to the x, minus e to the minus x, over two. It goes through zero, and in the mirror, it turns over. It's called, sinh."
+],
+[
+"i06",
+"Together, they're exactly e to the x. In the sum, the halves of e to the minus x cancel. At one, that's about one point five four three, plus one point one seven five."
+],
+[
+"i07",
+"Now take slopes. e to the x stays. e to the minus x only gets a minus. So the half sum becomes the half difference. And one more slope brings it back."
+],
+[
+"i08",
+"Cosh gives sinh, and sinh gives cosh. Two steps, and we're home. The sine and cosine did it with a minus. Here, there's none."
+],
+[
+"i09",
+"That's half the reason for the names. Here's the other half. Go cosine t across, and sine t up. The dot runs round a circle, and the two squares add up to one."
+],
+[
+"i10",
+"Now cosh t across, and sinh t up. The dot starts at the same place. But it runs off, along another curve."
+],
+[
+"i11",
+"At t equals one, the squares are about two point three eight one, and one point three eight one. Their difference looks like one. Is it always?"
+],
+[
+"i12",
+"Cosh plus sinh is e to the x. Cosh minus sinh, e to the minus x. Multiply them, and you get one. But a sum times a difference, is a difference of squares. So cosh squared, minus sinh squared, is one. Always."
+],
+[
+"i13",
+"The curve with this rule is called a hyperbola. That's the h at the end of both names."
+],
+[
+"i14",
+"So are they waves, too? No. They don't repeat, and both leave every bound. They only share the laws, up to a sign. And here, t isn't an angle."
+],
+[
+"i15",
+"You have seen this bowl. A chain that hangs between two posts has this shape. Why, a later film will show."
+],
+[
+"j01",
+"Sine over cosine gave us the tangent. And run backwards, it had a very plain slope. So let's try it with the new pair. Sinh, over cosh. It's called, tanh."
+],
+[
+"j02",
+"At one, it's zero point seven six two. At two, zero point nine six four. At three, zero point nine nine five. Does it settle on one?"
+],
+[
+"j03",
+"Divide top and bottom by e to the x. On top, one minus e to the minus two x. Below, one plus the same. Far out, that piece dies. One over one. So yes."
+],
+[
+"j04",
+"On the left, sinh turns over, and cosh doesn't. So there it settles on minus one. And in between, it runs smoothly through zero."
+],
+[
+"j05",
+"Its slope? The rule for fractions gives, cosh squared minus sinh squared, over cosh squared. The top is one! So it's one over cosh squared."
+],
+[
+"j06",
+"In the middle, that's one. At one, zero point four two. Further out, hardly anything."
+],
+[
+"j07",
+"Now run them backwards. First sinh. It always climbs, so it takes each height once. Turn the sheet over. The way back is called, arsinh."
+],
+[
+"j08",
+"If y is the arsinh of x, then sinh y is x. The slope of sinh there is cosh y. Turned over, one over cosh y. But we want it in x."
+],
+[
+"j09",
+"Our law helps. Cosh squared is one, plus sinh squared. That's one plus x squared. And cosh is never below zero, so we take the plus root. The slope is one over the root of x squared, plus one. For every x."
+],
+[
+"j10",
+"Next, tanh. It always climbs, too. Turn its sheet over, and the two level lines become two walls. The way back is, artanh. Now tanh y is x."
+],
+[
+"j11",
+"The slope of tanh was one over cosh squared. Divide our law by cosh squared, and you see, that's one minus tanh squared. So, one minus x squared. Turned over, one over, one minus x squared. Between minus one, and one."
+],
+[
+"j12",
+"Last, cosh. The bowl takes each height above one twice. So it has to give up its left half, before we turn it. The way back is, arcosh."
+],
+[
+"j13",
+"Now cosh y is x. The slope there is sinh y, and by the law, that's the root of x squared, minus one. So one over that root, for x above one. At one itself, the bowl was level. Turned over, it's upright, and has no slope."
+],
+[
+"j14",
+"Look at the two columns. The arcsine has one minus x squared, under the root. The new one has a plus. With the arctangent, the plus became a minus. And with the arccosine, the minus in front is gone, and the two parts under the root have changed places."
+],
+[
+"j15",
+"The way was the same each time. One over the slope at the matching point, and one law, to write it in x. The law has another sign. So the answers have one, too."
+],
+[
+"j16",
+"Do we need the new names at all? Sinh is made of e. So its way back should be made of logarithms."
+],
+[
+"j17",
+"Take sinh y is x, and cosh y is that root. Add them. On the left stands e to the y. So y is the natural log, of x plus the root of x squared plus one."
+],
+[
+"j18",
+"Try one. The turned curve says zero point eight eight one. The logarithm says the same."
+],
+[
+"j19",
+"And what are they for? Tanh squeezes any number into the space between minus one and one. That's why many learning machines use it. And the ways back will return, when we look for areas."
+],
+[
+"j20",
+"But e itself is everywhere. Medicine that leaves the blood. A cup that cools down to the room. A charge that leaks away. Wherever the change is a fixed share of what is there, this curve appears."
+],
+[
+"j21",
+"Now every formula we know has a slope that we can write down, wherever its rule holds. A formula goes in, a formula comes out."
+],
+[
+"j22",
+"But what does it tell us about the thing itself? Where does the ball turn? Where is a road steepest? And did a car go too fast, between two cameras that never saw it speeding?"
+]
+]

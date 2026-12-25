@@ -1,0 +1,654 @@
+[
+[
+"a01",
+"Nine metres. That's how far the cart rolled. For this one number we needed stairs of blocks, shells of cubes, and a whole page."
+],
+[
+"a02",
+"Next in line stands t cubed. It wants a page of its own. Behind it waits the sine of t, and for that one, we have no page at all."
+],
+[
+"a03",
+"So let's try something else. Every area so far stood between two still edges. What if the right edge starts to move?"
+],
+[
+"a04",
+"Take the ball we threw. All we know is its velocity. Twenty, minus ten t, metres a second. The edge waits at zero."
+],
+[
+"a05",
+"Below it, an empty graph. Across, the same seconds. Upwards, the area behind the edge, in metres. A thread ties the edge to a dot."
+],
+[
+"a06",
+"The edge moves to one second. The area behind it is twenty high at the left, and ten high at the right. That's fifteen on average, one second wide. So the dot climbs to fifteen."
+],
+[
+"a07",
+"At two seconds, twenty. At three, the last piece hangs below the axis. It counts as minus five, so we're back at fifteen. At four, nothing is left. Zero."
+],
+[
+"a08",
+"Now join the marks. It's an arch, and we know this arch. It's the height of the ball."
+],
+[
+"a09",
+"Which rule is it? Let the edge stand anywhere, at x. Twenty high and x wide, that's a rectangle of twenty x. But a triangle is missing on top. It's x wide, and ten x high. Half of that box is five x squared."
+],
+[
+"a10",
+"So the area behind the edge is twenty x, minus five x squared. That's the ball's height rule. And this time, nobody measured a height."
+],
+[
+"a11",
+"Look closely, there are two letters now, with two jobs. The edge stands still, at x. Meanwhile t runs, from zero up to x, and picks up strip after strip."
+],
+[
+"a12",
+"We write it like this. a of x, is the integral from zero to x, of f of t, d t. One letter couldn't do both. It would have to stand still, and run."
+],
+[
+"a13",
+"For every place of the edge, there's one amount behind it. One in, one out. So the area so far is a function. One curve makes another."
+],
+[
+"a14",
+"But maybe that's only about balls. So take the ball away. Under the plain line two t, the area is a triangle, x wide and two x high. The edge finds one, four, nine. That's x squared."
+],
+[
+"a15",
+"Under t squared there's no triangle. So we take the old page once more, and write x where the three was. A strip is x over n wide, and its height holds two more x. All three of them step out in front."
+],
+[
+"a16",
+"What stays behind heads for one third, as before. So the area is x cubed, over three. At three, that's twenty-seven over three. Nine. The cart's number."
+],
+[
+"a17",
+"Now put the three pairs side by side. On the left the curve, on the right its area so far."
+],
+[
+"a18",
+"And read them from right to left. What's the slope of x squared? Two x. The slope of x cubed over three? x squared. Every time, the curve we started from comes back."
+],
+[
+"a19",
+"For the ball that's no wonder. Its velocity is the slope of its height. But in the other two pairs, nothing moved. Nobody asked for a slope. We were adding strips. So why does a slope come out?"
+],
+[
+"b01",
+"Three examples prove nothing. The fourth could break it. So we take a curve with no formula at all, drawn freehand."
+],
+[
+"b02",
+"Let the edge run. Where the curve is high, the dot below climbs fast. Where the curve is low, the dot hardly climbs."
+],
+[
+"b03",
+"Where the curve meets the axis, the dot goes level. Under the axis, it sinks. So it isn't about formulas. The height up here seems to steer the slope down there."
+],
+[
+"b04",
+"Let's catch it in one small step. Back to t squared, with the edge at two. We move it on, by a tenth. What's new? Everything behind it was there before. Only this sliver has been added."
+],
+[
+"b05",
+"How much is in it? We fence it in, with two boxes. The low one is two squared high. Four. The tall one, two point one squared. Four point four one. The sliver lies between them."
+],
+[
+"b06",
+"The rule we found says how much. x cubed over three grows by about zero point four two zero three. And below, that's exactly how far the dot has climbed."
+],
+[
+"b07",
+"So how fast does the area grow? Its rise, divided by the step. First level the sliver, into a box with the same area. That box is a tenth wide. Divide the area by the width, and what's left is the height. About four point two zero three."
+],
+[
+"b08",
+"See it below. The small triangle under the dot grows, and keeps its tilt, until its step is one. Now its rise is four point two zero three. The slope down here is the height of the box up there."
+],
+[
+"b09",
+"That height lies between the two boxes. Between four, and four point four one. Now a step of a hundredth. The tall box is only four point zero four zero one."
+],
+[
+"b10",
+"And a step back? From two to one point nine, the area loses its sliver, and the step is minus as well. Minus over minus is plus. This time the height lies between three point six one, and four."
+],
+[
+"b11",
+"From both sides, the walls close in on four. What lies between them has no choice. At two, the area grows at the rate of four. And that's how high the curve stands there."
+],
+[
+"b12",
+"But didn't we throw away the little cap on top? No. It sits inside the tall box. After dividing by the step, it adds at most zero point four one. Then at most zero point zero four zero one. And that goes to zero."
+],
+[
+"b13",
+"Try it on the ball, at one second, with a tenth of a second more. The sliver is between nine and ten high, and holds zero point nine five metres. That's nine point five metres a second."
+],
+[
+"b14",
+"We've seen that number. It stood in our table, when we hunted for the speed in one instant. Each of those averages was a sliver like this one, seen from below."
+],
+[
+"b15",
+"Now any curve, as long as it's unbroken at the edge. Name a distance, however small. Epsilon. If the sliver is thin enough, all its heights stay within epsilon of f of x. So the levelled height does too."
+],
+[
+"b16",
+"So the slope of the area so far, is the height of the curve at the edge. a prime of x, equals f of x."
+],
+[
+"b17",
+"That's called the fundamental theorem of calculus, first part. In plain words, new area is height times step. Divide by the step, and the height is left."
+],
+[
+"b18",
+"We asked for an unbroken curve. Is that needed? The cart once jumped, from two metres a second to five. Slivers before the jump say two. Slivers after it say five. So below, the area has a corner there, and no single slope."
+],
+[
+"b19",
+"Or take a level line at one, and lift a single dot to seven. One dot has no width, so no area changes. Below, the slope is still one. But the curve says seven. There the claim is false."
+],
+[
+"b20",
+"So the edge has to stand where the curve is unbroken. Then it's no chance. The area must grow as fast as the curve is high."
+],
+[
+"c01",
+"Now we can pay an old debt. Right at the start, we found the ball's rule in a list of heights. It fitted. But why it had to be that rule, we left open."
+],
+[
+"c02",
+"So we take the rule out of its frame. What do we really have? One measured fact. In every second, gravity changes the velocity of a flying ball by minus ten metres a second."
+],
+[
+"c03",
+"Upwards counts as plus. We leave out the air. And the ten is rounded. Measured, it's about nine point eight."
+],
+[
+"c04",
+"Drop a ball. After one second it has minus ten, then minus twenty, then minus thirty. Now throw one up, at twenty. Then ten. Zero. Minus ten. Minus twenty. The same loss, whether it rises, stands, or falls."
+],
+[
+"c05",
+"That's all gravity says. It never mentions a height. We used to go down these three sheets, by taking slopes. Height, velocity, acceleration. Now only the lowest is lit, and we have to climb."
+],
+[
+"c06",
+"The quick idea is, velocity times time. Twenty minus ten t, times t. At two seconds, that's zero. So the ball would lie on the ground, at the very moment it's at its top. It gives the whole trip the velocity of its last moment."
+],
+[
+"c07",
+"So we climb properly. Which curve has the slope minus ten, everywhere? The middle sheet fills with small strokes, all tilted alike."
+],
+[
+"c08",
+"Now slide a line through them. Minus ten t fits. Minus ten t plus five fits. Plus twenty fits too. Lifting a line doesn't change its tilt."
+],
+[
+"c09",
+"Could something quite different fit as well? No. Two curves with equal slopes, on one stretch, keep a fixed gap. So these are all of them. Minus ten t, plus c, and c is any fixed number."
+],
+[
+"c10",
+"Which one is ours? The launch decides. At zero seconds the velocity was twenty. One line lights up, and the rest go out. Twenty, minus ten t."
+],
+[
+"c11",
+"One sheet higher. Now the strokes have the slope twenty minus ten t. Steep at the left. Level at two seconds. Falling after that."
+],
+[
+"c12",
+"Whose slope is that? Twenty t brings the twenty. For minus ten t, we try minus ten t squared. Send it forward. Minus twenty t. Twice too much. So take half. Minus five t squared. Now it fits."
+],
+[
+"c13",
+"Where does this five come from, if gravity is ten? The lost velocity grows evenly, from zero to ten t. So on the way, only half of it was missing, on average. In the picture, a triangle is half of its rectangle."
+],
+[
+"c14",
+"After one second, that makes five metres. That's how far our real ball hung below the straight line it was thrown along. Now we know why it was exactly five."
+],
+[
+"c15",
+"It works for any whole power. Raise the power by one, and divide by the new one. t squared gives t cubed over three. Then check it forwards. The three comes down in front, and the division takes it away."
+],
+[
+"c16",
+"Back on the top sheet, the strokes are full of arches, one above another. Twenty t, minus five t squared, plus any fixed height. Our ball starts in the hand, at zero. One arch lights up."
+],
+[
+"c17",
+"And now the test. The heights from the film of the throw. Eight point seven five. Fifteen. Eighteen point seven five. Twenty. And down again, to zero. Every one lands on the curve."
+],
+[
+"c18",
+"So the rule goes back into its frame. This time it hangs there for a reason. One pull, one velocity at the start, one height at the start. The ball has no freedom left."
+],
+[
+"c19",
+"One riddle goes with it. In that first list, the changes changed too, always by minus two and a half. Why? Take two half seconds that are neighbours. The area under the velocity line, over each one, is the climb in that half second."
+],
+[
+"c20",
+"Slide the later one over the earlier. It's five lower everywhere. So a band sticks out, five high and half a second wide. Two and a half metres. And it's the same band all along the line. That was gravity, from the start."
+],
+[
+"c21",
+"Now change only the start. Throw from a roof, twenty-five metres up. It's the same arch, twenty-five higher. It meets the ground after five seconds."
+],
+[
+"c22",
+"Or throw harder, at twenty-five. Then only the first number changes. The five stays, because it's half of gravity's ten, and gravity doesn't care how hard we throw."
+],
+[
+"c23",
+"And why does gravity do that? Here we stop. That one number we measured. Everything else in this picture follows from it."
+],
+[
+"d01",
+"The area so far has the slope f. And by now we can find curves with the slope f, by running the rule backwards. So do we still need the page?"
+],
+[
+"d02",
+"Take the cart's curve. x squared, from zero to three. x cubed over three has that slope. We call it capital f. At three, its height is twenty-seven over three. Nine. Is that all? Put in the end?"
+],
+[
+"d03",
+"Careful. Lift the whole curve by a hundred. Its slope is still x squared, so it's as good as before. But at three, it now says a hundred and nine. That's wrong. The end alone doesn't know where the counting began."
+],
+[
+"d04",
+"But the start went up as well. A hundred at zero, a hundred and nine at three. The difference is still nine."
+],
+[
+"d05",
+"Slide the curve up and down, as you like. The bar between its start and its end keeps its length."
+],
+[
+"d06",
+"And why is that bar the area? Look at this dotted curve. It's the real area so far. It has the same slope, so it's one of the sliding curves. It starts at zero, and ends at the area. So its bar is the area. And all the bars are equal."
+],
+[
+"d07",
+"So the integral from a to b of f, is capital f at b, minus capital f at a. Whatever fixed number we add, it comes in once with plus and once with minus. It drops out."
+],
+[
+"d08",
+"A page, and thousands of strips. Now it's one subtraction."
+],
+[
+"d09",
+"From one to three? Twenty-seven thirds, minus one third. Twenty-six thirds, in one line. And the ball's climb, in the first two seconds? Twenty, minus zero."
+],
+[
+"d10",
+"There's a short way to write it. Capital f, then a tall bracket, with both ends beside it. It means, the value at the upper end, minus the value at the lower."
+],
+[
+"d11",
+"A function whose slope is f, is called an antiderivative of f. And this shortcut is the second part of the fundamental theorem."
+],
+[
+"d12",
+"So let the first one in the line step up. t cubed. Raise the power, divide by it. t to the fourth, over four. At three, eighty-one quarters. That's twenty and a quarter. No page."
+],
+[
+"d13",
+"But this shortcut can lie. Take one over x squared, from minus one to one. An antiderivative is minus one over x. At one it gives minus one. At minus one, plus one. So the answer would be minus two. But this curve is above the axis, all the way!"
+],
+[
+"d14",
+"What went wrong? At zero the curve runs off, higher than any bound. And capital f is torn in two there. We measured our bar across a hole. So the curve has to be unbroken from end to end, and capital f must have it as its slope on the whole stretch."
+],
+[
+"d15",
+"So is an integral the same as an antiderivative? No. The integral is the number that the strips close in on. The antiderivative is a shortcut to it. Some curves have no formula for the shortcut, and the area is there all the same."
+],
+[
+"e01",
+"That proof took a detour. First the area so far, then a constant. But last minus first, we've met before. With the hiker, whose ups and downs added up to one single change. Is there a shorter way?"
+],
+[
+"e02",
+"Here's the ball's height, at zero, one, two and three seconds. Zero, fifteen, twenty, fifteen. The steps are plus fifteen, plus five, minus five."
+],
+[
+"e03",
+"Laid end to end, the heights in the middle drop out in pairs. What's left is last minus first. Fifteen. That needs no calculus."
+],
+[
+"e04",
+"But each step is also a rate times a width. Fifteen metres, in one second. Slide the line through these two dots, without turning it, until it touches the arch. That's at half a second. There, the velocity is exactly fifteen."
+],
+[
+"e05",
+"Drop this place onto the velocity line, and let a strip grow up to it. Fifteen high, and one second wide. The strip is the step."
+],
+[
+"e06",
+"The next step is five. The line touches at one and a half. Then minus five, at two and a half. That strip hangs below the axis."
+],
+[
+"e07",
+"Three strips. And their sum isn't nearly fifteen. It is fifteen. With thirty strips it's fifteen again, as long as each one is measured at its right moment."
+],
+[
+"e08",
+"It works for the cart too. The steps of x cubed over three are one third, seven thirds, and nineteen thirds. Together, nine. Three strips once told us only, between five and fourteen. We had measured in the wrong places."
+],
+[
+"e09",
+"And the integral? Strip sums close in on one number, wherever we measure inside the strips. Measured at these places, every sum is capital f at b, minus capital f at a. So the integral can't be anything else."
+],
+[
+"e10",
+"In short, add up a rate, and you get the total change. Try a tap. It gives three plus two t litres a minute, more and more, for four minutes."
+],
+[
+"e11",
+"The antiderivative is three t, plus t squared. At four, that's twelve plus sixteen. Twenty-eight litres. At zero it's nothing. And the units fit. Litres a minute, times minutes, are litres."
+],
+[
+"e12",
+"Does that say how much is in the bucket? Only how much came in. If five litres were there before, it now holds thirty-three. That's like the roof under the ball. The start isn't in the rate. That's what plus c is for."
+],
+[
+"e13",
+"Or take money. In our workshop, the cost climbs by five, plus zero point two q euros an item, when q items are made. From twenty items to thirty, that adds up to a hundred euros. The other hundred, spent before the first item, isn't in there. It's a start again."
+],
+[
+"f01",
+"An area costs us one step backwards. So we want a good stock of such steps. And we have one. It's the list of all the slopes we ever found."
+],
+[
+"f02",
+"We turn the arrow round. And below, we put a gate. Whatever comes out has to go forwards again, and land on what we started with. Otherwise the gate stays shut."
+],
+[
+"f03",
+"First the powers. Forwards, we multiply by the power, then lower it. To undo that, we take the steps in reverse order. Raise it, then divide."
+],
+[
+"f04",
+"That holds for fractions too. The square root of t has the power one half. Raised by one, three halves. Dividing by three halves means times two thirds. The gate opens. Another one from our line."
+],
+[
+"f05",
+"Now the sine. We guess the cosine. The gate stays shut, because the slope of the cosine is minus the sine. So we take minus the cosine. Now it opens."
+],
+[
+"f06",
+"From the cosine we get the sine. And e to the x gives itself. All angles are in radians, as always for these slopes."
+],
+[
+"f07",
+"So the gate doesn't mind how we found something. Even a guess will do. On one stretch, equal slopes leave only a constant open. So whoever passes is proved right."
+],
+[
+"f08",
+"Let's use it. One hump of the sine, from zero to pi. Minus the cosine is one at the end, and minus one at the start. One, minus minus one. The area is two. Exactly."
+],
+[
+"f09",
+"A curved hump, over a stretch of length pi, and no pi in the answer. Now the other way round. One over, one plus x squared, gives the arctangent. From zero to one, the area is a quarter of pi. A circle's number, and no circle in sight."
+],
+[
+"f10",
+"And between minus one and one, one over the square root of, one minus x squared, gives the arcsine."
+],
+[
+"f11",
+"What about a product? x times the cosine of x. We undo each part, and multiply. Half of x squared, times the sine. The gate stays shut. Forwards, the product rule makes two pieces, and we wanted only one. So for products, there's no such rule."
+],
+[
+"f12",
+"There's a short sign for this table. The integral sign, without any limits. It means all antiderivatives at once. For x squared, that's x cubed over three, plus c."
+],
+[
+"f13",
+"It looks almost the same as before. But with limits, it's one number. Without them, it's a whole family of functions. They share the sign, because any one of the family gives us the number."
+],
+[
+"f14",
+"One place in the table is empty. The power minus one. Raise it, and it's zero. Then divide by zero. The machine stops."
+],
+[
+"f15",
+"But one of our slopes fits right in. The natural log of the size of x has the slope one over x."
+],
+[
+"f16",
+"Draw the strokes for one over x. They stand left and right of zero, but none at zero. So slide the right curve up, and leave the left one where it is. Both still fit. Here, each side has a c of its own."
+],
+[
+"g01",
+"Still, that's strange. One over x is nothing but a division. Why should the area under it be a logarithm, of all things?"
+],
+[
+"g02",
+"Let's look. We stay to the right of zero, and put the left edge at one. The moving edge goes to two. The area so far is about zero point six nine three."
+],
+[
+"g03",
+"Now from two to four. That stretch is twice as long. So does it hold twice as much?"
+],
+[
+"g04",
+"Take the first block. Stretch it to double width, and press it to half its height. Its area stays the same. And it lands on the second piece, and fits exactly, top and all."
+],
+[
+"g05",
+"Why does it fit? Go twice as far out, and one over x is half as high. That's all this curve does. So stretching and pressing puts it right back on itself."
+],
+[
+"g06",
+"So it's the same zero point six nine three. From four to eight, it fits once more. The edge keeps doubling, and the area grows by equal pieces."
+],
+[
+"g07",
+"It isn't only about two. From one to three lies about one point zero nine nine. Stretch that twofold, and it covers two to six. So from one to six we have both. About one point seven nine two."
+],
+[
+"g08",
+"Two times three for the edge. The first area plus the second. Where edges multiply, areas add. And turning times into plus is what a logarithm does."
+],
+[
+"g09",
+"But which logarithm? The moving edge tells us. The slope of this area is one over x, the same as the slope of the natural log. And at one, both are zero. So there's no gap between them. The area is the natural log of x."
+],
+[
+"g10",
+"Left of zero, the curve hangs below the axis. From minus two to minus one, the area is about minus zero point six nine three. With the size of x, the log says the same. Log of one, minus log of two."
+],
+[
+"g11",
+"So the size isn't a trick to get rid of a minus. It lets one formula serve each side, by itself. But it builds no bridge. From minus one to two, we may not go. At zero, the curve runs off."
+],
+[
+"h01",
+"Here's a stranger hill. Two x, times the cosine of x squared. It's a product, so the table is no help. And yet, it looks like something we once made ourselves."
+],
+[
+"h02",
+"Try it without the two x. Is the sine of x squared an antiderivative of the cosine of x squared? The gate says no. The chain rule adds the slope of the inside. Two x. But that's exactly the factor our hill has!"
+],
+[
+"h03",
+"So we have the answer, by luck. The sine of x squared. Now let's see why it works, on the strips."
+],
+[
+"h04",
+"Under the hill lies a ruler, marked in x. Below it, a second ruler, marked in u. u is x squared. Threads join each x to its u. One goes to one. One point one goes to one point two one."
+],
+[
+"h05",
+"Take the strip from one to one point one. Its two threads land zero point two one apart. So down there, the strip is about twice as wide."
+],
+[
+"h06",
+"And its height? Put a flat box on it, as high as the hill at its left edge. Up there, that's two, times the cosine of one. Below, we leave the two x out. Only the cosine of u is left. Half as high."
+],
+[
+"h07",
+"Twice as wide, and half as high. That's nearly the same area. Nearly. Zero point one zero eight above, and about zero point one one three below. For we took two x as two all the way, and it grows a little inside the strip."
+],
+[
+"h08",
+"One pair that nearly fits proves little. Thinner strips mean more pairs, and more leftovers. So we collect all the leftovers, from zero to one point two, in one column."
+],
+[
+"h09",
+"Each leftover is as wide as the step times the step, and at most one high, because a cosine never passes one. With steps of a tenth, there are twelve of them. Together, at most zero point one two. With steps of a hundredth, at most zero point zero one two. The column dwindles to nothing."
+],
+[
+"h10",
+"So all the strips may move down. The strange hill is taken apart, and stands up again as a plain cosine."
+],
+[
+"h11",
+"That one is in our table. The sine of u. Now the threads pull us back up. u was x squared. So, the sine of x squared, plus c. The answer from the corner."
+],
+[
+"h12",
+"In writing, it goes like this. u is x squared. So d u is two x, d x. The two x and the d x leave together, and come back as d u."
+],
+[
+"h13",
+"Did we cancel the d x, in d u by d x? It looks like that, and it works. But the reason is the chain rule. What a strip gains in width, the factor two x takes from its height."
+],
+[
+"h14",
+"This is called substitution. Look for an inside, with its slope standing beside it. Change the letter, integrate, and change back. The inside needs an unbroken slope, and the outside an unbroken curve."
+],
+[
+"h15",
+"And the hill, from zero to one point two? One point two squared is one point four four. The sine of that is about zero point nine nine one. Minus the sine of zero. Done."
+],
+[
+"i01",
+"But why climb back up at all? Take a steep hill. Two x, times, x squared plus one, to the third. From zero to two. Now u is x squared plus one, and d u is two x, d x, again."
+],
+[
+"i02",
+"The strips move down, and make the curve u cubed. We leave the ends as they were. Zero and two. u to the fourth over four, at two, is four. Only four? This hill is five hundred high at its end."
+],
+[
+"i03",
+"Look at the posts. Most of our strips stand outside them. And this piece here, between zero and one, never came from our hill."
+],
+[
+"i04",
+"The posts have to travel like everything else. Down their own threads. Zero squared plus one is one. Two squared plus one is five. Now they hold exactly our strips."
+],
+[
+"i05",
+"So, u to the fourth over four, from one to five. Six hundred and twenty-five quarters, minus one quarter. A hundred and fifty-six. And no way back."
+],
+[
+"i06",
+"Would the way back give the same? x squared plus one, to the fourth, over four. At two, the bracket is five. At zero, it's one. The same two numbers."
+],
+[
+"i07",
+"Now a strange case. Our cosine hill, from minus one to one. There, u is x squared again. The left post goes to one. The right post goes to one. From one to one, there's no step at all. So the integral is zero."
+],
+[
+"i08",
+"Can that be right, when u goes out and comes back? Follow it. It runs from one down to zero, and up to one again. Over each place it passes twice, once backwards, with a minus, and once forwards, with a plus. It cancels."
+],
+[
+"j01",
+"For that zero, we needed rulers and posts. Could one look have told us? Start with x squared, from minus two to two."
+],
+[
+"j02",
+"Fold it along the middle. The left side covers the right. So one half is enough. Eight thirds. Twice that is sixteen thirds."
+],
+[
+"j03",
+"x cubed doesn't fold onto itself. But turn it half round, about zero. The hill on the right drops into the pit on the left, and fills it. Four, minus four. Zero."
+],
+[
+"j04",
+"Why? Each strip has a partner on the other side, equally wide and equally far from zero. Under a curve that folds, the partner has the same height. Under one that turns, the opposite height."
+],
+[
+"j05",
+"So look at the cosine hill again. The cosine of x squared folds. Two x turns. Multiply them, and the partners get opposite heights. It turns. So it's zero. No ruler, no posts."
+],
+[
+"j06",
+"It only works when both sides are equally long. For x cubed from minus one to two, the piece from one to two has no partner. It stays."
+],
+[
+"j07",
+"One over x turns as well. So is it zero, from minus one to one? Let's cover the middle, and uncover it slowly."
+],
+[
+"j08",
+"On the right, from a hundredth to one, lies about four point six. From a ten-thousandth, nine point two. It grows past every bound. And the left sinks as far. So neither side has a value at all. And what doesn't exist can't cancel."
+],
+[
+"k01",
+"Our hill had its two x ready. But what about x, times e to the x squared? It lacks the two. And e to the x squared, alone? It lacks the x as well. How far can we repair them?"
+],
+[
+"k02",
+"Put the strips on a balance. We slip a two into every one of them. The total doubles, and the balance tips. So we put one half in front of the integral. It's level again."
+],
+[
+"k03",
+"Now two x, d x, is d u. That leaves half of e to the u. Back to x. One half, times e to the x squared, plus c. From zero to one, about zero point eight five nine."
+],
+[
+"k04",
+"Next one. x, times the square root of, x plus one. Let u be x plus one. Then d u is d x, and an x is left over. But we know what it is, in the new letter. x is u minus one."
+],
+[
+"k05",
+"So it's u minus one, times the square root of u. Open the bracket, and that's two plain powers. From zero to three, the posts go to one and four. The area is a hundred and sixteen fifteenths. About seven point seven three."
+],
+[
+"k06",
+"Now e to the x squared, alone. We slip in a whole two x. To level that, we'd need one over two x in front. But in front there's room for one number. And this is a different number for every strip."
+],
+[
+"k07",
+"Do it anyway? e to the x squared, over two x. Send it forwards. The quotient rule leaves a second piece. The gate stays shut."
+],
+[
+"k08",
+"So a fixed number may leave the sum, because it treats all strips alike. An x may not. It belongs to each strip separately."
+],
+[
+"k09",
+"Maybe we didn't look hard enough? That's a fair doubt. That we found nothing, proves nothing. We'll come back to it."
+],
+[
+"k10",
+"But look at the edge. It moves over this curve without any trouble, and the dot below climbs. The area so far is there, at every place. Only its formula is missing."
+],
+[
+"k11",
+"Not all of this lives on paper. Without satellites, a phone can still guess where it is. It feels its acceleration, adds that up to a velocity, and adds that up to a place. The same two sheets we climbed."
+],
+[
+"k12",
+"But it has to know its start, its velocity there, and which way it's turned. It must take gravity off. And small errors climb along. One hundredth of a metre a second, every second, too much, and after one minute it's eighteen metres off."
+],
+[
+"k13",
+"So that's what area knows about slope. Let the edge move, and the new area is height times step. Every shortcut in this film grew out of that one sliver."
+],
+[
+"k14",
+"Two hills are left on the table. Two x, times e to the minus x squared. And e to the minus x squared, by itself. The first one undoes in a single line."
+],
+[
+"k15",
+"For the second, we only take the two x away. That looks like making it easier. And now nothing we have undoes it. So what do you do with a rule that won't undo?"
+]
+]

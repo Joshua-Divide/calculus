@@ -1,0 +1,822 @@
+[
+[
+"a01",
+"Pull a ball on a spring aside, and let go. It rushes back to the middle. There, nothing pulls it any more."
+],
+[
+"a02",
+"And it doesn't stop there. It runs through, turns, and comes back. Again, and again."
+],
+[
+"a03",
+"For the ball in the air, the velocity decided how the velocity changes. Here, something else decides. Where the ball is."
+],
+[
+"a04",
+"To use that, we need one fact about nature, taken from outside. Take the same pull on two balls, one of them twice as heavy. The lighter one gains velocity twice as fast."
+],
+[
+"a05",
+"So the acceleration is the force, shared over the mass. One newton on one kilogram, changes the velocity by one metre a second, in each second."
+],
+[
+"a06",
+"Here's what we're given. A ball of zero point four kilograms, on a smooth, level rail. No friction, for now."
+],
+[
+"a07",
+"The spring pulls with ten newtons, for each metre it's stretched. At half the stretch, half the pull. And pressed together, it pushes back just as evenly."
+],
+[
+"a08",
+"So at the place y, the force is minus ten y. Why minus? With the ball on the right, the pull points left. With the ball on the left, it points right. Always back."
+],
+[
+"a09",
+"Share it over the mass. Ten, over zero point four, is twenty-five. The acceleration is the slope of the slope of the place. So y double prime, is minus twenty-five y."
+],
+[
+"a10",
+"We pull it out ten centimetres. There, the rule says, minus two hundred and fifty. So in each second, the velocity would change by two hundred and fifty centimetres a second, to the left."
+],
+[
+"a11",
+"Now a guess that sounds right. It rushes to the middle, and there the pull is zero. So there it rests."
+],
+[
+"a12",
+"We let the real one run, and freeze it at zero. The acceleration is zero, that's right. But look at the velocity. Fifty centimetres a second, to the left. It has never been faster."
+],
+[
+"a13",
+"The pull is gone, yes. But no pull only means, the velocity doesn't change. It doesn't mean there's no velocity. So the ball runs through. And from there on, the pull brakes it."
+],
+[
+"a14",
+"We want the place at every moment. So we draw three graphs, one under the other, over the same seconds. The place, the velocity, the acceleration."
+],
+[
+"a15",
+"The ball runs, and draws them. Keep an eye on the top one and the lowest. Wherever one is high, the other is deep. The lowest is the first, turned over, and twenty-five times as large."
+],
+[
+"a16",
+"Which curve comes back upside down, after two slopes? We've met one, in the round of four. The cosine turns into minus the sine, and that into minus the cosine."
+],
+[
+"a17",
+"Only the factor twenty-five is missing. So let the cosine run faster. We try the cosine of twenty-five t. Each slope hands out the inner number, and we take two slopes. Out comes six hundred and twenty-five. Too much."
+],
+[
+"a18",
+"So we need a number whose square is twenty-five. That's five. And ten in front, because it starts at ten. Ten times the cosine of five t."
+],
+[
+"a19",
+"Does it hold, start and all? At time zero, it's ten. Its slope there is zero, so it starts at rest. And its second slope is minus twenty-five times itself, at every moment."
+],
+[
+"a20",
+"But what angle is five t? Nothing turns here. That's right. It's only the inside of the cosine. A thing that turns, and has this shadow, is still to come."
+],
+[
+"a21",
+"One round is done when the inside has grown by two pi. So t is two pi over five. About one point two five seven seconds, there and back."
+],
+[
+"a22",
+"And if we pull it out twice as far? It has twice the way to go. But it also has twice the pull, all the way. So it's twice as fast everywhere, and needs the same time."
+],
+[
+"a23",
+"For any such spring, twenty-five is the spring's strength over the mass. We write it as the square of omega. Omega is the pace. How much the inside of the cosine grows, in each second."
+],
+[
+"a24",
+"It isn't the number of swings in a second. That's omega, over two pi. Here, only about zero point eight."
+],
+[
+"a25",
+"So that's why it swings. It arrives in the middle with velocity, and velocity can't vanish without a pull. It overshoots, and on the other side, everything repeats in the mirror."
+],
+[
+"b01",
+"Our cosine starts at rest. But a swing can also begin with a shove. Say, the ball is at three centimetres, and already moving to the right, at twenty centimetres a second."
+],
+[
+"b02",
+"We start with what we have. A dial, called A, stretches the cosine of five t. Turn it to three. The place is right. The velocity is still zero, whatever the dial says."
+],
+[
+"b03",
+"So take a second dial. On twice the cosine? That also solves the rule. But it starts at rest, too. It only does the first dial's work again."
+],
+[
+"b04",
+"The sine of five t is better. After two slopes, it's also minus twenty-five times itself. It starts at zero, with velocity five. What the cosine can't do, it can."
+],
+[
+"b05",
+"May we add the two? A sum of solutions doesn't have to be a solution. So we put it to the test."
+],
+[
+"b06",
+"Two slopes of a sum, are the sum of the slopes. Each part gives minus twenty-five times itself. Together, that's minus twenty-five times the sum. It passes."
+],
+[
+"b07",
+"Now the dials. The sine is zero at the start, so A alone sets the place. Three. The cosine starts level, so B alone sets the velocity. Five B is twenty. So B is four."
+],
+[
+"b08",
+"Three cosine, plus four sine. Point by point, we stack the two waves. And out comes one clean wave again. It's five high."
+],
+[
+"b09",
+"Three, four, five. That's the triangle of our throw. Its angle is about zero point nine two seven. So three is five times its cosine, and four is five times its sine."
+],
+[
+"b10",
+"And cosine times cosine, plus sine times sine, is the cosine of a difference. Five times the cosine, of five t minus zero point nine two seven. The same swing, only later. By about zero point one eight five seconds."
+],
+[
+"b11",
+"Is that all of them? Think of any motion that obeys the rule. At the start, it has some place, and some velocity. Two numbers. And two dials can hit both."
+],
+[
+"b12",
+"So now two motions leave with the same start. Can they part? As before, a gap changes at most in step with itself. A gap of zero stays zero. Only now, the gap counts place and velocity together."
+],
+[
+"b13",
+"So the strange motion was a mixture of our two, all along. With two dials, no motion is missing."
+],
+[
+"b14",
+"But these two curves cross! Yes. There, they share the place, and not the velocity. That isn't the same start."
+],
+[
+"b15",
+"When do two dials fail? The starting place gives one equation in A and B. The starting velocity gives another. Two lines, one crossing. Only if one solution is a multiple of the other, the lines run side by side."
+],
+[
+"b16",
+"And this adding is a gift of the rule, not a law of the world. Remember the rule, y prime is y squared. One over, one minus x, solves it. Now take twice as much."
+],
+[
+"b17",
+"Its slope doubles. But its square becomes four times as large. Two against four. It's out."
+],
+[
+"b18",
+"Our rule only holds y and its slopes, times fixed numbers. No squares, and nothing without a y. Such a rule treats each part of a sum by itself. That's why we may add."
+],
+[
+"c01",
+"Nothing swings for ever. So we lay the whole rail in thick oil, pull the ball out ten centimetres, and let go."
+],
+[
+"c02",
+"The oil brakes in step with the velocity, as the air did. Five newtons, for each metre a second. Shared over the mass, that's twelve point five."
+],
+[
+"c03",
+"So the acceleration is minus twenty-five y, minus twelve point five y prime. We bring everything to one side. y double prime, plus twelve point five y prime, plus twenty-five y, is zero."
+],
+[
+"c04",
+"Here's the rule as three bars, one for each part. At every single moment, they have to cancel."
+],
+[
+"c05",
+"We try our cosine. The first bar and the last still fit together. But the slope in the middle makes a sine, and nobody has a sine to cancel it. When the ball is in the middle, its bar stands there alone."
+],
+[
+"c06",
+"So we need a function that keeps its shape under every slope. Then all three parts have one shape, and can cancel at every moment. We know one. e, to the r t. r is a number we still have to find."
+],
+[
+"c07",
+"Are we allowed to guess? Yes. A guess that passes the test is a solution, however we came by it."
+],
+[
+"c08",
+"Each slope hands out one r. So the three parts are r squared, twelve point five r, and twenty-five. Each of them times the same e to the r t."
+],
+[
+"c09",
+"A product is zero only when one factor is. And e to anything is never zero. So the shape can go, and the bracket has to be zero. A question about curves has become a question about one number."
+],
+[
+"c10",
+"Here's a number line, with r as a dot on it. The bars show the bracket. To the right of zero, all three point up. Nothing can cancel there."
+],
+[
+"c11",
+"To the left, the middle one points down. At minus two point five, it takes away as much as the other two bring. Go on, and it's too strong. Then, at minus ten, they cancel once more."
+],
+[
+"c12",
+"Nowhere else? Two point five and ten add up to twelve point five, and multiply to twenty-five. So the bracket splits, into r plus two point five, times r plus ten. Two factors, two zeros, no more."
+],
+[
+"c13",
+"So we have two solutions, one that fades slowly, and one that fades fast. Neither is a multiple of the other, because they fade at different paces. So again, two dials give us everything."
+],
+[
+"c14",
+"The start is ten, and at rest. A plus B is ten. And the velocities cancel. Two point five A, plus ten B, is zero. So A is minus four B. That makes B minus ten thirds, and A forty thirds."
+],
+[
+"c15",
+"After half a second, the fast part is down to zero point zero two. The slow one still has three point eight two. After one second, the ball stands at about one point zero nine centimetres, and creeps home."
+],
+[
+"c16",
+"And it never passes the middle. The slow part starts four times as large, and it also fades more slowly. So the other one can never outweigh it."
+],
+[
+"c17",
+"That holds for a ball let go at rest. Shoved hard enough towards the middle, it would pass it. Once."
+],
+[
+"c18",
+"A rule with fixed numbers has its own paces built in. All parts share one shape, the shape divides out, and the bracket tells us the paces."
+],
+[
+"d01",
+"Now we thin the oil. Zero point four newtons, for each metre a second. Shared over the mass, that's exactly one. And the ball swings again, a little lower each time."
+],
+[
+"d02",
+"So we ask the same way as before. r squared, plus r, plus twenty-five, is zero. The dot slides along the whole line. And the bars never cancel."
+],
+[
+"d03",
+"We complete the square. r plus one half, squared, has to be minus twenty-four point seven five. But on this line, no square is below zero. At best, twenty-four point seven five is left over."
+],
+[
+"d04",
+"The bracket says, no answer. And right beside it, the ball is swinging. So what are we missing?"
+],
+[
+"d05",
+"The line was too small. We've left it before, with i, the number that turns by a quarter. Twice i is half a turn. So i times i is minus one."
+],
+[
+"d06",
+"Then a square can be minus twenty-four point seven five. The root of it is about four point nine seven five. Go that far straight up, or straight down. Both have this square."
+],
+[
+"d07",
+"So there are two roots, mirror images of each other. Minus zero point five, plus four point nine seven five i. And minus zero point five, minus four point nine seven five i."
+],
+[
+"d08",
+"Our setup now has three parts. The plane of numbers above. The ball on its rail below. And a thin line, that drops from the arrow's tip. The ball's place is read down here, and nowhere else."
+],
+[
+"d09",
+"Put the first root into e to the r t. Exponents add, so it comes apart into two factors. One with the minus zero point five. One with the i."
+],
+[
+"d10",
+"The factor with the i, we know. It's an arrow of length one, that turns. Its velocity stands a quarter turn ahead, so it changes the direction, never the length. It turns four point nine seven five radians in each second."
+],
+[
+"d11",
+"The other factor is a plain number, and it shrinks. It pulls the arrow in, while it turns. So the tip winds into the middle."
+],
+[
+"d12",
+"The second root does the same, in the mirror. It turns the other way."
+],
+[
+"d13",
+"Now we add the two, and take half. May we? The rule only adds, and multiplies by fixed numbers. And i is a fixed number, too. So sums and multiples of solutions stay solutions."
+],
+[
+"d14",
+"One arrow is as far up, as the other is down. That cancels, at every moment. What's left, lies on the level axis. e to the minus zero point five t, times the cosine of four point nine seven five t. There's no i in it any more."
+],
+[
+"d15",
+"Only now does the rail start. The shadow comes down onto it, and moves the ball. To and fro, and nothing else."
+],
+[
+"d16",
+"Over the seconds, it draws a wave between two closing curves. Every two seconds, they shrink to about zero point three seven of their height. That's one over e."
+],
+[
+"d17",
+"One round takes two pi over four point nine seven five. About one point two six three seconds. Hardly more than without oil."
+],
+[
+"d18",
+"We need a second solution, for the second dial. So subtract the two arrows, and take half. Now the along parts cancel. What's left stands upright. It's i, times the partner with the sine."
+],
+[
+"d19",
+"A quarter turn back lays it on the level axis. That's times minus i. Minus i times i is one, so the i is gone again."
+],
+[
+"d20",
+"Two dials, for ten centimetres and at rest. A is ten. The shrinking alone would give it a velocity of minus five. So the sine has to bring plus five. Four point nine seven five B is five, and B is about one point zero zero five."
+],
+[
+"d21",
+"But what is an i doing in a real spring? Nothing. It's a way through, not a thing in the spring. The arrow winds in the plane of numbers. The ball only goes left and right."
+],
+[
+"d22",
+"And we can test the result without it. Put it into the rule. By the product rule, the cosines get one quarter, minus twenty-four point seven five, minus one half, plus twenty-five. That's zero. And the sines cancel, too."
+],
+[
+"d23",
+"So read a root like this. How far it lies along the line, says growing or fading. How far it stands off the line, says turning. Friction makes it fade. The spring keeps it going round."
+],
+[
+"e01",
+"With friction twelve point five, it creeps. With friction one, it swings. So somewhere between, there must be a border."
+],
+[
+"e02",
+"At ten, the bracket is r plus five, squared. The two zeros have become one, minus five. But we need two dials, and now we have only one solution."
+],
+[
+"e03",
+"One dial can't do it. e to the minus five t, stretched to ten, starts with a velocity of minus fifty. But our ball starts at rest. So a solution is missing. Where did it go?"
+],
+[
+"e04",
+"Let's watch it get lost. We don't touch our ball. We take a trial rule beside it, with two roots. One at minus five, one a small step to the right, at minus five plus h."
+],
+[
+"e05",
+"Its numbers are ten minus h, and twenty-five minus five h. So it isn't our rule. But when h shrinks, it runs towards ours."
+],
+[
+"e06",
+"Here are its two solutions, as curves. We push the roots together. The curves close in on each other, and both dials do nearly the same. What gets lost is the difference between them."
+],
+[
+"e07",
+"The difference goes to zero. But so does h. We've seen that before. So before they meet, we divide the one by the other."
+],
+[
+"e08",
+"The difference of two solutions solves the trial rule, and a fixed number under it changes nothing. After one second, it's zero point zero one one six for h one. For h one tenth, zero point zero zero seven one."
+],
+[
+"e09",
+"It settles. And look at what we've built. One value, minus another, over the step between the inputs. That's rise over run. Only this time, the input is r."
+],
+[
+"e10",
+"So the fraction settles on the slope of e to the r t, when r changes and t holds still. By the chain rule, that hands out a t. t, times e to the minus five t. After one second, zero point zero zero six seven."
+],
+[
+"e11",
+"A picture that settles isn't a proof. The trial rule was never quite our rule. So we test the new one, in our own."
+],
+[
+"e12",
+"Its slopes, by the product rule. Beside the shared e to the minus five t, the first bar has minus ten, plus twenty-five t. The second, ten minus fifty t. The third, twenty-five t."
+],
+[
+"e13",
+"Minus ten and ten cancel. Twenty-five, minus fifty, plus twenty-five, too. Let the time run. All three bars change, and at every moment, their sum is zero."
+],
+[
+"e14",
+"But doesn't t times something grow for ever? It grows for zero point two seconds. From then on, the shrinking wins."
+],
+[
+"e15",
+"And it's no multiple of the first, because the t changes. So we have our two dials. For ten, and at rest, A is ten. And B has to cancel minus fifty. So B is fifty."
+],
+[
+"e16",
+"Now three rails, side by side. Thin oil, the border, and thick oil. All three are let go together, at ten centimetres."
+],
+[
+"e17",
+"The first shoots past, to minus seven point three, and needs about nine seconds until it stays within a millimetre. The last one creeps, for about two. The one in the middle is there by one point four. And it never passes zero."
+],
+[
+"e18",
+"Friction that eats up a swing is called damping. Too little, and it still swings. Too much, and it creeps. The border between them is called critical damping."
+],
+[
+"e19",
+"Which one is it? What stands under the root in the quadratic formula decides. Above zero, two paces, so it creeps. Below zero, a swing. Zero, the border."
+],
+[
+"e20",
+"Is the border always best? Of our three, it's the quickest that doesn't overshoot. That no thicker oil beats it, we take on trust. And if a small overshoot is allowed, slightly thinner oil may settle sooner."
+],
+[
+"e21",
+"So where two solutions melt into one, their difference over their distance survives. That's a slope. And it brings back the lost solution, with a t in front."
+],
+[
+"f01",
+"So far, we let go, and nothing else happened. But turn the rail upright. Now the ball's own weight pulls, all the time."
+],
+[
+"f02",
+"Down counts as plus. Four newtons of weight, over zero point four kilograms, are ten metres a second, in each second. In centimetres, a thousand. That's what now stands on the right side of the rule."
+],
+[
+"f03",
+"Does that spoil the swing? Look for a place where the ball could rest. No velocity, no change of it. Then twenty-five y is a thousand. Forty centimetres down."
+],
+[
+"f04",
+"Now let it swing. It swings round this new middle, at the old pace. So we move the zero mark there, and count from it. The forty centimetres of stretch hold the weight, and the weight is out of the rule."
+],
+[
+"f05",
+"Now a push that doesn't hold still. It goes to and fro in rhythm. Twenty-five times the cosine of four t. That's at most a tenth of a newton. Held still, it would stretch the spring by one centimetre."
+],
+[
+"f06",
+"Two equal balls, on two equal springs. Both get this same push. But they start differently. Between them, a bar measures the difference of their places."
+],
+[
+"f07",
+"Take one rule minus the other. The push is the same in both, so it drops out. The difference isn't pushed at all. It moves like a free ball, and in oil, it dies away."
+],
+[
+"f08",
+"So from every start, all threads run together onto one. And that means, every motion under this push, is one forced motion, plus some free one."
+],
+[
+"f09",
+"The free ones, we have. So we need only one single forced motion. Any one will do."
+],
+[
+"f10",
+"The push is a cosine of four t. So we guess, a times that cosine. But the friction part takes a slope, and makes a sine. The push has none to match it. The guess fails."
+],
+[
+"f11",
+"Then we take both. a times the cosine, plus b times the sine. After two slopes, each is minus sixteen times itself. Sixteen from twenty-five, leaves nine."
+],
+[
+"f12",
+"The friction part swaps them. The sine's slope brings four b to the cosines. The cosine's slope brings minus four a to the sines. So the cosines say, nine a plus four b is twenty-five. The sines say, nine b minus four a is zero."
+],
+[
+"f13",
+"Why may we sort them like this? Because it has to hold at every moment. At time zero, the sine is nothing, and only the cosines count. A quarter round later, only the sines do."
+],
+[
+"f14",
+"Two lines, one crossing. a is about two point three two, b about one point zero three. Stacked, that's one wave, by the old triangle, about two point five four centimetres high."
+],
+[
+"f15",
+"Watch it on the rail. The first seconds are a muddle of two rhythms. Then the free part is gone. And now the ball swings at the pace of the push, not at its own."
+],
+[
+"f16",
+"Which guess fits another push? Take its kind, and everything its slopes turn into. For t squared, that's t squared, t, and a plain number. For e to the minus t, only itself. This works for powers, exponentials, sines and cosines."
+],
+[
+"f17",
+"One trap is left. If the guess is a free motion already, the left side turns it into zero, and no push comes out. Then we put a t in front. And at a double root, that one is free too, so we put one more."
+],
+[
+"f18",
+"So the push makes one motion that stays. The start decides only about the part that dies."
+],
+[
+"g01",
+"Our push was good for one centimetre. But the ball swung more than two and a half. The push didn't get stronger. So what decides how much comes out?"
+],
+[
+"g02",
+"Maybe the pace. So we put the pace of the push on a dial, and call it p. The strength stays the same. The ball's own pace stays five. And first, we let out the oil."
+],
+[
+"g03",
+"Without friction, no sine appears, so a times the cosine is enough. Two slopes bring minus p squared. So a times, twenty-five minus p squared, is twenty-five."
+],
+[
+"g04",
+"We build a graph. Across, the pace of the push. Up, how far the forced swing reaches. At pace four, two point seven eight. At four point five, five point two six. At four point nine, more than twenty-five."
+],
+[
+"g05",
+"Above five, a is below zero. So there, the forced wave runs against the push. When the push points right, the ball is on the left. Its height is still plain to see."
+],
+[
+"g06",
+"And at five itself, the formula divides by zero. It gives no answer. But the ball will do something. So what does it do?"
+],
+[
+"g07",
+"First, stay a little beside it, at four point five. The ball starts at rest, in the middle. On it are two arrows. One is the push. The other, its velocity."
+],
+[
+"g08",
+"The forced wave alone would start five point two six to the right. So a free wave has to join in, that starts as far to the left. Without oil, it never dies."
+],
+[
+"g09",
+"Two waves, equally high, with slightly different paces. For some swings, they help each other. Then they drift apart, and cancel. Then they help again. Together, they reach at most ten and a half centimetres."
+],
+[
+"g10",
+"The arrows show why. At first, push and velocity point nearly the same way, and the ball gets faster. But the push is a little too slow. It falls behind, until it points against the motion. Now it brakes."
+],
+[
+"g11",
+"Now the dial goes to five. In the first swing, the two arrows still part for a blink. In the next, for less. And soon, they turn over together."
+],
+[
+"g12",
+"So nearly every push goes along with the motion. It never gets to brake. Each round leaves the ball a little faster than the one before."
+],
+[
+"g13",
+"In the formula, our guess is a free motion now. So a t steps in front. Two point five t, times the sine of five t. After two slopes, the parts with t cancel, and exactly the push is left."
+],
+[
+"g14",
+"The ball draws its thread between two edges, that open like a wedge. After each full swing, it's just crossing the middle. So we measure the edge there. After one swing, three point one centimetres."
+],
+[
+"g15",
+"After fifty swings, a hundred and fifty-seven. More than a metre and a half. From a push that can hold one centimetre."
+],
+[
+"g16",
+"This has a name. Resonance. The push comes at the pace of the free swing. Out of step, it helps and hinders in turn. In step, it only adds."
+],
+[
+"g17",
+"So does a real thing grow without end? No. We assumed that the spring keeps its law, however far it's stretched. In truth, friction catches it, or the spring leaves its law, or something breaks."
+],
+[
+"g18",
+"Let's see friction do it. The thin oil comes back. The swing grows, and with it the velocity, and with that the braking. Until in each round, as much is lost as the push brings."
+],
+[
+"g19",
+"At pace five, that's at five centimetres. Five times the sine of five t. Its velocity is twenty-five times the cosine. That's exactly the push. So the friction takes away the push at every moment, and what's left swings like a free ball."
+],
+[
+"g20",
+"With half the friction, the ball must be twice as fast before the braking is enough. So it swings twice as wide. Ten centimetres."
+],
+[
+"g21",
+"And for every pace? We take our two lines from before, with p in place of four. Square both sides of each, and add. The mixed products come once with plus, once with minus. They cancel."
+],
+[
+"g22",
+"What's left is a product. Twenty-five minus p squared, squared, plus p squared. Times a squared plus b squared. And that last one is the height, squared. So we divide, and take the root."
+],
+[
+"g23",
+"Here's the whole hill. The wall at five has become a rounded top. The height is greatest, where the part under the root is least. That's at p squared, twenty-four point five. So p is about four point nine five, a hair before five."
+],
+[
+"g24",
+"A small push at the right pace beats a small push at any other. Not by its strength. By never working against the motion for long."
+],
+[
+"h01",
+"The push drove the ball, but the ball didn't drive the push. What if two things drive each other?"
+],
+[
+"h02",
+"Rabbits and foxes. Foxes eat rabbits. With many rabbits, there are soon many foxes. And many foxes leave few rabbits."
+],
+[
+"h03",
+"Our letters get new jobs, for this one chapter. x counts the rabbits, in hundreds. y counts the foxes, in tens. The rule we take is tidy, and made up."
+],
+[
+"h04",
+"Without foxes, the rabbits grow at two times their number. The food never ends. Each ten foxes take one off that two. So x prime is x, times two minus y."
+],
+[
+"h05",
+"Without rabbits, the foxes shrink at three times their number. Each hundred rabbits put one back. So y prime is y, times x minus three."
+],
+[
+"h06",
+"We start with three hundred rabbits, and ten foxes. Can we solve for the rabbits alone? No. The foxes stand in their rule. And the rabbits stand in the foxes' rule. Neither has a rule of its own."
+],
+[
+"h07",
+"But the pair has one. So we draw the pair as one dot. Across, how many rabbits. Up, how many foxes. The dot doesn't say, here. It says, so many, with so many. And time isn't on either axis."
+],
+[
+"h08",
+"At this dot, the rabbits change by plus three, and the foxes by zero. So we draw an arrow to the right. At four and one, it's four to the right, and one up. Every pair has its own arrow."
+],
+[
+"h09",
+"At three and two, both are zero. Nothing changes there. A resting place."
+],
+[
+"h10",
+"Now let the dot go. The rabbits rise to four point seven nine. The foxes follow, up to three point five one. The rabbits fall to one point seven two. Then the foxes fall, too. And after about two point six three units, it's back."
+],
+[
+"h11",
+"The same dot draws the two graphs beside it. Two waves. And the foxes' wave always comes later."
+],
+[
+"h12",
+"Does it really close? Or does it miss, by a hair? A walker with straight steps drifts outwards here. So we can't trust his picture."
+],
+[
+"h13",
+"We need something that never changes on the way. Here's one. x, minus three times the natural log of x. Plus y, minus two times the natural log of y. We'll see why it fits."
+],
+[
+"h14",
+"How fast does it change? The log's slope is one over x. So the rabbits' half changes at one minus three over x, times x prime. That's x minus three, times two minus y."
+],
+[
+"h15",
+"In the same way, the foxes' half changes at y minus two, times x minus three. The same product, with the other sign. Together, zero. So the total never changes."
+],
+[
+"h16",
+"Draw the two halves, each as a graph of its own. Each one is a bowl. The rabbits' bowl goes down to three, and up again. The foxes' bowl, down to two, and up again. That's where their slopes are zero."
+],
+[
+"h17",
+"The two readings always add up to the same total, about zero point seven zero. So if we know the rabbits, we know the foxes' reading. A level line at that reading cuts the foxes' bowl twice. Once below two, and once above."
+],
+[
+"h18",
+"At one point seven two, and at four point seven nine, the line only touches the bottom of the bowl. The two cuts fall into one. Further out, it misses the bowl. So all the pairs with this total form one closed ring."
+],
+[
+"h19",
+"The dot can't leave the ring. Can it get stuck on it? Only where the arrow is zero, and that isn't on the ring. Its speed changes without a jump, so on the closed ring it has a least value, and that's above zero. So the dot comes round."
+],
+[
+"h20",
+"And once it's back, everything repeats. The pair holds all that matters for what comes next. One pair, one arrow, one way to go on. So paths in this plane can't cross, as long as the rule doesn't contain the time."
+],
+[
+"h21",
+"That's the old guarantee, one start and one solution, now for pairs. It needs arrows that don't differ too wildly from place to place. Here, they don't. That it carries over, we take on trust."
+],
+[
+"h22",
+"So do the foxes run in a circle round the field? No. There's no field in this plane. To the right means, more rabbits. Up means, more foxes."
+],
+[
+"h23",
+"Now a poison comes. It takes an extra half of their number, from both kinds, in each unit of time. Fewer of both, you'd think."
+],
+[
+"h24",
+"But look at the resting place. For the rabbits to rest, fifteen foxes are now enough. For the foxes to rest, it now takes three hundred and fifty rabbits. So the place moves to the right, and down."
+],
+[
+"h25",
+"And the averages move with it. Over one full round, the log of the rabbits comes back to where it was. So its rate averages zero. That rate is one point five minus y. So y averages one point five. That's fifteen foxes."
+],
+[
+"h26",
+"In the same way, the rabbits average three hundred and fifty. The poison hits both. And on average, there are more rabbits than before. It hit their hunters, too."
+],
+[
+"h27",
+"An average isn't a level that's kept. The numbers go on swinging round it, all the time."
+],
+[
+"i01",
+"Two amounts, one dot, one loop. Now back to our ball. y is its place again. And a start always needed two numbers. A place, and a velocity. Those are two amounts, too."
+],
+[
+"i02",
+"So we give the slope a name of its own. y prime is v. Then the rule says, v prime is minus twenty-five y. One rule with two slopes, has become two rules with one."
+],
+[
+"i03",
+"Here's the plane for it. Across, the place, in centimetres. Up, the velocity, in centimetres a second. A thin line joins the dot to the ball, because they always share the place."
+],
+[
+"i04",
+"We let go at ten. The velocity turns negative, so the dot sinks, while the ball runs left. When the ball is in the middle, the dot is at its lowest. Minus fifty."
+],
+[
+"i05",
+"On it goes. After one point two five seven seconds, the dot has been round an oval. And the ball has gone to and fro."
+],
+[
+"i06",
+"Stop at the top of the oval, and look down. Is the ball up there? No. It's on its rail, in the middle, running to the right. Up only means, fast."
+],
+[
+"i07",
+"Why does the oval close? As with the foxes, something never changes. Twenty-five y squared, plus v squared. Its rate is fifty y v, minus fifty y v. Zero. So it stays at two thousand five hundred."
+],
+[
+"i08",
+"And why does it go round clockwise? Above the axis, the velocity is plus, so the place grows. That's to the right. Below, to the left."
+],
+[
+"i09",
+"Now the thin oil. The dot winds into the middle. Then the thick oil. It slides in, without winding. A swing, a fading swing, a creep. We can tell them apart at one glance."
+],
+[
+"i10",
+"That spiral isn't the winding arrow from before. That one lived in the plane of numbers. Here, across is a place, and up is a velocity. And neither one is the path of the ball."
+],
+[
+"i11",
+"That leaves the trees. A tree isn't a ball on a spring. So we take the spring away, and hang the ball on a string."
+],
+[
+"i12",
+"The string is taut, and weighs nothing. The hook holds still, and we treat the ball as a point. Theta is the angle at the hook, counted from hanging straight down."
+],
+[
+"i13",
+"What pulls it back? Only its weight. As with the chain, we split it in two. One part along the string, and one along the arc. The angle theta sits in this triangle again, and the arc part lies opposite. So its share is the sine of theta."
+],
+[
+"i14",
+"Check the ends. Hanging straight down, the share is nothing. With the string level, it's all of the weight. That fits."
+],
+[
+"i15",
+"Only the part along the arc changes the speed. The part along the string, and the pull of the string, stand square to the motion. They only bend the way. That, we take on trust until we get to it with arrows."
+],
+[
+"i16",
+"Now share the force over the mass. A heavier ball has more weight, but also more mass, by the same factor. So the mass drops out. What's left is minus ten, times the sine of theta."
+],
+[
+"i17",
+"Careful. Two old numbers have new jobs. Ten is gravity now. And the string is zero point four metres long. The way along the arc is string times angle. So zero point four, theta double prime, is minus ten sine theta."
+],
+[
+"i18",
+"Divide. Theta double prime, is minus twenty-five times the sine of theta. Nearly our old rule. Only the sine is in the way."
+],
+[
+"i19",
+"But for a small angle, the sine is nearly the angle itself. At five degrees, zero point zero eight seven one six, against zero point zero eight seven two seven. So for small swings, it's our rule. A cosine, with pace five."
+],
+[
+"i20",
+"Side by side, the ball on the spring, and the ball on the string. Both let go together. They keep in step."
+],
+[
+"i21",
+"Now we break it, on purpose. Let go at forty-five degrees. The angle is zero point seven eight five. Its sine, only zero point seven zero seven. So the pull is weaker than our rule says. And the string ball falls behind."
+],
+[
+"i22",
+"None of our formulas gives its time. So we send the walker with the scout, in small steps, and once more in steps half as long. Both say, about one point three zero seven seconds. Four percent longer. From ninety degrees, eighteen percent."
+],
+[
+"i23",
+"So why does the string ball swing like a spring? Because we looked close to its place of rest. There, its pull is a curve through zero. And close up, a smooth curve looks like its tangent."
+],
+[
+"i24",
+"A tree has its own curve. So has a bridge, and so has a door. But close to rest, each looks like a straight line through zero. If that line falls, it pulls back. That's our rule, minus omega squared, times y. And with little friction, out comes a swing."
+],
+[
+"i25",
+"They don't swing because they're springs. They swing because every such pull, close up, is a spring. And if the line is flat at zero? Then this argument is silent."
+],
+[
+"i26",
+"You can turn it round, and weigh with it. In orbit, scales read zero. But a spring and a clock still work. Omega squared is strength over mass. So with four times the mass, omega is half, and one swing takes twice as long."
+],
+[
+"i27",
+"And a door closer is oil, chosen close to our border. The door comes home quickly, and doesn't slam through."
+],
+[
+"i28",
+"It all has limits. A string pulled wide. A spring stretched too far. Friction that isn't in step with the velocity. There, our rule is only a first guess."
+],
+[
+"i29",
+"One last look at our plane. The dot goes round. The ball goes only to and fro."
+],
+[
+"i30",
+"But some things do move in two directions at once. A mark on a rolling wheel. Or our throw, fifteen metres a second across, while it climbs."
+],
+[
+"i31",
+"What do they draw in the room?"
+]
+]

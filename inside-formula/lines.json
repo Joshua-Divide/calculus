@@ -1,0 +1,454 @@
+[
+[
+"a01",
+"Two boxes, two different rules. We feed both the same number. One goes in, and both say three. Three goes in, and both say five. Five, and both say seven."
+],
+[
+"a02",
+"Now, two. The right box says four. The left one jams."
+],
+[
+"a03",
+"Zero over zero. Any number would fit, so none is the answer. But why only there? And what does this rule do right beside two?"
+],
+[
+"a04",
+"We leave it jammed for now. To go in that close, we need a tool. It tells us, for all inputs at once, whether a rule gives more than zero, or less."
+],
+[
+"a05",
+"Take an easier rule. x plus one, times x minus two. At zero, it gives minus two. At three, it gives four. But we can never try all the numbers."
+],
+[
+"a06",
+"So look at one factor alone. x minus two. To the right of two, it's above zero. At two, it is zero. To the left, it's below."
+],
+[
+"a07",
+"x plus one turns in the same way. But it turns at minus one, for there it's zero."
+],
+[
+"a08",
+"Now an upright line walks through both strips. Far left, minus times minus. That's plus. So the curve is above zero."
+],
+[
+"a09",
+"At minus one, one factor is zero, so the whole product is zero. Behind it, plus times minus. That's minus. The curve is below."
+],
+[
+"a10",
+"At two, zero again. And then, plus times plus. Above."
+],
+[
+"a11",
+"So a product can change its sign only where one of its factors does. In between, nothing can turn. That's why one test number in each stretch is enough. But first, mark every zero."
+],
+[
+"a12",
+"Now fold the second factor down, under a fraction line. Dividing follows the same signs as multiplying. So the strips stay. But at two, there's now a zero below, and no value at all."
+],
+[
+"a13",
+"And if the same factor comes twice? x minus two, squared. At two, both signs flip together. Minus times minus, then plus times plus. So this one touches zero, and never goes below."
+],
+[
+"b01",
+"Strips need factors. But many rules come as a sum, and the parts can disagree. x cubed, minus a hundred x. One part pulls up, the other pulls down."
+],
+[
+"b02",
+"At five, it's a hundred and twenty-five, against five hundred. The grey one is far ahead. Who leads at a hundred?"
+],
+[
+"b03",
+"At ten, they're level. A thousand each. And at a hundred, it's a million, against ten thousand. The grey bar is one hundredth of the blue one."
+],
+[
+"b04",
+"Now the curve. A hundred to each side, a million up, and a million down. The middle has two bends. They are nearly four hundred high, and you can't even see them."
+],
+[
+"b05",
+"Beside it, plain x cubed. You can hardly tell them apart. Down on the left, up on the right."
+],
+[
+"b06",
+"Why? Pull x cubed out. x cubed, times, one minus a hundred over x squared. The further out we go, the bigger that bottom gets. So the share that is taken away, dwindles."
+],
+[
+"b07",
+"With more lower parts, it's the same. Each has its share, and each share dwindles. There are only so many of them. So far out, the highest power decides alone."
+],
+[
+"b08",
+"Such a rule is called a polynomial. Powers of x, with the exponents zero, one, two, three, and so on. Each has a number in front, and all are added up."
+],
+[
+"b09",
+"Its highest power is called the degree. That has nothing to do with the degrees of an angle. One over x is no polynomial, and the root of x isn't either. Their exponents are minus one, and one half."
+],
+[
+"b10",
+"So the degree tells us both ends. x squared, x to the four. An even number of factors, so both ends go up. x cubed, x to the five. Odd, so down on the left, and up on the right. And a minus in front flips the picture over."
+],
+[
+"c01",
+"The ends are known. Now the middle. Where is this rule zero? x cubed, minus three x, plus two. For the power three, we have no formula. So let's guess."
+],
+[
+"c02",
+"Try one. One, minus three, plus two. That's zero. A lucky hit. But are there more?"
+],
+[
+"c03",
+"A product is zero as soon as one factor is zero. So perhaps x minus one is a factor in here. Then something of degree two must stand beside it."
+],
+[
+"c04",
+"We fill it from the top. x times x squared is x cubed. Good. But minus one, times x squared, comes along. Nobody ordered that."
+],
+[
+"c05",
+"So the next place must be plus x. x times x is x squared, and that mends it. But it brings along minus x."
+],
+[
+"c06",
+"We need minus three x. Two more are missing, so the last place is minus two. And minus one, times minus two, is two. It closes. Nothing is left over."
+],
+[
+"c07",
+"Was that luck? Look at one step. Each new piece is chosen to match the highest power still open. So that power is settled, and only lower ones come in. This always runs down to a plain number."
+],
+[
+"c08",
+"But the plain number needn't be zero. Take out x minus two instead. Everything fits, except that four is left over."
+],
+[
+"c09",
+"What is this four? Feed in two. The bracket is zero, so all that it multiplies is gone. Only the four remains. So it's what the rule gives at two."
+],
+[
+"c10",
+"Now let the two slide towards one. We take out x minus a, for each place a on the way. The bar is the rest, and the rest is the bar. At one, both are gone."
+],
+[
+"c11",
+"So a zero gives us a factor, with no rest. Always. And that makes our guess worth a lot. What is still open has only degree two."
+],
+[
+"c12",
+"x squared, plus x, minus two. Two numbers with the product minus two, and the sum one. That's two, and minus one. So it splits into x plus two, and x minus one."
+],
+[
+"c13",
+"Now x minus one is there twice. The cover comes off. At minus two, the curve goes straight through. One sign turns. At one, it only touches. Two signs flip together."
+],
+[
+"c14",
+"And how many zeros can there be? Each new one must sit in the factor that's left. It takes out one more, and the degree falls by one. So with degree three, there are three at most. With degree n, n at most."
+],
+[
+"d01",
+"Back to the jammed box. It has a zero below. What does a curve do, right beside such a place? First the plainest one. One over x."
+],
+[
+"d02",
+"We come from the right. At one, the height is one. At a tenth, it's ten. At a hundredth, a hundred. A tiny number fits into one very many times."
+],
+[
+"d03",
+"We pull back, and it's gone again. However high we build, it climbs higher."
+],
+[
+"d04",
+"And from the left? At minus a hundredth, it's minus a hundred. The bottom has changed its sign, so the whole fraction has. This place is a wall."
+],
+[
+"d05",
+"Now our jammed rule. At two, there's a zero below. So we expect a wall. But at one point nine, it gives three point nine. At two point one, four point one. All calm."
+],
+[
+"d06",
+"The dots lie on a straight line. And at two, at the height four, there is no dot. One single point is missing. A hole."
+],
+[
+"d07",
+"Why is it so calm? x squared minus four is a difference of two squares. So it's x minus two, times x plus two. The factor that breaks the bottom stands on top, too."
+],
+[
+"d08",
+"Beside two, that pair is a number over itself. That's one. So x plus two is left. At two itself, the pair is zero over zero, and we may not cancel. So this note stays. x is not two."
+],
+[
+"d09",
+"That's our riddle. The two boxes agree at every input but one. And because one of them doesn't take two, they are two different functions."
+],
+[
+"d10",
+"So here's the test. Cancel first, then look below. If the zero is gone, it's a hole. If it's still there, it's a wall."
+],
+[
+"d11",
+"Take x minus two, over x minus two, squared. One pair leaves. But one factor is still below, with no partner. So, a wall."
+],
+[
+"d12",
+"And far out? Two x plus one, over x. At ten, it's two point one. At a hundred, two point zero one. At minus ten, one point nine. It runs towards two."
+],
+[
+"d13",
+"Split the fraction, and you see why. Two x over x is two. And one over x is left. Far out, that sinks away."
+],
+[
+"d14",
+"May a curve touch the line it runs towards? This one never does. But another one crosses it in the middle, and still runs towards it. The line speaks about far out. It isn't a fence."
+],
+[
+"e01",
+"Two, and a small rest. That split showed us the whole end at a glance. Can we split every such fraction? With numbers, we can. Seventeen over five."
+],
+[
+"e02",
+"We fill rows of five. One, two, three full rows. And two squares are left. So it's three, and two fifths."
+],
+[
+"e03",
+"Now x cubed plus two x, over x squared plus one. That bottom is never zero. x squared is never below zero, so with one more, it's at least one."
+],
+[
+"e04",
+"Say x is three. Then a row is ten wide, and we have thirty-three squares. Three full rows, and three are left. So, x rows, and x left over?"
+],
+[
+"e05",
+"That was one number. For every x, we match the highest power, as before. How often does x squared go into x cubed? x times. So x rows use up x cubed, plus x."
+],
+[
+"e06",
+"Of our two x, one is left. Does another row fit? No. A row has degree two, and the rest has only degree one. The test is the degree, not which number is smaller. And the degree falls each round, so the work always ends."
+],
+[
+"e07",
+"So we get x, plus x over x squared plus one. On the graph, the curve runs along the slanted line. At one, the gap is a half. At ten, about a tenth. At a hundred, about a hundredth."
+],
+[
+"e08",
+"Why does the gap close? Below stands x squared, above only x. And far out, the higher power wins."
+],
+[
+"f01",
+"Until now, one formula served all inputs. But some rules change on the way. Parking costs two, up to one hour, and one hour is still included. After that, it's four, up to two hours."
+],
+[
+"f02",
+"Try one straight line. It fits at half an hour. It fits at an hour and a half. But at one hour, it asks for three. Nobody pays three."
+],
+[
+"f03",
+"So we need two pieces. One runs level at two, and ends in a full dot. The next one starts at four, with an open ring. So at exactly one hour, the full dot counts. You pay two. Here the curve jumps."
+],
+[
+"f04",
+"Is that one function, or two? One. Each input still gives exactly one price. A function is the sure rule, not the number of lines we need to write it."
+],
+[
+"f05",
+"You know another one. The distance from zero. From zero on, it's x itself. Below zero, it's minus x, and that's above zero. The two pieces meet at the same height. That's a corner, not a jump."
+],
+[
+"f06",
+"And our ball. Twenty t minus five t squared, up to four seconds. From then on, it lies still. Zero. No more ball under the ground. The arch meets the floor in a corner."
+],
+[
+"g01",
+"The pieces took turns. What if two rules work at the same time? Two pumps serve one tank. After t minutes, pump f brings six minus t litres a minute. Pump g brings t minus two."
+],
+[
+"g02",
+"Below zero means, the pump draws water out. At four minutes, each one brings two. Set one bar on top of the other. Together, four."
+],
+[
+"g03",
+"At one minute, f brings five, and g takes one out. So its bar hangs down from the top of the other. Again, four."
+],
+[
+"g04",
+"What will the tops draw? Walk from zero to six. A level line. Neither pump is steady, but together, they are. What one loses each minute, the other one gains."
+],
+[
+"g05",
+"This new rule gets the name f plus g. And f plus g, of t, isn't a multiplication. It means f of t, plus g of t."
+],
+[
+"g06",
+"Now multiply the two. For the tank, this product means nothing. We only want to see what it does. The two bars become the sides of a rectangle. At three minutes, three by one. Three. At four, two by two. Four. At five, three again."
+],
+[
+"g07",
+"Now walk back. At two minutes, g is zero. One side closes, and nothing is left. Before that, g is below zero, so the product is, too. At one minute, five times minus one. Minus five."
+],
+[
+"g08",
+"The tips draw an arch. No stacking of heights gives that. But the idea is the same. Both rules get the same input, and give two numbers. And with numbers, we may do all we know. If we divide by g, we must leave out two."
+],
+[
+"h01",
+"So far, both boxes got the same input. Now the second one eats what the first one gives. Box g says, plus one. Box f says, times itself."
+],
+[
+"h02",
+"Three goes in. Four lies in the chute. Sixteen comes out. The four is an output and an input at once."
+],
+[
+"h03",
+"Now the boxes change places. The same answer? Three, then nine, then ten. No."
+],
+[
+"h04",
+"Send x itself through. Plus one wraps it into a parcel, and the next box squares the whole parcel. In the other order, only x is squared, and then comes the one. The two agree at zero, and nowhere else."
+],
+[
+"h05",
+"We write it like this. g of x slides into the slot of f. f of g of x. We read f first, but g works first. Until g is done, f has nothing to eat."
+],
+[
+"h06",
+"And it isn't f times g. In a product, both see the three. Nine times four is thirty-six. Here, only g sees the three, and we get sixteen."
+],
+[
+"h07",
+"A real chain. A ring spreads out from a point. Its radius grows two metres each second. So after t seconds, the radius is two t. And a circle's area is pi, times the radius squared."
+],
+[
+"h08",
+"The whole parcel goes in. Pi, times the square of two t. That's four pi t squared. After three seconds, the radius is six metres, and the area about a hundred and thirteen square metres."
+],
+[
+"h09",
+"Forget the bracket, and only the t gets squared. Two pi t squared. That's about fifty-seven. Only half the ring."
+],
+[
+"h10",
+"And a chain can jam. First, minus five. Then, the root. Three goes in, minus two lies in the chute, and the root box refuses. So the first box may only get numbers that the second one can take. Here, five or more."
+],
+[
+"i01",
+"We built these chains ourselves. But most formulas arrive glued together. The root of x squared plus one. Where are the seams?"
+],
+[
+"i02",
+"Send a number through, and watch. Three. Squared, it's nine. Plus one, ten. The root of that, about three point one six two. The tray keeps the order."
+],
+[
+"i03",
+"A tempting short cut says, the root and the square cancel, so it's x plus one. That gives four. No. The square was used first, and the root last. And the plus one stands between them."
+],
+[
+"i04",
+"The last step is the outermost sheet. Here, that's the root. All that lies under it, we fold into one parcel, and call it u. So it's the root of u. Open the parcel again, and nothing is lost."
+],
+[
+"i05",
+"Three x minus two, to the power five. Send two through. First we get four, then a thousand and twenty-four. The power worked last. So the outer rule is u to the five, and the inner one is three x minus two."
+],
+[
+"i06",
+"One over, x squared plus one. For three, that's one over ten. The last step is, one over. And inside lies the same parcel as before, in another wrapping."
+],
+[
+"i07",
+"Is there only one place to cut? No. x plus one, squared, plus three. We can cut behind the plus one, or behind the square. We pick the cut that leaves two easy pieces."
+],
+[
+"j01",
+"Chains run from left to right. But often we hold the end, and want the start. Three for each apple, and four for the crate. Ten apples cost thirty-four. Now I tell you only the thirty-four."
+],
+[
+"j02",
+"Turn the arrows round. Thirty-four, divided by three. Then, minus four. That's about seven point three three apples. Wrong."
+],
+[
+"j03",
+"What was put on last, must come off first. So, thirty-four minus four is thirty. Over three, ten. There they are."
+],
+[
+"j04",
+"Such a way back is called the inverse. It takes each output, and gives back its input. Here, it's x minus four, over three."
+],
+[
+"j05",
+"We write a small minus one behind the f. On a number, that meant one over. On the name of a rule, it means backwards. Run both on thirty-four. Backwards gives ten. One over f goes forwards first, to a hundred and six, and ends at one over a hundred and six."
+],
+[
+"j06",
+"On a graph, in and out change places. Zero, four, becomes four, zero. One, seven, becomes seven, one. That's a flip, over the slanted line where both are equal. The curve goes with the sheet."
+],
+[
+"j07",
+"Now flip the bowl, x squared. It lies on its side. Over nine, there's three, and minus three. Two outputs for one input. That's no function."
+],
+[
+"j08",
+"So flip it back, and cut it at zero. We keep the right half, from zero up. Flip that. Now every input has one height. It's the square root."
+],
+[
+"j09",
+"May we throw half away? Yes, if we say so. The same formula on fewer inputs is another function. And this one has a way back."
+],
+[
+"j10",
+"You've seen that jam before. The ball was at fifteen metres. Was that at one second, or at three? We cut the arch at its top, and keep the time before it."
+],
+[
+"j11",
+"Its height is twenty, minus five times t minus two, squared. Undo it, step by step. From twenty down to fifteen, that's five lost. So the square is one. t minus two is one, or minus one. Before the top, it's minus one. So, one second."
+],
+[
+"j12",
+"A thermometer does this all day. Warmth makes the column longer. We read the length, and want the temperature. That works only because no two temperatures give the same length."
+],
+[
+"k01",
+"One rule, forwards and backwards. But real questions come in words. You have a hundred metres of fence, and you lay it round a rectangle. How big can the field be?"
+],
+[
+"k02",
+"It's always the same fence. So is it always the same field? Ten by forty holds four hundred square metres. Twenty by thirty holds six hundred. No."
+],
+[
+"k03",
+"Call the sides x and y. The area is x times y. But that's two letters, and our boxes have one slot. What ties the two together?"
+],
+[
+"k04",
+"The fence does. Two x plus two y is a hundred. So x plus y is fifty, and y is fifty minus x. That parcel goes into the place of y. The area is x, times fifty minus x."
+],
+[
+"k05",
+"Now one slider is left. As x grows, y shrinks by itself. At sixty, the rule gives minus six hundred. There is no such field. So the gate stays open only between zero and fifty."
+],
+[
+"k06",
+"Each x drops its area as a dot, and the dots draw a hill. Where's the top? Complete the square. Six hundred and twenty-five, minus, x minus twenty-five, squared."
+],
+[
+"k07",
+"A square is never below zero. So we can only lose from the six hundred and twenty-five. And we lose nothing, when x is twenty-five. Then y is twenty-five, too. The best field is a square."
+],
+[
+"k08",
+"Could y have stayed instead? Yes. The field would be the same. What we were given, tied two letters together. So one was enough."
+],
+[
+"k09",
+"So, what can go wrong inside a formula? A zero below. Then it's a hole, or a wall. A box that hands on something the next one can't take. Or two inputs with one output, when we want to go back."
+],
+[
+"k10",
+"And that jam from the beginning isn't rare. Take an average speed, height gained, over time passed. Let the time shrink to nothing. Zero over zero. We will come back to it."
+],
+[
+"k11",
+"All our boxes ate plain numbers. Seconds, metres, apples. Now we want to feed in a turn of a wheel, and get out a height. What box does that?"
+]
+]

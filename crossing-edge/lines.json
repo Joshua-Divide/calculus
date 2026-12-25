@@ -1,0 +1,798 @@
+[
+[
+"a01",
+"We've walked round the rim often enough. Now we stay in one place on it, and count what comes through. And whatever comes out, must have come from somewhere."
+],
+[
+"a02",
+"Here's that question, very large. The Sun. Its light leaves on all sides, and crosses a very long, empty space."
+],
+[
+"a03",
+"Near the Earth, above the air, we hold up one square metre. It catches one thousand, three hundred and sixty-one joules, each second."
+],
+[
+"a04",
+"One plate. Can it tell us the power of the whole Sun? We need a tool for that. So we leave the plate waiting, and start with the smallest place there is."
+],
+[
+"a05",
+"A tiny square, with side h, in a flat stream. Each of its four sides is a gate, and each gate counts."
+],
+[
+"a06",
+"The stream is given by two numbers at each place. P across, and Q up, in metres each second. They change smoothly, and so do their slopes."
+],
+[
+"a07",
+"And one agreement. The grains always stay equally far apart. So more flow means more grains, never tighter ones."
+],
+[
+"a08",
+"First, an even stream. The left gate counts them in. The right gate counts them out. The same number."
+],
+[
+"a09",
+"So a lot is moving here, and nothing is added."
+],
+[
+"a10",
+"Now let P grow to the right. What goes through one gate? Let a very short time pass, and mark the grains that got through."
+],
+[
+"a11",
+"They fill a strip. It's as long as velocity times time, and as wide as the gate. So for each second, it's P, times h."
+],
+[
+"a12",
+"And Q? At this gate, the up part only slides grains along the opening. It takes none through."
+],
+[
+"a13",
+"On the right, P is a little larger than on the left. So more grains leave than come in. And yet, they stay equally far apart."
+],
+[
+"a14",
+"Then there's only one way. New grains must appear inside. There they are."
+],
+[
+"a15",
+"How many? Compare the two gates at the same height. P has changed by nearly its slope across, times h. And the gate is h long. So the gain is that slope, times h, times h."
+],
+[
+"a16",
+"Bottom and top do the same with Q. They add the slope of Q upward, times h, times h."
+],
+[
+"a17",
+"Now divide by the area, and let the square shrink. What's left belongs to a single point. The slope of P across, plus the slope of Q up."
+],
+[
+"a18",
+"It's called the divergence. How much pours out here, for each unit of area."
+],
+[
+"a19",
+"Try it. In the field x, y, both slopes are one. So the divergence is two. At every place, also far from the middle, where no arrow seems to start."
+],
+[
+"a20",
+"Turn all arrows round, and it's minus two. Now grains vanish, everywhere."
+],
+[
+"a21",
+"And our old swirl? Across, the field is minus y, and that doesn't change when we go across. Up, it's x, and that doesn't change when we go up. Zero. It only goes round."
+],
+[
+"a22",
+"Does zero mean that nothing moves? No. The even stream had zero too. It means that nothing is added."
+],
+[
+"a23",
+"Now a test for the eye. On the left, arrows burst out from a middle, and get weaker, as one over the distance. On the right, all arrows are parallel, and grow with x."
+],
+[
+"a24",
+"Which one pours out more? The left one looks like it."
+],
+[
+"a25",
+"Cut out a piece. Between the circles one and two, and one radian wide. Through the inner arc comes strength one, along a length of one. That's one, going in."
+],
+[
+"a26",
+"The outer arc is two long, but there the strength is only one half. One, going out. And along the straight sides, the grains only slide past. Together, zero."
+],
+[
+"a27",
+"It works between any two circles. Twice as wide, half as strong. So outside the middle, nothing is added at all. What happens in the middle itself, we'll keep for the end."
+],
+[
+"a28",
+"And the parallel ones, that look so tame? One, everywhere. So don't look at whether arrows spread. Ask what the way out has more than the way in."
+],
+[
+"b01",
+"A tiny square is one place. For a whole region, we'd need a counter at every point. Must we really watch them all?"
+],
+[
+"b02",
+"Take a square, two metres wide, cut into four. The stream runs to the right, with the speed x squared. Its slopes have no jumps, in the whole square."
+],
+[
+"b03",
+"Look at one inner wall. What leaves the left tile here, enters the right one. For one it's plus, for the other it's minus."
+],
+[
+"b04",
+"It's the old cancelling, now for what goes through. So the inner gates go out, in pairs."
+],
+[
+"b05",
+"Only the rim counts. On the left, the speed is zero. At the bottom and the top, the stream runs along. On the right, it's four, over two metres. Eight."
+],
+[
+"b06",
+"Do the tiles agree? The two on the left give one each, the two on the right give three each. Eight again."
+],
+[
+"b07",
+"But a rim may also stand slanted. So let's look at one short, slanted gate, again for a short time."
+],
+[
+"b08",
+"The strip that goes through is now a slanted tile. Its base is the gate. Its height is only the part of the velocity that points straight out."
+],
+[
+"b09",
+"So we give each gate an outward arrow, of length one, square to it. Then velocity, dot, outward arrow, times the length of the gate. That's what it lets through in each second."
+],
+[
+"b10",
+"For the whole rim, that gives a sentence. The flow out through the rim, is the divergence, added up over the inside."
+],
+[
+"b11",
+"Wait. Eight, for this very square. We've had that before. It was the walk round it, in the field zero, x squared. Is that chance?"
+],
+[
+"b12",
+"Turn every arrow of our stream, by a quarter to the left. What ran across, now runs up. That's the old field."
+],
+[
+"b13",
+"And turn the outward arrows too. Now they lie along the rim, just the way we walk it."
+],
+[
+"b14",
+"When two arrows turn together, neither their lengths change, nor the angle between them. So the dot product stays. Through has become along. It's Green's theorem, in a second form."
+],
+[
+"b15",
+"And the errors? On a small tile, we took the slope at its left edge. That misses by h, times h, times h."
+],
+[
+"b16",
+"There are four, over h squared, tiles. So together the miss is four h. Halve the tiles, and it halves too. It dies out, as it did for the walk."
+],
+[
+"b17",
+"Now a round rim, with radius three, in the field x, y. On the rim, every arrow points straight out, and is three long."
+],
+[
+"b18",
+"So, three, times the way round, six pi. Eighteen pi. And inside, the divergence is two, times the area, nine pi. Eighteen pi."
+],
+[
+"b19",
+"One more try. Into an even stream we put a small spring, a spot that adds grains. And a drain, a spot that takes just as many away."
+],
+[
+"b20",
+"The rim says zero. Now we close the drain. And the rim answers at once."
+],
+[
+"b21",
+"So can the rim tell us where the springs are? No. It only knows what they add up to, with the drains taken off."
+],
+[
+"c01",
+"But the Sun isn't flat. Its light passes through skins that close all round it."
+],
+[
+"c02",
+"For the skin of a ball, we have two angles. But what about a tube? Or a sheet, bent in some other way? And how large is a small piece of it?"
+],
+[
+"c03",
+"We try what we know. A height over each point of the map, like a roof."
+],
+[
+"c04",
+"Over this point, the ball has two heights. One post can't stop at both. So a ball is no roof."
+],
+[
+"c05",
+"Then let's not start from the map. Start from the sheet itself. It's flat, and it has a grid. u counts across, v counts up."
+],
+[
+"c06",
+"Now roll it up, to a tube with radius two. u is the angle round the tube. v is the height."
+],
+[
+"c07",
+"So the point stands at two cosine u, two sine u, and v. Two numbers go in, a place in space comes out."
+],
+[
+"c08",
+"Put a pin into the flat sheet, and one into the tube. Move the first, and the second follows. Across means round. Up means up."
+],
+[
+"c09",
+"One free number gave us a path. Two free numbers give a whole sheet."
+],
+[
+"c10",
+"Now one small square of the grid. On the tube, it lands as a small, slightly bent tile. Its edges are nearly arrows."
+],
+[
+"c11",
+"We get them as we got velocity. Hold v, and take the slopes in u. Minus two sine u, two cosine u, zero. It points round the tube."
+],
+[
+"c12",
+"Hold u, and take the slopes in v. Zero, zero, one. It points straight up."
+],
+[
+"c13",
+"Two arrows span a tile. And their cross product stands square on it, as long as the tile's area. Here, that's two."
+],
+[
+"c14",
+"Why two? The sheet was two pi wide, and the way round the tube is four pi. So rolling it up also stretched it, to double."
+],
+[
+"c15",
+"Now multiply by the two small steps, in u and in v. That's the tile arrow. Square to the tile, and as long as its area. Side and size, in one arrow."
+],
+[
+"c16",
+"We need one thing for this. The bending is smooth, and the two edge arrows don't fall onto one line, except at single places. There, we'd have no tile, and no side."
+],
+[
+"c17",
+"Now close another sheet to a ball, with radius one. Down from the axis by phi. Round it, by theta."
+],
+[
+"c18",
+"The edge down is as long as the step in phi. The edge round lies on a circle with radius sine phi. So the area factor is sine phi."
+],
+[
+"c19",
+"Slide the tile up to the pole. It gets thinner, and thinner. At the pole, its factor is zero."
+],
+[
+"c20",
+"Is something wrong with the ball there? No. We pulled the whole upper edge of the sheet into one point. That's the fault of our description. Turn the ball, and the pole is a place like any other."
+],
+[
+"d01",
+"One tile has a size now. But for a whole skin, couldn't we do it as with a curve? Put points on it, join them, and add up."
+],
+[
+"d02",
+"Let's try it on a tube, with radius one, and height one. Unrolled, it's a rectangle. Two pi, times one. About six point two eight."
+],
+[
+"d03",
+"Ten points on each ring. And each ring is turned by half a step, so every point stands over a gap. Neighbours are joined to flat triangles."
+],
+[
+"d04",
+"Ten bands. The triangles add up to six point eight eight. A bit too much. So, more rings!"
+],
+[
+"d05",
+"A hundred bands. Thirty point nine! A thousand bands. About three hundred and three!"
+],
+[
+"d06",
+"Maybe we need more points on each ring as well. Twenty now, and eight thousand bands. Every edge is shorter than before. And the area? About six hundred and sixteen."
+],
+[
+"d07",
+"But every single corner lies on the tube! So let's go in, and look at one triangle."
+],
+[
+"d08",
+"It stands almost square to the skin. Like folded paper. It's near in place, and wrong in tilt."
+],
+[
+"d09",
+"So why did it work for curves? A short piece, between near points of a smooth curve, also has nearly its direction. A thin triangle need not. So our tiles must lie along the surface."
+],
+[
+"d10",
+"That's what our tiles do. Their edges come from slopes. Let's measure a roof with them. Here, z is the height of the roof again."
+],
+[
+"d11",
+"The roof is two x, plus two y. One step across, and it climbs two. One step in y, and it climbs two as well."
+],
+[
+"d12",
+"The cross product is minus two, minus two, one. Its length is the root of four, plus four, plus one. Three. So the roof tile is three times as large as the floor under it."
+],
+[
+"d13",
+"We can see it in the shadow. Light from above throws the roof tile on the floor. The shadow is the area, times the cosine of the tilt. So the area is the shadow, divided by that cosine."
+],
+[
+"d14",
+"Now any roof, f of x, y. The edges climb by its two slopes. So the tile arrow, for each unit of floor, is minus the one slope, minus the other, and one."
+],
+[
+"d15",
+"And its length is the root of one, plus the first slope squared, plus the second slope squared. That's the area factor."
+],
+[
+"d16",
+"A level roof has slopes zero. Factor one, the floor itself. The steeper it gets, the more roof there is."
+],
+[
+"d17",
+"On a bent roof, the factor changes from place to place. Take the bowl, x squared plus y squared, over a disc with radius one."
+],
+[
+"d18",
+"Its slopes are two x, and two y. So, with r for the distance from the middle, the factor is the root of one, plus four r squared. One at the middle, about two point two four at the rim."
+],
+[
+"d19",
+"Everywhere on a ring, it's the same. So we add up in rings. Two pi r, times d r, times the factor."
+],
+[
+"d20",
+"Beside the root stands r, and that's the slope of its inside, up to a number. So the stretched ruler does it. About five point three three, over a floor of three point one four."
+],
+[
+"d21",
+"Is a bent tile really flat? No. But if the slopes have no jumps, the tilt hardly changes on a small one. Its miss is a vanishing share of its floor tile. And all floor tiles together are only the floor."
+],
+[
+"e01",
+"We can count the tiles. Now each of them shall carry something. And not everywhere the same."
+],
+[
+"e02",
+"Half a ball, with radius one metre. At the height z, there are z kilograms on each square metre. So nothing at the edge, and one kilogram for a square metre at the top."
+],
+[
+"e03",
+"Careful with the colour of z. It's no longer a result over the map. It says where we are. So it's an input now, and red."
+],
+[
+"e04",
+"What do all the tiles carry together? And what's their average? A guess first. So much of the dome seems to be near the top. So, surely more than one half?"
+],
+[
+"e05",
+"One small tile. Its load is hardly different from edge to edge. So, load, times area."
+],
+[
+"e06",
+"At the angle phi, the height is cosine phi. And the area is sine phi, times the two small steps. So the tile carries cosine phi, sine phi, times the steps."
+],
+[
+"e07",
+"Ring by ring, they drop it into the bar. Round the axis, that gives two pi. Down from the top, sine stands beside its own slope, cosine. So the stretched ruler gives one half. Together, pi kilograms."
+],
+[
+"e08",
+"For the average, we need the area as well. There's a beautiful way to see it. Cut the dome into ten bands, each zero point one high."
+],
+[
+"e09",
+"And round the dome we stand a tube, also with radius one. Now every small tile slides straight out, at its own height, until it meets the tube."
+],
+[
+"e10",
+"On the way, it gets longer. A tile near the top sits on a small ring, and must stretch to a full one. That's one over sine phi."
+],
+[
+"e11",
+"But it also loses its slant. It was leaning, and now it stands upright. So its slanted width shrinks to its height. That's the factor sine phi."
+],
+[
+"e12",
+"One over sine phi, times sine phi. One! Longer by just as much as it gets narrower. Its area stays."
+],
+[
+"e13",
+"Only at the pole itself, no way leads straight out. So we stop a hair before it, and let that gap shrink to nothing."
+],
+[
+"e14",
+"So each band of the dome becomes a band of the tube. And those are all alike. Two pi, times zero point one. About zero point six three square metres."
+],
+[
+"e15",
+"So every height counts the same. And then the average height is one half. Near the top, the dome lies flat, but its rings are small. The two balance."
+],
+[
+"e16",
+"It fits. The whole area is two pi, the load was pi. Pi over two pi, is one half."
+],
+[
+"e17",
+"And we get a gift. Both halves together have four pi. With radius R, each edge of each tile is R times as long. So the skin of a ball is four pi, R squared."
+],
+[
+"e18",
+"What if we'd described the dome with two other numbers? Then we'd have other tiles, and their area factors change to match. The skin and its load stay as they are."
+],
+[
+"f01",
+"A load has no direction. But through a net means, from here to there. So we have to say which way counts as plus."
+],
+[
+"f02",
+"On a smooth sheet, we put small side arrows. Each one is one long, and square to the sheet. All they say is, this side."
+],
+[
+"f03",
+"They may also stand on the other side. Both choices are fair. But only all together."
+],
+[
+"f04",
+"Turn only half of them, and there's a line where they jump. On one side of it, up counts as plus. On the other, minus. That's not allowed."
+],
+[
+"f05",
+"If the sheet has a rim, the rim gets a sense too. Take a screw, and turn it the way we walk the rim. It must move along the side arrows."
+],
+[
+"f06",
+"Flip the arrows, and the walk must turn round."
+],
+[
+"f07",
+"A closed skin has no rim. There, one choice is agreed on. Outward."
+],
+[
+"f08",
+"Can every sheet be given a side? Take a long band, and close it to a ring. One arrow slides round, and comes back as it left. Yes."
+],
+[
+"f09",
+"Now close it again, but with half a twist. The arrow slides along the middle. It's never lifted, and it never jumps."
+],
+[
+"f10",
+"After one round, it's back at its place. And it points the other way!"
+],
+[
+"f11",
+"At each place, there are two sides. But here, no choice can be carried all the way round without a jump. So this band has no side to choose."
+],
+[
+"f12",
+"From here on, we only use sheets with two sides. And which one we choose, only changes the sign of the result. Like walking a path backwards."
+],
+[
+"g01",
+"Tiles, sides, and a stream. Now we have it all. And remember the plate in the corner. We had to hold it towards the Sun. Why?"
+],
+[
+"g02",
+"Take an even stream, always the same, three metres each second. And a flat net, two square metres, with its side arrow. How many cubic metres go through, each second?"
+],
+[
+"g03",
+"The net stands straight across. In one second, a block passes, three metres long. Three times two. Six cubic metres."
+],
+[
+"g04",
+"Now lay the net along the stream. The grains slide past it. Nothing goes through."
+],
+[
+"g05",
+"And in between? We tilt it by sixty of the ninety degrees. That's two thirds of the way. So a third is left, and that would be two?"
+],
+[
+"g06",
+"Look at the grains that come within one second. Now they fill a slanted block, on the net."
+],
+[
+"g07",
+"Push it upright, layer over layer. No grain is lost. Its base is still the net. Its straight height is only the part of the velocity along the side arrow."
+],
+[
+"g08",
+"That shadow is three, times the cosine of sixty degrees. One point five. Times two square metres. Three. So it's half, and not a third."
+],
+[
+"g09",
+"And the other part of the velocity? Is it lost? It moves the grains too, but only within the plane of the net. It carries none across."
+],
+[
+"g10",
+"What goes through a net in this way has a name. The flux. Field, dot, side arrow, times area."
+],
+[
+"g11",
+"Now a bent net. Our dome, in a stream that points straight up, and is as strong as the height. Zero, zero, z."
+],
+[
+"g12",
+"Take one tile. On a ball with radius one, the side arrow is the way from the middle to the tile. So its part upward is z too."
+],
+[
+"g13",
+"The stream is z, and its shadow on the side arrow is z times that. So z squared, times the tile. Much at the top, nothing at the edge."
+],
+[
+"g14",
+"And we know that every height counts the same. So we need the average of z squared, from zero to one. That's the area under its curve, a third. Times the area, two pi. Two thirds of pi, about two point zero nine."
+],
+[
+"g15",
+"But where did the root go? For areas, we needed one. Here, nobody took a root."
+],
+[
+"g16",
+"The tile arrow has the side and the area in one. To get the side alone, we'd divide it by its length. Then we'd multiply by the area, and that's the same length. They cancel."
+],
+[
+"g17",
+"So we use it whole. Field, dot, tile arrow, and add up over the sheet."
+],
+[
+"h01",
+"Through a skin, we can count. Now the tiny place itself, but in space."
+],
+[
+"h02",
+"It becomes a box, with side h, and six walls. The field has three numbers now, P, Q, and a third, R, straight up. All with slopes that don't jump."
+],
+[
+"h03",
+"Take right and left alone. P there, minus P here, is nearly its slope across, times h. The wall has the area h squared. So together, it's the slope, times the volume."
+],
+[
+"h04",
+"Front and back do the same with Q. Top and bottom, with R. And each time, it's the same volume."
+],
+[
+"h05",
+"Divide by the volume, and let the box shrink. The divergence in space, is the slope of P in x, plus the slope of Q in y, plus the slope of R in z."
+],
+[
+"h06",
+"Three fields. In x, y, z, it's three. In zero, zero, z, it's one. And in the swirl, now with no part upward, it's zero. It still only goes round."
+],
+[
+"h07",
+"But we placed the box so neatly along the axes. Let's turn it, in the field x, y, z. Now every gate counts something else."
+],
+[
+"h08",
+"But the sum stays at three. In this field, the arrow is the address. So from one wall to the opposite one, it grows by just that step, h, straight out. Each pair still adds one volume."
+],
+[
+"h09",
+"So is the divergence an arrow, with three parts? No. The three slopes are added, and one number is left. How much comes out, has no direction."
+],
+[
+"i01",
+"A solid stands in a stream. What does it give out? Must we watch every place on its skin? Or every place inside?"
+],
+[
+"i02",
+"On the flat map, one of the two was enough. Let's see if it holds in space."
+],
+[
+"i03",
+"A cube, two metres wide, standing on the floor. The field points up, and is z squared strong. Its slopes don't jump, anywhere in the cube."
+],
+[
+"i04",
+"We take it apart, into eight boxes. Each has its own skin, and its own side arrows, outward."
+],
+[
+"i05",
+"Look at one inner wall. It belongs to two boxes. It's one wall, in one field, but it has two side arrows, one against the other."
+],
+[
+"i06",
+"Close them up. What leaves the lower box, enters the upper one. Plus and minus, the same amount. The wall goes out."
+],
+[
+"i07",
+"And so it goes for every inner wall. Only the walls that belong to one box stay. And that's the skin."
+],
+[
+"i08",
+"Now with numbers. The skin first. At the bottom, z is zero. Along the sides, the arrows slide past. At the top, four, times four square metres. Sixteen."
+],
+[
+"i09",
+"And the inside. The divergence is the slope of z squared, two z. A thin slice has four square metres. So at the height z, it brings eight z, for each metre of height."
+],
+[
+"i10",
+"The boxes aren't that thin. Each takes the value at its own floor, and keeps it up to its top. That makes steps, under the line. Eight boxes give eight. Half of what we need."
+],
+[
+"i11",
+"So, smaller boxes. Sixty-four of them give twelve. Eight thousand give fifteen point two."
+],
+[
+"i12",
+"But in space, there are so many more boxes. Do their misses still die out?"
+],
+[
+"i13",
+"Make the boxes half as wide. A wedge gets half as wide, and half as high. So a quarter is left of it."
+],
+[
+"i14",
+"That wedge belongs to a whole layer. And in the layer, there are now four times as many boxes to share it. So for each box, a sixteenth."
+],
+[
+"i15",
+"A sixteenth each. And eight times as many boxes. Together, one half. So the bar sinks to half, every time. A box's miss dies faster than the boxes grow in number."
+],
+[
+"i16",
+"So here's the sentence. What flows out through a closed skin, is the divergence, added up over the whole solid. It's called the divergence theorem."
+],
+[
+"i17",
+"Try it on a ball, in the field x, y, z. Its radius is called R. That's a length now, and not the third part of a field."
+],
+[
+"i18",
+"On the skin, every arrow points straight out, and is R long. So, R, times four pi R squared. Inside, the divergence is three, times the volume, four thirds pi, R cubed."
+],
+[
+"i19",
+"The same. Four pi, R cubed. That's why a ball's volume and its skin fit together. The skin is three times the volume, divided by the radius."
+],
+[
+"i20",
+"It can also save work. Remember our dome, in the stream that grew with the height. Close it with a floor. Now it's a closed skin."
+],
+[
+"i21",
+"Inside, the divergence is one. So the whole outflow is the volume, two thirds of pi. Through the floor goes nothing, since z is zero there. So all of it goes through the dome. Just what we found the long way."
+],
+[
+"i22",
+"And if the solid is hollow? Then the hollow has a skin of its own. Outward means, away from the solid. So those arrows point into the hollow."
+],
+[
+"i23",
+"Say, a shell between radius one and radius two, in x, y, z. The outer skin lets out thirty-two pi. The inner skin takes in four pi. That leaves twenty-eight pi. Three times the shell's volume."
+],
+[
+"i24",
+"We stop here with the proof. At a bent skin, boxes leave ragged corners, and a full proof takes care of those. But the reason is this one. Every inner wall is counted twice, against itself."
+],
+[
+"j01",
+"Our plate is still waiting. One thousand, three hundred and sixty-one joules, each second. And between it and the Sun, there's empty space, that adds nothing."
+],
+[
+"j02",
+"Make the source as small as it gets. One point. It shines steadily, and equally to all sides. And on the way, nothing gets lost."
+],
+[
+"j03",
+"Say it sends out four pi portions of light, each second. A portion may be as many grains as we like. The number will turn out handy."
+],
+[
+"j04",
+"Now an arrow is not a speed. It tells how much light crosses one square metre, each second. The grains of light all keep their speed. They only get further apart."
+],
+[
+"j05",
+"We put a ball's skin round it, with radius one. The skin has four pi square metres. Four pi portions cross it. So the strength there is one."
+],
+[
+"j06",
+"Now blow the skin up, to radius two. Will it catch less, so far out?"
+],
+[
+"j07",
+"Nothing was lost on the way. So again, four pi. But the skin is four times as large. Each square metre only gets a quarter."
+],
+[
+"j08",
+"At radius three, it's nine times as large, and each gets a ninth. That's the law. Strength is one, over the distance squared."
+],
+[
+"j09",
+"It isn't that light gets tired. The skin grows with the square of its radius. So what's only passed on, must get weaker with the square."
+],
+[
+"j10",
+"Now cut a thin cone between two skins. In through the small cap, out through the large one, the same amount. Along its sides, the arrows only slide past."
+],
+[
+"j11",
+"So nothing is added in it. And that holds for any such piece, however small. Outside the source, the divergence is zero at every place."
+],
+[
+"j12",
+"Then the skin needn't be a ball at all. Give it dents, and corners. Between the two skins, nothing is added. So still, four pi."
+],
+[
+"j13",
+"Push a ball sideways. As long as the source is inside, four pi. Even off the middle."
+],
+[
+"j14",
+"Now the skin touches the source. The counter goes blank. At that one place, there's no arrow to count."
+],
+[
+"j15",
+"And further. The source is outside. The skin is still brightly lit, and the counter says zero! Follow one bundle. In through the near wall, out through the far one. Minus, and plus."
+],
+[
+"j16",
+"But hold on. The divergence is zero everywhere. So our theorem says zero, also with the source inside. And we counted four pi! Which one is wrong?"
+],
+[
+"j17",
+"Neither. Look at what we asked for. A field with slopes, in the whole solid. And at the source, there's no field at all. It would be one over zero."
+],
+[
+"j18",
+"We had such a hole in the plane, with the swirl. We do the same here. We cut a small ball out, round the source. Now the solid that's left has two skins."
+],
+[
+"j19",
+"In that solid, the theorem may speak. Nothing is added. So what leaves by the outer skin, came in by the inner one. Four pi. And that's true for every skin that has the source inside."
+],
+[
+"j20",
+"Does that prove that gravity weakens with the square? No. For light, we got it from even shining, with nothing lost. For gravity, and for the electric pull, it's measured."
+],
+[
+"j21",
+"But what follows from it, is certain. Every skin round the source counts the same."
+],
+[
+"j22",
+"Now the Sun. It's a hundred and forty-nine point six billion metres away. We write that as one point four nine six, times ten to the eleven. The point has moved eleven places."
+],
+[
+"j23",
+"Round the Sun, we lay a ball's skin, right through our plate. Each square metre of it catches what our plate does. The Sun shines equally to all sides."
+],
+[
+"j24",
+"Four pi, times that distance squared. That's how many square metres there are. Times one thousand, three hundred and sixty-one."
+],
+[
+"j25",
+"About three point eight three, times ten to the twenty-six joules, each second. That's the whole Sun. One plate was enough."
+],
+[
+"j26",
+"The listed value is nearly the same, three point eight two eight. But it may come from the same kind of measurement. So it's a check that all fits. It's not a second proof."
+],
+[
+"j27",
+"It breaks, when light is swallowed on the way. That's why the plate stood above the air. Under a cloud, it would make the Sun too weak."
+],
+[
+"j28",
+"So, on the flat map, inner edges cancelled. In space, inner walls did. What's left is always the outside."
+],
+[
+"j29",
+"But our rim for the walk was always flat. It lay in the map. What if the rim is a bent wire, out in space, with any sheet stretched across it?"
+]
+]

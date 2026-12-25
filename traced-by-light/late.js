@@ -1,0 +1,1 @@
+const parts=await Promise.all("fghij".split("").map(n=>import(`./late-${n}.js`).then(m=>m.default,err=>{console.warn(`late-${n}.js: ${err.message}`);return null})));var stdin_default=st=>{for(const part of parts)part?.(st)};export{stdin_default as default};

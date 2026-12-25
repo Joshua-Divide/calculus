@@ -1,0 +1,802 @@
+[
+[
+"a01",
+"One light, in the dark. It sits on the rim of a wheel. And the wheel rolls along the road, at an even pace."
+],
+[
+"a02",
+"Each time this mark touches the ground, it stands perfectly still, for an instant. How can it, while the wheel rolls on?"
+],
+[
+"a03",
+"The dot of the swinging ball went round, but nothing in the room did. This mark really moves in two directions at once. What does it draw?"
+],
+[
+"a04",
+"We start with something simpler, our throw. After t seconds, it's fifteen t metres across, and twenty t, minus five t squared, metres up. There's no air."
+],
+[
+"a05",
+"That the way across doesn't disturb the way up, we take as given here. A later film gives the reason."
+],
+[
+"a06",
+"On the left, the room. Metres across, and metres up. On the right, two graphs over seconds. One for across, one for up. And one clock for everything."
+],
+[
+"a07",
+"Throw. In the room, the ball draws an arch. And on the right, its height draws an arch too. Is that the same picture twice?"
+],
+[
+"a08",
+"Measure them. The arch in the room is sixty wide. The other one is four wide. Sixty metres, and four seconds."
+],
+[
+"a09",
+"Now throw it straight up, equally high. The graph of the height stays exactly as it was. But in the room, there's only an upright line."
+],
+[
+"a10",
+"So a graph over time isn't the path. Keep them apart, and bring back the wheel. Its radius is one metre, and it turns one radian each second."
+],
+[
+"a11",
+"It doesn't slip. As much road goes by as rim. One radian of a rim with radius one is one metre. So the hub moves t metres in t seconds."
+],
+[
+"a12",
+"Now sit on the hub, and watch the mark. It starts one metre below. After a quarter turn, it's one metre behind."
+],
+[
+"a13",
+"So, seen from the hub, it's sine t back, and cosine t down."
+],
+[
+"a14",
+"Add the hub's own place. The hub is t across, and one up. So the mark is at t minus sine t across, and one minus cosine t up."
+],
+[
+"a15",
+"Let the graph of the height run first. A soft wave, with no corner anywhere. What will the room show?"
+],
+[
+"a16",
+"Arches. With a sharp point, at every touch of the ground."
+],
+[
+"a17",
+"Three pictures of one motion. Across over time. Up over time. And the path itself. Only one of them is a place you could walk along."
+],
+[
+"a18",
+"A path can even cross itself, or hang straight down. One height for each x can't carry that. But at each moment, the mark is in one place only."
+],
+[
+"a19",
+"So across and up are two honest functions of the time, whatever the trace does. The number they share, here the time, is called the parameter."
+],
+[
+"a20",
+"But where is t, in the room? On neither axis. It sits along the path, like ticks. One for each second."
+],
+[
+"a21",
+"The plainest pair is cosine t across, and sine t up. That's our circle. Put two t in both. It's the same circle, in half the time."
+],
+[
+"a22",
+"Can we get rid of the clock? For the throw, t is x over fifteen. Put that in for the height. Y is four thirds of x, minus x squared over forty-five."
+],
+[
+"a23",
+"For the circle, the two squares add up to one. So x squared plus y squared is one."
+],
+[
+"a24",
+"The road is still there. But the ticks are gone. Which way round, how fast, how often. All of that is forgotten."
+],
+[
+"b01",
+"The height was a soft wave. The path has a sharp point. Where does that come from?"
+],
+[
+"b02",
+"A sharp point is about direction. So we ask for the slope of the path. How many metres up, for each metre across?"
+],
+[
+"b03",
+"From the two rules, we know two rates. Across, one minus cosine t. Up, sine t. We hang them on the mark as two bars."
+],
+[
+"b04",
+"After a quarter turn, both bars are one. One up, for one across. The purple line has slope one."
+],
+[
+"b05",
+"Now run the clock twice as fast. Both bars double. The purple line doesn't move."
+],
+[
+"b06",
+"Because in a short time, the climb is about the rate up, times that time. The way across is about the rate across, times the same time. In the fraction, the time cancels."
+],
+[
+"b07",
+"So the slope is the rate up, over the rate across. As the stretch shrinks, the \"about\" goes away. It's the chain rule, read backwards. Rate up is slope, times rate across."
+],
+[
+"b08",
+"One thing is needed. The rate across mustn't be zero. Look at the circle, on its far right. There it only goes up. Zero across, one up. The path stands upright, and has no slope."
+],
+[
+"b09",
+"And level places? There the rate up is zero, and the rate across isn't. For the wheel, that's the top. The path is level. And the mark is two fast, twice as fast as the hub."
+],
+[
+"b10",
+"Now the ground. One minus one across. Zero up. Both bars are gone. The mark stands still."
+],
+[
+"b11",
+"Does the wheel stop, then? No. The hub goes forward with one. Seen from the hub, the lowest point goes back with one. In the room, the two cancel. For one point, and one instant."
+],
+[
+"b12",
+"And the slope? Zero over zero. That tells us nothing. So we look beside it."
+],
+[
+"b13",
+"A tenth of a second before, the slope is about minus twenty. A tenth after, plus twenty. A hundredth before and after, about minus two hundred, and plus two hundred."
+],
+[
+"b14",
+"Does that go on? Split t into two halves. Sine t is two, sine of the half, cosine of the half. And one minus cosine t, is two times the sine of the half, squared."
+],
+[
+"b15",
+"Cancel what they share. The cosine of the half, over the sine of the half. Near the ground, the top goes to one, and the bottom to zero. So the slope outgrows every number."
+],
+[
+"b16",
+"Just before the touch, it's far below zero. Right after, far above. The mark comes straight down, and leaves straight up."
+],
+[
+"b17",
+"A sharp point like this is called a cusp."
+],
+[
+"b18",
+"And two soft graphs can make it. While the mark moves, its direction can only turn little by little. Only at a standstill can it leave another way."
+],
+[
+"b19",
+"Next, the bend. How does the slope change along the path? A quick guess. For the slope we divided the rates. So divide the rates of the rates."
+],
+[
+"b20",
+"Try it on the throw. Up, minus ten. Across, the rate is always fifteen, so its rate is zero. Minus ten over zero. But the arch plainly has a bend. The guess is wrong."
+],
+[
+"b21",
+"So ask properly. The slope is twenty minus ten t, over fifteen. It starts at four thirds. Each second, it loses two thirds."
+],
+[
+"b22",
+"But we don't want the change for each second. We want it for each metre across. And in one second, we get fifteen metres. So, two thirds over fifteen. Minus two forty-fifths, for each metre."
+],
+[
+"b23",
+"Check it without the clock. Four thirds of x, minus x squared over forty-five. Take the slope twice. Minus two forty-fifths."
+],
+[
+"b24",
+"So the bend is the slope's own rate, divided by the rate across once more. The first division made the slope. The second makes it count per metre."
+],
+[
+"b25",
+"And the wheel? The slope was sine t, over one minus cosine t. Its rate, by the quotient rule, is minus one over one minus cosine t. Divide by the rate across once more."
+],
+[
+"b26",
+"Minus one, over a square. That's below zero, all along the arch. So it bends down everywhere. At the top, by minus one quarter."
+],
+[
+"b27",
+"So far, the throw had no air. Now give it the same tidy air as the ball we threw straight up. We assume that it brakes each direction for itself."
+],
+[
+"b28",
+"Across, there's no pull. There's only the brake, and it pulls harder, the faster we go. The rate of the speed is minus one half of the speed. So it fades by equal factors. Fifteen, times e to the minus t over two."
+],
+[
+"b29",
+"Add up that speed over the time. Thirty, times one minus e to the minus t over two. So even in endless time, it wouldn't get past thirty metres."
+],
+[
+"b30",
+"The way up in this air, we've already solved. The ball tops out after about one point three nine seconds. Then it's fifteen metres out, and about twelve point two seven up."
+],
+[
+"b31",
+"From the top to the ground, it gets only about eight point nine metres further. The slope starts at four thirds, and ends at about minus three point nine. This isn't a mirror arch any more."
+],
+[
+"b32",
+"And look at its height over time. Short up, long down. In the room, it's the other way round. The long part comes first. Two pictures, two shapes."
+],
+[
+"c01",
+"In one full turn, the hub goes about six point two eight metres. The mark goes the same way, but up and down as well. How much longer is its way?"
+],
+[
+"c02",
+"Lay a chain of short straight links along the arch. One link for each short piece of time."
+],
+[
+"c03",
+"Go in on one link. Across, it's about the rate across, times that time. Up, the rate up, times that time. The link is the long side."
+],
+[
+"c04",
+"So by Pythagoras, its length is a root, times the time. Under the root, the two rates, each squared. That root has a plain meaning. It's the speed."
+],
+[
+"c05",
+"Speed, times time, all added up. That's the length. And why may we use straight links on a bent path?"
+],
+[
+"c06",
+"Within one link, the two rates hardly change. The error is at most the link's time, times that change. Cut finely enough, and the change is small in all links at once. All the times together are only one turn. So the errors die in the total."
+],
+[
+"c07",
+"For the wheel, we square the two rates and add. One, minus two cosine t, plus cosine squared, plus sine squared. The last two make one. So, two minus two cosine t."
+],
+[
+"c08",
+"The half angle folds that up. It's four, times the sine of the half, squared. Now the root goes away. The speed is two, sine of t over two. In one turn, that's never below zero."
+],
+[
+"c09",
+"Draw that speed over the seconds. Zero at the ground. Two at the top. Zero again. The area under it is the length."
+],
+[
+"c10",
+"Which function has this slope? Minus four, times the cosine of t over two. At the end, that's four. At the start, minus four. The difference is eight."
+],
+[
+"c11",
+"Exactly eight metres. The wheel is full of pi, and there's no pi in it."
+],
+[
+"c12",
+"The throw goes the same way. Fifteen across, always. Twenty minus ten t up. The speed never drops below fifteen. Out comes the length we found for this arch before. Seventy-four point seven two metres."
+],
+[
+"c13",
+"Now the area under a path. Take the arch of the wheel. A strip is as high as the mark. And how wide?"
+],
+[
+"c14",
+"As wide as the mark moves across, in its short time. That's the rate across, times d t. It's a change of ruler, from metres to seconds."
+],
+[
+"c15",
+"For the wheel, height and rate across are the same. One minus cosine t. So we add up its square. One, minus two cosine, plus cosine squared. Over a full turn, the ones give two pi, the cosine cancels itself, and the cosine squared gives pi."
+],
+[
+"c16",
+"Three pi. About nine point four two square metres. The wheel itself has the area pi. So under one arch, there's room for exactly three wheels."
+],
+[
+"c17",
+"And the throw? Its height, times fifteen, over four seconds. Eight hundred square metres. But the arch on the time graph holds only about fifty-three point three."
+],
+[
+"c18",
+"That's no mistake. Those are metres times seconds. Another picture, another thing. Each second across that graph is fifteen metres in the room."
+],
+[
+"c19",
+"One surprise is left. Send the mark round the circle, counterclockwise. On the upper half, it moves left. The rate across is minus. So these strips count against us."
+],
+[
+"c20",
+"On the lower half, it moves right. But there, the height is below zero. They count against us again. The total is minus pi. Run it the other way, and it's plus pi."
+],
+[
+"c21",
+"May the clock run at another pace? Yes. Twice as fast makes the links twice as long, and there are half as many seconds. The length stays."
+],
+[
+"c22",
+"Unless a part is run twice. Let the circle's clock run for four pi seconds. The mark goes round twice, and the total counts both rounds."
+],
+[
+"d01",
+"For something that turns round a middle, across and up are clumsy. The turning arm of a radar doesn't say, three right and four up. It says which way, and how far."
+],
+[
+"d02",
+"So take a fixed middle, and a fixed direction, to the right. An arm turns from there by the angle theta. Counterclockwise counts as plus. Along the arm, a light slides out by r."
+],
+[
+"d03",
+"Turn by about fifty-three point one three degrees. Slide out to five. And the grid shows our old triangle. Three across, four up."
+],
+[
+"d04",
+"On a wheel of radius one, the steps would be the cosine and the sine. Now everything is r times as big. Across is r cosine theta. Up is r sine theta."
+],
+[
+"d05",
+"Turn the arm once more, all the way round. The angle has another name now. The place is the same."
+],
+[
+"d06",
+"Or turn it only half a turn further, and push the light back through the hinge. r is minus five. Again, the same place."
+],
+[
+"d07",
+"So on the grid, a place has one address. Here, it has endlessly many. And the middle itself? There r is zero, and any angle will do."
+],
+[
+"d08",
+"Now the way back. A light stands three to the left, and four down. How far is it? Three and four are the short sides, so it's five."
+],
+[
+"d09",
+"And which way? The slope of the arm is minus four, over minus three. That's four thirds. The arctangent says, about fifty-three point one three degrees. Turn there, and slide out to five."
+],
+[
+"d10",
+"That's the wrong side. The fraction swallowed both minus signs. An arm has two ends, and its slope is the same for both."
+],
+[
+"d11",
+"So look at the signs first. Left, and down. Then it must be half a turn more. About two hundred and thirty-three point one three degrees. Now it fits."
+],
+[
+"d12",
+"And straight up? There the step across is zero, and the fraction fails. But we can see it. Ninety degrees. Or straight down, two hundred and seventy."
+],
+[
+"d13",
+"Which way, and how far. These two numbers are called polar coordinates."
+],
+[
+"e01",
+"On the grid, a rule turns each x into a height. What if a rule turned each direction into a distance? Something we've seen already draws like that."
+],
+[
+"e02",
+"Two equal wheels, each one metre across. One is fixed. The other rolls round it, without slipping. The mark starts where they touch. That point is the middle of our picture."
+],
+[
+"e03",
+"Let it roll. The light draws a heart, lying on its side."
+],
+[
+"e04",
+"Can we say it with the arm? For each direction, how far out is the mark?"
+],
+[
+"e05",
+"Stop at some moment, and look at the place where the wheels touch. From there, one arc runs back to the middle. Another runs along the rolling wheel, to the mark. No slipping. So the two arcs are equally long."
+],
+[
+"e06",
+"Now draw the line that touches both wheels there, and fold the picture along it. Wheel falls on wheel. Arc falls on arc. And the mark lands exactly on the middle."
+],
+[
+"e07",
+"Unfold it. So that line is a mirror, and the mark is the mirror image of the middle. What joins a thing to its image, stands square to the mirror. So our arm does."
+],
+[
+"e08",
+"The two hubs are mirror images as well. So the line through them is also square to the mirror. The arm and the hub line point the same way. Both at the angle theta."
+],
+[
+"e09",
+"Now walk from the middle to the mirror, in that direction. First as far as the fixed hub. The hub is one half away, level to the right. In our direction, that brings one half of cosine theta."
+],
+[
+"e10",
+"From the hub to the mirror, it's one radius. Another half. And behind the mirror, all of it once more."
+],
+[
+"e11",
+"Twice one half, and twice one half of cosine theta. So r is one, plus cosine theta. Past ninety degrees, the cosine is minus. Then the first piece leads backwards, and the rule still holds."
+],
+[
+"e12",
+"Draw this rule in the usual way first. The angle goes across, the distance goes up. It's a plain wave, between zero and two."
+],
+[
+"e13",
+"Now take the angle axis. Bend it round, and draw it together, into one single point. The heights turn into distances. And the wave closes up, into the heart."
+],
+[
+"e14",
+"Check a few. At zero degrees, two. At sixty, one and a half. At ninety, one. At a hundred and twenty, one half. At a hundred and eighty, zero."
+],
+[
+"e15",
+"Keep both side by side, and turn the arm once. The top of the wave isn't the top of the heart. It's the point farthest from the middle. Again, a graph and a trace."
+],
+[
+"e16",
+"A rule like this sends each angle to one distance. That's all it says. And one full turn more counts as another angle."
+],
+[
+"e17",
+"So bend other graphs. A level line, r is two. That's a circle. A rising line, r is theta. Each turn ends further out. That's a spiral."
+],
+[
+"e18",
+"And the cosine of two theta. In one turn, it has two hills, and two valleys. The hills become two petals, left and right. How many petals will there be?"
+],
+[
+"e19",
+"Four. In the valleys, r is below zero. So the light runs out of the back of the arm. At ninety degrees the arm points up, and the petal grows downwards."
+],
+[
+"e20",
+"Our heart has a name too. The cardioid. It means heart-shaped."
+],
+[
+"f01",
+"The top of the wave wasn't the top of the heart. So where is the heart highest?"
+],
+[
+"f02",
+"One idea is to use the slope of the wave. The rule is one plus cosine theta. So r prime is minus sine theta. Test it at ninety degrees."
+],
+[
+"f03",
+"There, r prime is minus one. Does the heart have slope minus one? Lay the purple line on. No. Its slope is plus one."
+],
+[
+"f04",
+"But the light is sinking. How can the slope be plus? Because it runs to the left. A slope is read from left to right. Send a second dot along the same trail, to the right. It climbs."
+],
+[
+"f05",
+"So what moves the light? Two things. The arm gets shorter. That pulls it inwards, with one. And the arm carries it round. That pushes it square to the arm."
+],
+[
+"f06",
+"How strongly? In a small turn, the light runs along an arc, r times the angle. So, with r. Here, that's one as well."
+],
+[
+"f07",
+"One to the left, and one down. Together, that runs along a line of slope one. The slope of the wave knew only the first motion, and nothing of the turning."
+],
+[
+"f08",
+"Now for every angle. It's a path again. Its clock is theta. Across is r cosine theta. Up is r sine theta. We work in radians, since we take slopes."
+],
+[
+"f09",
+"Each is a product. So each rate has two parts. Up, r prime sine theta, plus r cosine theta. Across, r prime cosine theta, minus r sine theta. The slope is the first, over the second."
+],
+[
+"f10",
+"The heart is level where the rate up is zero. Put in our r. Minus sine squared, plus cosine, plus cosine squared. And minus sine squared is cosine squared, minus one."
+],
+[
+"f11",
+"So, two cosine squared, plus cosine, minus one. That splits into two brackets. Two cosine minus one. And cosine plus one. One of them must be zero."
+],
+[
+"f12",
+"Cosine one half. That's sixty degrees. There, r is one and a half, and the height is about one point three metres. The level line touches. That's the top. Its mirror, at three hundred degrees, is the lowest place."
+],
+[
+"f13",
+"The other bracket gives a hundred and eighty degrees. There the rate across is zero too. Both are zero. It's the cusp, where the light stands still. Its height is zero, so it can't be the top."
+],
+[
+"f14",
+"And where r prime is zero? There, the light only goes round. At zero degrees, that's the farthest point. And the heart stands upright there, square to the arm."
+],
+[
+"g01",
+"How big is the heart? Try upright strips. Near the cusp, one strip falls apart into two pieces. This way of cutting doesn't suit it."
+],
+[
+"g02",
+"The arm offers a better cut. Stop it twice, a small angle apart, d theta. Between the two, there's a thin slice."
+],
+[
+"g03",
+"A tempting piece is r, times d theta. For the heart, that adds up to two pi, about six point two eight. Can we trust it?"
+],
+[
+"g04",
+"Test it on a disc of radius three. Three, times two pi. About eighteen point eight five. But the disc has nine pi, about twenty-eight point two seven. It's wrong. r d theta is only the outer edge of the slice."
+],
+[
+"g05",
+"So take the slice itself. It's a share of a full disc. The angle d theta, out of two pi, of pi r squared. That's one half r squared, d theta. On the disc, it gives nine pi."
+],
+[
+"g06",
+"Why the square? Go twice as far out. The slice gets twice as long, and twice as wide. So it holds four times as much."
+],
+[
+"g07",
+"In the heart, the edge of a slice isn't quite round. So trap it. One round slice with the shortest r, one with the longest. Cut finely enough, and the two nearly agree, in all slices at once. So both totals close in on one number."
+],
+[
+"g08",
+"Now the heart. One half, times one plus cosine theta, squared. The square opens to one, plus two cosine, plus cosine squared. Over a full turn, that's two pi, nothing, and pi."
+],
+[
+"g09",
+"One half of three pi. About four point seven one square metres. Each of the two wheels has a quarter of pi. So the heart holds exactly six of them."
+],
+[
+"g10",
+"Next, one petal of the cosine of two theta. Which angles belong to it? It begins and ends in the middle, where r is zero. From minus forty-five degrees, to forty-five."
+],
+[
+"g11",
+"One half, times the cosine squared. On average over this stretch, the cosine squared is one half. So, a quarter of a quarter turn. Pi over eight, about zero point three nine."
+],
+[
+"g12",
+"What if we turn on too far? Then parts are swept twice, and counted twice. A minus in r doesn't warn us. The square swallows it."
+],
+[
+"g13",
+"Now two curves. How much of the heart lies outside a circle of radius one? The two meet at minus ninety and ninety degrees."
+],
+[
+"g14",
+"Tempting. Take the difference of the distances first, that's cosine theta, and square that. Out comes about zero point seven nine. But that's a small slice at the middle, not the piece out there."
+],
+[
+"g15",
+"So, the big slice, less the small slice. First square, then subtract. One half, times one plus cosine, squared, minus one. From minus ninety to ninety, that gives two plus pi over four. About two point seven nine."
+],
+[
+"h01",
+"The outer edge of a slice was r, times d theta. Then all those edges together should be the way round the heart. Two pi, about six point two eight."
+],
+[
+"h02",
+"Lay a thread along the heart, and pull it straight. It's eight long. Something is missing."
+],
+[
+"h03",
+"Go in on one step, at sixty degrees. The small arc stands square to the arm. But the heart doesn't follow it. It also comes nearer to the middle."
+],
+[
+"h04",
+"So there are two short sides. Round, r d theta. Along the arm, r prime d theta. A square corner between them. And the thread is the long side. The root of r squared, plus r prime squared, times d theta."
+],
+[
+"h05",
+"At sixty degrees, r is one and a half. But the thread needs about one point seven three, for each radian."
+],
+[
+"h06",
+"Under the root stands one, plus two cosine, plus cosine squared, plus sine squared. Two plus two cosine. With the half angle, that's four, times the cosine of the half, squared."
+],
+[
+"h07",
+"Now the root. Careful. The root of a square is the size. So it's two, times the size of the cosine of theta over two. In the second half of the turn, that cosine is below zero."
+],
+[
+"h08",
+"Whoever forgets the size, takes the second half away from the first, and gets zero. A heart with no edge. With it, each half gives four. Together, eight."
+],
+[
+"h09",
+"Eight again, like the arch on the road. But those are two different wheels. That one had a radius of one. These two have a radius of one half."
+],
+[
+"h10",
+"So where did the tempting formula come from? From a circle round the middle. There the arm keeps its length. r prime is zero, and only the step round is left."
+],
+[
+"h11",
+"But for the area, we left that step out! Yes. There, it was a tiny piece of a tiny slice. Halve the angle, and it's only a quarter as big. Added up, it dies. Here, the step along the arm only halves, as the step round does. So it never becomes too small to matter."
+],
+[
+"i01",
+"A circle is all the places at one distance from a pin. What if there are two distances?"
+],
+[
+"i02",
+"Take a pin, one metre above a level zero line. And a line, one metre below it. The light has two threads. One to the pin. One straight down to the line. The rule is, both are equally long."
+],
+[
+"i03",
+"Halfway between them, that works. Now move it sideways. To keep the threads equal, it has to rise. More and more. It draws an arch, upside down."
+],
+[
+"i04",
+"In letters. The thread down is y plus one. The thread to the pin is the long side of a right triangle. X across, y minus one up. So this root equals y plus one."
+],
+[
+"i05",
+"Square both sides. Y squared stands on both, and so does one. They go. Minus two y is left here, and plus two y there. So x squared is four y."
+],
+[
+"i06",
+"A curve with this rule is called a parabola. A pin, a line, and two equal distances."
+],
+[
+"i07",
+"And our throw? Its path was x squared over forty-five, taken away. Is there a pin in it, and a line?"
+],
+[
+"i08",
+"Put the pin p away from the tip, instead of one. The same steps give x squared, is four p, times y. Measured down from its top, our ball drops by x squared over forty-five. So four p is forty-five. And p is eleven point two five."
+],
+[
+"i09",
+"The top is twenty metres up. So the pin hangs eleven and a quarter below it. Eight point seven five above the ground. And the line lies as far above the top. At thirty-one and a quarter."
+],
+[
+"i10",
+"Check it where the ball starts. Up to the line, thirty-one and a quarter. To the pin, thirty across and eight point seven five up. That's thirty-one and a quarter too."
+],
+[
+"i11",
+"And that height isn't new. Throw the ball straight up, as fast as it left, with twenty-five metres a second. It rises exactly to this line."
+],
+[
+"i12",
+"So our throw bends round a pin that nobody sees. Now two pins, and no line. They stand at minus three, and three. A string of length ten is tied to both. The light pulls it tight."
+],
+[
+"i13",
+"Run it round. One thread gets longer, the other shorter. Together they're always ten. The light draws an ellipse."
+],
+[
+"i14",
+"In letters, that's two roots, together ten. Put one on each side, and square. Most of it goes. The root that's left is five, minus three fifths of x."
+],
+[
+"i15",
+"Square once more, and sort. X squared over twenty-five, plus y squared over sixteen, is one."
+],
+[
+"i16",
+"Push the two pins together. The ellipse turns into a circle, of radius five. Lay the two over each other. Every height of the circle, times four fifths, is the height of the ellipse."
+],
+[
+"i17",
+"Is any oval an ellipse, then? No. An egg is an oval too. An ellipse is the one that this string draws."
+],
+[
+"i18",
+"Next, keep not the sum of the threads, but their difference. Pins at minus five, and five. The longer one, less the shorter one, is always six. The light draws two branches."
+],
+[
+"i19",
+"That's a hyperbola. The same two squarings give x squared over nine, minus y squared over sixteen, is one."
+],
+[
+"i20",
+"Far out, it runs beside two straight lines. Four thirds of x, up and down. At thirty metres across, the line is at forty. The curve, at about thirty-nine point eight."
+],
+[
+"i21",
+"Does the gap close? Solve for the height. Four thirds, times the root of x squared minus nine. Moving that root out of the way, as we did with limits, the gap is twelve, over x plus the root. The bottom grows without end. So the gap goes to zero."
+],
+[
+"i22",
+"One worry. We squared twice. And squaring can bring in strangers, places that fit the end, but not the beginning. So go back to the threads."
+],
+[
+"i23",
+"On the oval, they come out as five plus three fifths of x, and five minus three fifths of x. X stays between minus five and five. So neither is ever below zero. And together they're ten. No stranger."
+],
+[
+"i24",
+"All three have squares, and nothing higher. That's no accident. Every distance to a pin is the long side of a right triangle. So a rule about distances turns into a rule about squares."
+],
+[
+"j01",
+"One had a pin and a line. The other two had two pins. Are they one family, or not?"
+],
+[
+"j02",
+"Give them all one pin, and put it in the middle, where the arm is hinged. And here's one rule. r is three, over one plus e, times cosine theta."
+],
+[
+"j03",
+"e is only a letter here, for a number on a dial. It's not two point seven one eight. It's zero, or more."
+],
+[
+"j04",
+"At zero, the bottom is one. So r is three, in every direction. A circle."
+],
+[
+"j05",
+"Turn it up. From the right, an upright line slides in. It stands at three over e. When e is one half, it's at six. And the circle has become an oval."
+],
+[
+"j06",
+"To the right, the light is two away from the pin. To the left, six. Now give it two threads. One to the pin, and one level, to the line. Two, and four. Then six, and twelve."
+],
+[
+"j07",
+"Always half. All the way round, the thread to the pin is half as long as the other."
+],
+[
+"j08",
+"Why? Multiply the rule by its bottom. r, plus e times r cosine theta, is three. But r cosine theta is x. So r is three minus e x. Take e out. e, times three over e, minus x. And that bracket is the way to the line."
+],
+[
+"j09",
+"So the dial says, how long the thread to the pin is, as a share of the thread to the line. That number is called the eccentricity."
+],
+[
+"j10",
+"But is this oval the one the string draws? With one half, r is three minus x over two. Square it, and complete the square. X plus two, squared, over sixteen, plus y squared, over twelve, is one."
+],
+[
+"j11",
+"It is. Its middle lies two to the left. One pin is at zero, the other at minus four. And the string is eight long. The others can be checked the same way."
+],
+[
+"j12",
+"Turn the dial on. The line comes nearer. At zero point nine, the far end is thirty away. At zero point nine nine, three hundred. The bottom, straight back, is one minus e. And that is nearly zero."
+],
+[
+"j13",
+"At one, both threads are equally long. That's the parabola. Straight back, the bottom is zero. In that direction, there's no r. The far end is gone, and the curve stays open."
+],
+[
+"j14",
+"And past one? Take two. Now the bottom is zero earlier, at a hundred and twenty degrees. The light runs away over the edge of the picture. At a hundred and twenty, the arm is empty."
+],
+[
+"j15",
+"Turn on. The bottom falls below zero, so r does too. The light comes in from the opposite edge, at the back of the arm. And it draws a second branch, on the other side of the line. A hyperbola."
+],
+[
+"j16",
+"Do the threads still keep the rule? On the new branch, r and the way to the line both turn minus. So their lengths still do. The one to the pin is twice as long."
+],
+[
+"j17",
+"So one pin, one line, one number. Below one, the bottom never reaches zero, and the curve must close. At one, it reaches zero in one direction. Above one, in two. That's the whole difference."
+],
+[
+"j18",
+"They're also called conic sections. A flat cut through a cone gives the same three. Why, we don't show here, and we won't need it."
+],
+[
+"j19",
+"Paths like these are all around. The track on a CD is a spiral. It starts twenty-five millimetres out, and ends at fifty-eight. From one turn to the next, it's less than two thousandths of a millimetre. Pulled straight, that's more than five kilometres."
+],
+[
+"j20",
+"And a train wheel has a rim that reaches below the rail. Its lowest point is further from the hub than the rail is. So seen from the hub, it goes back faster than the hub goes forward. For a moment in every turn, it moves backwards, while the train rushes on."
+],
+[
+"j21",
+"Two warnings. Where both rates are zero, the slope formula is silent, and we have to look beside that place. And where a stretch is run twice, the length counts it twice."
+],
+[
+"j22",
+"The area counts it twice too, if both runs go the same way. There and back, it cancels."
+],
+[
+"j23",
+"One last look at our throw. The ball is at the top. Its rate up is zero. And yet, it does fifteen metres a second."
+],
+[
+"j24",
+"A moment earlier, it had both. So much across, and so much up. We always carry two numbers, for one thing. How fast it goes, and which way."
+],
+[
+"j25",
+"Can that be one thing? Something we can add, and multiply?"
+]
+]

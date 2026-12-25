@@ -1,0 +1,610 @@
+[
+[
+"a01",
+"Here's the ball again, thrown up and forwards. This time it pulls a thread behind it, from the thrower's place to the ball."
+],
+[
+"a02",
+"How fast does that thread get longer? We stop the ball after one second. It's fifteen metres across, and fifteen up. So the thread is about twenty-one point two metres long."
+],
+[
+"a03",
+"We know how the ball moves in this instant. Fifteen metres a second across. And ten metres a second up, the slope of its height rule after one second."
+],
+[
+"a04",
+"So does the thread grow by fifteen and ten together, twenty-five metres a second?"
+],
+[
+"a05",
+"Let's measure. Over the next hundredth of a second, it grows at a rate of seventeen point six five. Over the next thousandth, seventeen point six seven. That speaks against twenty-five. But it doesn't tell us why."
+],
+[
+"a06",
+"Look at the thread's rule. Time goes in, deep inside. It's made into two distances. Each is squared, the squares are added, and around everything stands a root. Rules inside rules."
+],
+[
+"a07",
+"When time takes one small step, how much of it comes out at the end? We need to know what happens to a change on its way through."
+],
+[
+"a08",
+"So we take the easiest case we can find. Two boxes, side by side. The first makes x into three x, plus one. We call that u. The second makes u into two u, minus four. That's y."
+],
+[
+"a09",
+"One box feeding the next, that's a chain. Each box is a link. Now we open it out. One line of numbers for x, one for u, one for y."
+],
+[
+"a10",
+"Take a step of one, on the top line. The first link makes three of it. Those three are now the step on the middle line. And the second link doubles whatever step it gets. So what arrives? Three and two, five? Or six?"
+],
+[
+"a11",
+"Six. The second link didn't get our step of one. It got the three, and doubled those."
+],
+[
+"a12",
+"And the plus one, and the minus four? Slide them about. All the places move. The steps keep their length. Only the stretch is passed on."
+],
+[
+"a13",
+"A car does the same. It needs zero point zero six litres for each kilometre. A litre costs two euros. So one kilometre costs zero point one two euros. The litres are handed on, and don't show at the end."
+],
+[
+"a14",
+"It looks as if the middle cancels. Six over three, times three over one. For real steps like these, it does. But a slope isn't a fraction of two lengths. It's a limit. So for slopes, we still owe a reason."
+],
+[
+"b01",
+"In that chain, each link had the same stretch everywhere. Most rules don't. Take x squared, plus one. A small step at one comes out about twice as long. The same step at five, about ten times."
+],
+[
+"b02",
+"Let a second link follow. It takes u, and cubes it. We stand where x is one. Then u is two, and y is eight."
+],
+[
+"b03",
+"What's the slope of the whole, there? All we assume is that each link has a slope at the place where it's used. And our step h is never zero."
+],
+[
+"b04",
+"Go in close at x equals one. The fan evens out. The slope of x squared, plus one, is two x. So here every small step comes out about twice as long."
+],
+[
+"b05",
+"Now go in on the middle line, at two. The slope of u cubed is three u squared. Three times four. So there, a step comes out about twelve times as long."
+],
+[
+"b06",
+"Two even stretches, one after the other. That's the chain we know. Two, times twelve, is twenty-four."
+],
+[
+"b07",
+"Two others disagree. One says, forget the inside, the answer is twelve. The other says, read both slopes where x is one. Three times one squared, times two. Six."
+],
+[
+"b08",
+"We measure. With a step of a hundredth, the rate is twenty-four point four. With a thousandth, twenty-four point zero four. Both rivals look lost. But a table proves nothing."
+],
+[
+"b09",
+"So what's wrong with them? The first forgets that the step was already doubled when it reached the second link. The other asks that link about the wrong place. The second link is fed a two. It never sees x at all."
+],
+[
+"b10",
+"Now the honest part. Up close, the fan only looks even. On the last line, a faint mark shows where twelve times delta u would land. The true end lies a little further on. The gap between them is the miss."
+],
+[
+"b11",
+"Does the miss matter? We let h shrink, and enlarge each time, until delta u looks as long as before. For each one of delta u, the miss is about one point three. Then zero point one two. Then zero point zero one two. It melts away."
+],
+[
+"b12",
+"That's what the tangent promised. The miss dies, even compared with the step. We call the miss for each one of delta u the error. So, exactly, the change in y is twelve plus the error, times delta u."
+],
+[
+"b13",
+"But that needs a delta u that goes to zero. Does it? The inner link has a slope, so it has no break. When h dies, delta u dies with it. And so does the error."
+],
+[
+"b14",
+"Now we divide by h. By h, and not by delta u. Twelve plus the error heads for twelve. Delta u over h heads for the inner slope, two. The product heads for the product. Twenty-four."
+],
+[
+"b15",
+"The same in letters. The inside is g, the outside is f. The slope of f of g of x, is f prime of g of x, times g prime of x."
+],
+[
+"b16",
+"It's called the chain rule. The outer slope, read where the outer link stands. Times the inner slope, read at x."
+],
+[
+"b17",
+"It's also written like this. d y by d x, is d y by d u, times d u by d x. That looks like cancelling. The writing was made that way, so a true rule is easy to remember. The reason is what we saw up close."
+],
+[
+"b18",
+"Here's a chain that shows the difference. The middle link always says five, whatever goes in. So all the threads from the top line run into one point. From there, one thread goes on."
+],
+[
+"b19",
+"Push h. Nothing below moves. The slope of the whole is zero. But delta u is zero as well. Whoever cancels has divided by it, and is left with zero over zero."
+],
+[
+"b20",
+"Our line never divided by delta u. Without a step there's no miss, so there we let the error be zero. Then both sides are zero, and the line still holds. It holds for any chain whose links have slopes."
+],
+[
+"c01",
+"The thread's rule has more than two boxes. So let's practise on something deep. Three x plus one, squared, plus five, all to the fourth power. What's its slope, where x is zero?"
+],
+[
+"c02",
+"We start inside, because x is there. The slope of three x plus one is three. And then? The next link is a square. Its slope depends on where it stands, and nobody has told it. We're stuck."
+],
+[
+"c03",
+"So first, send the number itself through. We lay the boxes in a row, and put a small tray at each entrance. The tray keeps what goes in."
+],
+[
+"c04",
+"Zero goes in. Out comes one, and that's what the square is fed. One squared is one. Plus five makes six. And six goes into the fourth power."
+],
+[
+"c05",
+"Now every link knows its place, and we can open the boxes from the outside. Fourth power, slope four times the cube. In its tray lies a six. So four, times six cubed. Eight hundred and sixty-four."
+],
+[
+"c06",
+"Plus five passes every step on as it is. Factor one. The square, with a one in its tray, gives two. And the line gives three. All together, five thousand, one hundred and eighty-four."
+],
+[
+"c07",
+"And where do we stop? At x. A step of x is the step itself. Its slope is one."
+],
+[
+"c08",
+"Why from the outside? The last step of working it out is the outermost box. So its rule is the first one we need."
+],
+[
+"c09",
+"That also tells us which rule to use, when they're mixed. Here's x, times x squared plus one, cubed. What's the last thing we'd do? Multiply. So the product rule comes first."
+],
+[
+"c10",
+"The slope of x is one, times the second half. Plus x, times the slope of the second half. Only in there do we need the chain. Three times the bracket squared, times two x."
+],
+[
+"c11",
+"Where x is one, that's eight, plus twenty-four. Thirty-two."
+],
+[
+"c12",
+"Sometimes there are two ways in. One, over x squared plus one. We can read it as a fraction, and use the rule for quotients. Or as a chain, with one over u on the outside."
+],
+[
+"c13",
+"The quotient gives zero, minus two x, over the bracket squared. The chain gives minus one over the bracket squared, times two x. Two roads, one answer."
+],
+[
+"c14",
+"A box needs only two things. Its own slope, and the number in its own tray. So a chain can be as long as we like."
+],
+[
+"d01",
+"The thread's outermost box is a root. So far we have the slope of the root at one single place. At four, it's a quarter. Now we need it everywhere."
+],
+[
+"d02",
+"But the root is the square, run backwards. And the slope of x squared we know. It's two x. Isn't that enough?"
+],
+[
+"d03",
+"The quick idea is one over that slope, at the same number. At nine, that's one over eighteen. We measure. From nine, one tenth further on, the root climbs at about zero point one six six. Three times as much."
+],
+[
+"d04",
+"So let's look. Here's the curve x squared, from zero on. There, no height comes twice. On it are two dots. One at three, with the height nine. One at three point one, height nine point six one."
+],
+[
+"d05",
+"Between them, it's zero point one across, and zero point six one up. So the line has the slope six point one."
+],
+[
+"d06",
+"To run it backwards, we fold the sheet over the slanted line. Across and up change places. Now it's zero point six one across, and zero point one up. The slope has turned over. One over six point one."
+],
+[
+"d07",
+"That works for any two dots. The fold makes every rise over run into run over rise."
+],
+[
+"d08",
+"Now one dot has to close in on the other. On the folded sheet, the input goes to nine. Does the height go to three? Or could the root jump there?"
+],
+[
+"d09",
+"Squares only grow, from zero on. So a number between two point nine squared and three point one squared has its root between two point nine and three point one. Two walls. Bring the walls closer, and the root is trapped at three."
+],
+[
+"d10",
+"So the dots do meet, on both sheets. On the old one, the slope heads for two times three, six. That isn't zero. So one over it heads for one sixth. The root has a slope at nine, and it's one sixth."
+],
+[
+"d11",
+"Not at three. The point has moved. On the old sheet, three went in and nine came out. On the folded one, nine goes in. The quick idea read the right slope at the wrong place."
+],
+[
+"d12",
+"So the slope of the way back is one, over the slope of the way there, at the matching point, as long as that isn't zero. The two walls work for every unbroken curve that only climbs, or only falls."
+],
+[
+"d13",
+"Try others. At one and one, two turns into a half. At two and four, four turns into a quarter. That's the slope we had, at four."
+],
+[
+"d14",
+"And at zero? On the old sheet, the lines from zero have slopes like one tenth, then one hundredth. Folded, they're ten, and a hundred. They pass every bound. The level tangent turns into an upright one. There's no slope."
+],
+[
+"d15",
+"The chain rule agrees. For x above zero, square it, take the root, and you're back at x. Both sides are the same for every such x, so they have the same slope."
+],
+[
+"d16",
+"On the left, that's the slope of the root, at x squared, times two x. On the right, it's one. So where the number is x squared, the root has the slope one over two x. One, over twice the root of the number."
+],
+[
+"d17",
+"Call that number x, and we have it for every place above zero. One, over two times the root of x."
+],
+[
+"d18",
+"Then why did we need the picture? The chain rule only works if the root has a slope at all. That's what the two closing dots showed."
+],
+[
+"e01",
+"Write that slope with exponents. The root of x is x to the one half. Its slope is one half, times x to the minus one half. The exponent has come to the front, and one less stands above. As with whole powers. Is that luck?"
+],
+[
+"e02",
+"Above, the curve of the root. Below, an empty graph for its slopes. At one, a half. At four, a quarter. At nine, a sixth. And towards zero, they pass every bound."
+],
+[
+"e03",
+"Test another. The cube root is x cubed, run backwards. At eight, it gives two. There, x cubed has the slope three times four, twelve. So the cube root has one twelfth."
+],
+[
+"e04",
+"And the pattern? One third, times eight to the minus two thirds. Eight to the two thirds is four. So a third of a quarter. One twelfth again."
+],
+[
+"e05",
+"One more. x to the two thirds. That's the cube root, and then a square. At eight, the square stands on two, so it gives four. Times one twelfth, from the root. One third. And the pattern gives two thirds, times one half. One third."
+],
+[
+"e06",
+"Three hits are no reason. So take any fraction, p over q, in lowest terms. Both are whole numbers, and q is above zero. x is above zero too."
+],
+[
+"e07",
+"First box, the root. Call it y. Then x is y to the q. We know the slope of that, so we turn it over. One, over q, times y to the q minus one."
+],
+[
+"e08",
+"Second box, the power p. It's fed y. So it gives p, times y to the p minus one. The chain rule multiplies the two."
+],
+[
+"e09",
+"In front, p over q. Above, p minus one, take away q minus one. The ones go, and p minus q is left."
+],
+[
+"e10",
+"And y is x to the one over q. So that's x to the p over q, minus one. Exponent to the front, one less above. It isn't luck."
+],
+[
+"e11",
+"If q is odd, it works below zero too. An odd power keeps the sign, so it can be run backwards there. Minus two to the fifth is minus thirty-two. And the fifth root of minus thirty-two is minus two."
+],
+[
+"e12",
+"And at zero itself? We ask the lines from zero. Up by h to the p over q, across by h. So their slope is h, to the p over q, minus one."
+],
+[
+"e13",
+"If the fraction is bigger than one, that goes to zero, and so does the slope. For x to the three halves, only from the right. On the left there's no curve."
+],
+[
+"e14",
+"Between zero and one, it passes every bound. The curve stands upright, like the root. Or it runs down to a sharp point, like x to the two thirds. And with a negative exponent, there's no height at zero at all."
+],
+[
+"e15",
+"Now we have a tool for every box in the thread's rule. Unfold it."
+],
+[
+"e16",
+"On each leg stands a square. After one second, each holds two hundred and twenty-five square metres. Together, they're the square on the thread. Four hundred and fifty."
+],
+[
+"e17",
+"How fast does the first one grow? Its side is fifteen t. So, two times the side, times the rate of the side. Two, times fifteen, times fifteen. Four hundred and fifty square metres a second."
+],
+[
+"e18",
+"The other side is the height. It's fifteen as well, but it only grows at ten. Two, times fifteen, times ten. Three hundred. Together, seven hundred and fifty."
+],
+[
+"e19",
+"The square on the thread has to take that in. It can only grow along two sides, and each is as long as the thread. The small corner dies, compared with the step."
+],
+[
+"e20",
+"So we spread seven hundred and fifty over two threads' length, about forty-two point four metres. That's seventeen point six eight. The thread grows by about seventeen point six eight metres in each second."
+],
+[
+"e21",
+"That's the chain rule. The slope of the root, at four hundred and fifty, times the inner slope. And our measurements, seventeen point six five, and seventeen point six seven, were on their way there."
+],
+[
+"e22",
+"Why not twenty-five? The thread runs slantwise. Fifteen across and ten up both pull it longer, but each only with its part along the thread. Here, that's about seven tenths of each."
+],
+[
+"f01",
+"So far, every curve had a rule for y. Here's one that hasn't. The circle, x squared, plus y squared, is twenty-five. Over the place three, there are two heights. Four, and minus four."
+],
+[
+"f02",
+"We pick the upper point, three, four. What's the slope there? Close by, the circle is one unbroken curve. So near this point, y does depend on x."
+],
+[
+"f03",
+"Quick try. Take the slope of both sides, x squared and y squared alike. Two x, plus two y, is zero. At our point, that says fourteen is zero. Something is missing."
+],
+[
+"f04",
+"Let's see what. Two squares, x squared and y squared. Nine, and sixteen. Under them a bar, for their sum. It has to stay twenty-five."
+],
+[
+"f05",
+"The dot moves a small h to the right. The first square gains two strips, each three long. That's six h."
+],
+[
+"f06",
+"So the second square must give up as much. Its strips are four long, two of them. That's eight for each one that y falls. So y falls by about six eighths of h. Three down, for four across."
+],
+[
+"f07",
+"Only about, because of the tiny corners. Compared with h, they die."
+],
+[
+"f08",
+"So that's what was missing. y doesn't step by h. It takes a step of its own. y squared is a box in a box, and deep inside sits x. So its slope is two y, times the slope of y."
+],
+[
+"f09",
+"Two x, plus two y, d y by d x, is zero. Solve for the slope. d y by d x, is minus x over y. At our point, minus three quarters."
+],
+[
+"f10",
+"And x squared? It's a chain too. But a step of x, for each step of x, is one. We don't write that factor."
+],
+[
+"f11",
+"Why may we take the slope of both sides? Because the sum is twenty-five for every x near three, not only at three. Something that never changes has slope zero."
+],
+[
+"f12",
+"With x squared equals nine, it would be nonsense. That's true at two places, and not in between. Two x equals zero says nothing about them."
+],
+[
+"f13",
+"Two checks. The radius goes three across, and four up. Slope four thirds. Times minus three quarters is minus one. So the tangent stands square on the radius."
+],
+[
+"f14",
+"And the long way. The upper half is the root of twenty-five, minus x squared. The chain rule gives minus x, over that root. And that root is y. The same."
+],
+[
+"f15",
+"Now send the dot round. On the lower half, at three, minus four, the slope is plus three quarters. From the same line. At five, zero, we'd divide by zero. There the tangent stands upright, and there's no slope."
+],
+[
+"f16",
+"The curve's equation never says outright what y is. It only says it between the lines. In mathematics, that's called implicit. And this way of taking slopes, implicit differentiation."
+],
+[
+"g01",
+"With the circle, we could have used a root. Here we can't see how to get y alone. x cubed, plus y cubed, is six x y."
+],
+[
+"g02",
+"It makes a loop, and two arms that run off. Our dot sits at the far end of the loop, at three, three. Does that fit? Twenty-seven, plus twenty-seven, is fifty-four. And six, times three, times three. Fifty-four."
+],
+[
+"g03",
+"A quick start. Put the threes in, then take the slope of both sides. Fifty-four is fifty-four. Zero is zero. True, and useless. With the numbers in, nothing can move."
+],
+[
+"g04",
+"So first, let it move. We assume that close to the dot, the curve is one function with a slope. The left side is easy now. Three x squared, plus three y squared, d y by d x."
+],
+[
+"g05",
+"On the right stands a product. Six, times x y. Slope of x times y, plus x times the slope of y. So, six y, plus six x, d y by d x."
+],
+[
+"g06",
+"Now look. However tangled the curve is, d y by d x is only a plain factor. The chain rule hands it out once, for each y. So we can gather it on one side."
+],
+[
+"g07",
+"Take it out, divide by its bracket, where that isn't zero, and cancel the threes. d y by d x, is two y minus x squared, over y squared minus two x."
+],
+[
+"g08",
+"Now the numbers may go in. At three, three, minus three over three. Slope minus one. At four thirds, eight thirds, the slope is zero point eight. The tangent rides along the loop, and the formula calls out its slope."
+],
+[
+"g09",
+"Where only the top is zero, the tangent lies level. That's near two point five two, three point one seven. Where only the bottom is zero, it stands upright. Near three point one seven, two point five two."
+],
+[
+"g10",
+"The same two numbers, swapped. The equation doesn't mind if x and y change places. So the curve is its own mirror picture."
+],
+[
+"g11",
+"Then the dot comes to zero, zero. And the formula says zero over zero. It can't decide. So we have to look at the curve itself."
+],
+[
+"g12",
+"We come in along a straight line, y equals m x. Put that in for y. In every term there are at least two factors x. Away from zero, we divide by them. What's left gives x. Six m, over one plus m cubed."
+],
+[
+"g13",
+"Now let m go to zero. Then x goes to zero, so the dot runs into the crossing. And the line to it has the slope m. It sinks level. So one piece of the curve goes through level."
+],
+[
+"g14",
+"Swap x and y, and a second piece comes through upright. Two directions in one point. So there's no such thing as the slope here."
+],
+[
+"g15",
+"Does zero over zero always mean a crossing? No. It only means that the formula can't decide. Then one has to look at the curve."
+],
+[
+"h01",
+"On those curves, x was in charge, and y followed. Often, neither is. Here's a ladder, five metres long, against an upright wall. Its foot is pulled away, at one metre a second."
+],
+[
+"h02",
+"How fast does the top come down, when the foot is three metres out? The ladder is stiff. So the first guess is, at the pace of the foot."
+],
+[
+"h03",
+"Let it run. The bar of the foot stands still. The bar of the top grows, and grows, and then shoots up."
+],
+[
+"h04",
+"What stays true the whole time? The ladder keeps its length, and the top stays on the wall. So with wall and floor, it makes a right triangle. x squared, plus y squared, is twenty-five."
+],
+[
+"h05",
+"That's our circle. Complete the rectangle, and draw its other diagonal, from the corner of the room. It's just as long, five metres. So its end runs along the circle, while the ladder slides."
+],
+[
+"h06",
+"And the two squares are back. Each step of the foot adds area to x squared. y squared has to give up the same. The shorter its side gets, the more height it must lose to do that. That's why the top speeds up."
+],
+[
+"h07",
+"Now the numbers. But don't put three and four in yet. That would only say that twenty-five is twenty-five, and the film would stand still."
+],
+[
+"h08",
+"x changes with time, and so does y. So both are boxes now, and inside each sits t. We take the slope by time."
+],
+[
+"h09",
+"Two x, times d x by d t. Plus two y, times d y by d t. Is zero. So the rate of the top is minus x over y, times the rate of the foot."
+],
+[
+"h10",
+"Only now, we stop the film. Foot at three, top at four. Minus zero point seven five metres a second. The minus says, downward."
+],
+[
+"h11",
+"Foot at four, top at three. Minus one point three three. Now it's already faster than the foot. With the foot at four point nine, about minus four point nine two."
+],
+[
+"h12",
+"And at the end, y goes to zero. Then x over y passes every bound. Would the top be endlessly fast at the floor?"
+],
+[
+"h13",
+"No real ladder is. Before that, its top comes off the wall. Then our triangle is gone, and the equation with it. The model ends there."
+],
+[
+"h14",
+"Rates that are tied together like this are called related rates. The order is always the same. First an equation that's true at every moment. Then the slope by time. And only then, the numbers."
+],
+[
+"i01",
+"The ladder had two changing things, and one equation. Here are three. A trough, three metres long. Its end is a triangle, point down, two metres wide at the top, and two deep."
+],
+[
+"i02",
+"Grain runs in, two cubic metres every minute. We take it that it always lies level. How fast does the level climb, when it's one metre deep?"
+],
+[
+"i03",
+"The stream is steady. So does the level climb steadily, too? Pour in one portion. And then another, just as big. The second lies on a wider floor, so it comes out thinner."
+],
+[
+"i04",
+"We call the depth y, and the width of the grain w. The end is a triangle. Half of w times y. Times the length, three. That's the volume."
+],
+[
+"i05",
+"We know the rate of the volume. We want the rate of y. But w changes as well, and nobody told us how fast."
+],
+[
+"i06",
+"The shape helps. The grain's triangle has the same angles as the whole end. So its width is to its depth, as two is to two. w is always equal to y. One letter goes."
+],
+[
+"i07",
+"So the volume is three halves, y squared. Take the slope by time. The rate of the volume is three y, times the rate of y."
+],
+[
+"i08",
+"Can we see that three y? It's three long, and y wide. It's the surface of the grain. So the stream is the surface, times the climb. A thin new layer, laid on top."
+],
+[
+"i09",
+"The stream is two. At depth one, the surface is three. So the level climbs by two thirds of a metre a minute. About zero point six seven."
+],
+[
+"i10",
+"At half a metre, it was about one point three three. At the rim, it's down to zero point three three. The same stream, on a wider and wider surface, makes a thinner and thinner layer."
+],
+[
+"i11",
+"May we put in the depth of one at the start? Then the volume is a fixed number, and its rate is zero. What's true for one moment only, goes in last."
+],
+[
+"i12",
+"And the units watch over us. Square metres, times metres a minute, gives cubic metres a minute. That's a stream. If we'd lost the width on the way, the units wouldn't fit."
+],
+[
+"i13",
+"This isn't only for ladders and grain. A learning machine is a very long chain of small boxes. A number goes in at the front, and at the end comes its error, how far off the answer is."
+],
+[
+"i14",
+"Which dial should turn, and how far? It runs once forwards, and fills the trays. Then it goes back from the end, and collects the slopes, one factor for each box. What we did with four boxes, it does with a great many."
+],
+[
+"i15",
+"One limit. The chain rule needs a slope in every link. Take the size of u, never mind its sign, with u equal to x squared. At zero, the outer link has a corner. So the rule is silent."
+],
+[
+"i16",
+"But the whole chain is only x squared, because a square is never below zero. And that has a slope at zero. It's zero. So when the rule is silent, that doesn't mean there's no slope."
+],
+[
+"i17",
+"Now we can open any box that's built from powers. But remember the mark on the wheel. It climbs fast, then slowly, and at the top it stands still for an instant. Its height is no power of anything."
+],
+[
+"i18",
+"So we ask a calculator. How steep is the sine, at zero? It says about zero point zero one seven four five."
+],
+[
+"i19",
+"We flip one switch, and ask again. Now it says one. The same wave, the same place. Who's right?"
+]
+]

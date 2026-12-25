@@ -1,0 +1,778 @@
+[
+[
+"a01",
+"The plane is full of arrows, one at every place. They told a point where to go next. Now let them pull."
+],
+[
+"a02",
+"A ball climbs this wall, to a mark twenty metres up. It goes slowly, so the lifter only balances its weight. Four newtons, over twenty metres. Eighty joules."
+],
+[
+"a03",
+"A second path winds. It's a smooth rail, so it steers the ball sideways, and does no work. The lifter's counter climbs, falls back at each dip, and climbs again. It stops at eighty, too."
+],
+[
+"a04",
+"Go in close. Here are two short paths, from one metre right of the foot, to one metre above it. One is straight, one is round. The lifter pays four joules on each."
+],
+[
+"a05",
+"Now gravity goes, and a swirling wind comes on. The counters show what the wind works on the ball. On the straight path, one joule. On the round one, about one point five seven."
+],
+[
+"a06",
+"So the wind cares which way we go. Gravity doesn't. What does gravity have, that the wind lacks?"
+],
+[
+"a07",
+"First, we need to hold on to this wind. Put a pin one metre to the right. There, the wind pushes straight up, with one newton. As two numbers, zero, one."
+],
+[
+"a08",
+"Put a pin one metre up. There, it pushes left. Minus one, zero. And two metres to the right, it pushes up again, but twice as hard."
+],
+[
+"a09",
+"One rule answers for every place. At x, y, the arrow is, minus y, x. The two numbers of the place change seats, and the first one gets a minus."
+],
+[
+"a10",
+"More pins, more arrows, until they cover the map. We draw them shorter than they are, so that they don't hide each other."
+],
+[
+"a11",
+"This is a vector field. One place goes in, one arrow comes out. An arrow on a map is two numbers. So a field is two functions of the place. P says how much across, Q says how much up."
+],
+[
+"a12",
+"Are the arrows the paths, then? No. A force only pushes. This ball flies to the right, while the wind pushes it up."
+],
+[
+"a13",
+"Let's read the map in another way. The numbers stay, but the unit changes, from newtons to metres a second. Now each arrow is the velocity of a stream. A dot can drift in it."
+],
+[
+"a14",
+"Let the dot go here. Its arrow points straight up. So will it go straight up?"
+],
+[
+"a15",
+"After the smallest move, it stands on another arrow, and that one leans to the left. So it must take that one, and then the next."
+],
+[
+"a16",
+"Make the steps shorter, and shorter. The trail hugs the ring. The dot runs in a circle, and no single arrow is round."
+],
+[
+"a17",
+"So an arrow says what holds at one place. A path comes out, when a dot takes one arrow after the other."
+],
+[
+"a18",
+"Change the rule, and the whole map changes. The arrow x, y, points outward everywhere. The arrow zero, minus four, is our gravity, in newtons again. It's the same at every place."
+],
+[
+"a19",
+"And the gradients of our land make a field, too. At each place, one arrow, pointing steepest uphill. Keep that one in mind. In all these fields, the arrow depends on the place, never on the time of day."
+],
+[
+"b01",
+"We want to add up along a bent path. Let's first do it without arrows, with something plain. A wire, bent to a half circle, with a radius of one metre."
+],
+[
+"b02",
+"It's thin at both ends, and thick at the top. At the height y, each metre of it weighs y kilograms. How heavy is the whole wire?"
+],
+[
+"b03",
+"A quick guess. Take the thickest place, one kilogram for each metre. Times the length of the half circle, pi. About three point one four kilograms. But at the ends, that's plainly too much."
+],
+[
+"b04",
+"So cut it into four equal pieces. For each, take the weight for a metre at its start, times its length. Add the four. About one point nine kilograms."
+],
+[
+"b05",
+"With ten pieces, about one point nine eight."
+],
+[
+"b06",
+"Can we get the exact number? Lay the wire out straight. It's pi long. Over each place, stand the kilograms for one metre, like the boards of a fence."
+],
+[
+"b07",
+"How high is the board? Walk the length t along this circle, and you've turned by the angle t. So you stand at the height, sine of t. The fence is one hump of the sine wave."
+],
+[
+"b08",
+"The area of the hump is the mass. The minus cosine has this slope. At the end, it's one. At the start, minus one. The difference is two. The wire weighs two kilograms."
+],
+[
+"b09",
+"Level the hump, and it's two over pi high. So on average, about zero point six four kilograms for each metre."
+],
+[
+"b10",
+"But within a piece, the wire does change. How large is the mistake? Say a piece is h long. A path can't climb more than it is long. So the height changes by at most h, and the weight for a metre does, too."
+],
+[
+"b11",
+"So the slip in mass is at most h times h. Make the pieces ten times shorter. There are ten times as many. But h times h is now a hundred times smaller. So all the slips together are held to a tenth."
+],
+[
+"b12",
+"That's a line integral. Cut a curve into small pieces, give each its amount for a metre, times its length, and add. The curve may even have corners, if it's made of a few smooth parts."
+],
+[
+"b13",
+"Does it matter from which end we begin? Not here. A length is never negative, and a mass knows no direction."
+],
+[
+"c01",
+"Now back to the wind. This boat sails from here to there. At every place, the wind pushes in another way. How much work does the wind do on it, over the whole trip?"
+],
+[
+"c02",
+"Force times length would pay a side wind as much as a tail wind. We've seen the cure with the rope and the crate. Only the shadow of the pull on the way counts."
+],
+[
+"c03",
+"There, the pull was steady, and the way was straight. Now the way bends, and the wind changes. No single shadow will do."
+],
+[
+"c04",
+"So go in, until one step is as good as straight, and the wind over it as good as steady. The wind drops its shadow on the step. Shadow times step, that's one small slab of work."
+],
+[
+"c05",
+"Now let it sail. Tail wind fills the bar. Side wind drops no shadow, so it adds nothing, however strong it is. And head wind takes away."
+],
+[
+"c06",
+"Now sail the same path home, in the same wind. Which way will the bar go?"
+],
+[
+"c07",
+"Every step is turned round. The wind isn't. So every shadow that helped now hinders, by the same amount. The total is the exact opposite."
+],
+[
+"c08",
+"We write it like this. The integral along the path, of F, dot, d r. F is the wind. D r is the tiny step, as an arrow. And the dot takes the shadow of one on the other, times its length."
+],
+[
+"c09",
+"But a moment ago, direction didn't matter. That was a mass, added up with lengths. Here a step is an arrow. And the way back is another arrow."
+],
+[
+"c10",
+"We assume that the wind has no jumps, and that the path is made of smooth pieces. Then shorter steps bring the sum to rest at one number."
+],
+[
+"d01",
+"The picture is clear. But how do we get a number? And there's a doubt. A slow boat stays longer in the wind. Doesn't it collect more?"
+],
+[
+"d02",
+"Take the swirl, and the straight path from one, zero, to zero, one. A clock t runs from zero to one. The boat stands at one minus t across, and t up."
+],
+[
+"d03",
+"First, what's the wind there? Put the place into the rule. Minus the up part, then the across part. So, minus t, one minus t."
+],
+[
+"d04",
+"Then, which way does the boat go? Its velocity is minus one, one. In a tiny time d t, the step is that arrow, times d t."
+],
+[
+"d05",
+"Now multiply part by part, and add. Minus t, times minus one, is t. One minus t, times one, is one minus t. The t leaves, and one is left."
+],
+[
+"d06",
+"One, all the way from zero to one. So the wind works one joule. That's the counter from the beginning."
+],
+[
+"d07",
+"A second boat takes the same path. It starts slowly, then speeds up. At its time s, it has come as far as s squared. We'd guess it gets more, because it lingers."
+],
+[
+"d08",
+"Its velocity is minus two s, two s. In the wind, that gives two s. Not a level line, but a slanted one. And its area, from zero to one, is one. The same."
+],
+[
+"d09",
+"Why? Stop both on the same tiny piece of the path. Where one boat has half the speed, it needs twice the time. Force, times speed, times time. A half, times two. The clock drops out, and force times length is left."
+],
+[
+"d10",
+"We can also take the step apart. It has a part across, d x, and a part up, d y. P goes with the part across. Q goes with the part up."
+],
+[
+"d11",
+"So the same integral can be written, P d x, plus Q d y. In the swirl, that's minus y, d x, plus x, d y."
+],
+[
+"d12",
+"Can we choose d x and d y freely? No. They are two parts of one step. On this path, every step goes as far left as it goes up. So d x is always minus d y."
+],
+[
+"e01",
+"The clock doesn't matter. Perhaps the way doesn't matter either, and only the two ends count. Let's try it in two fields."
+],
+[
+"e02",
+"On the left, our swirl. On the right, a field with almost the same rule. Only the minus is gone. y, x."
+],
+[
+"e03",
+"Start on the left. From one, zero, to zero, one. The straight path gave one joule."
+],
+[
+"e04",
+"Now the quarter circle. On it, the arrow is one long, and always points along the way. So the work is the length of the arc, half of pi. About one point five seven."
+],
+[
+"e05",
+"A third way. Along one axis to the middle, then up the other. On the axes, every arrow stands square to the way. No shadow, no work. Zero. Three ways, and three totals."
+],
+[
+"e06",
+"Now the right map. From one, zero, to two, three. Straight, we stand at one plus t, and three t. The velocity is one, three."
+],
+[
+"e07",
+"The field there is three t, one plus t. Multiply and add. Three t, plus three, plus three t. That's three, plus six t. From zero to one, its area is six."
+],
+[
+"e08",
+"Now round the corner. Along the axis, the arrows stand square to us. Zero. Then up the side, two newtons along the way, for three metres. Six again."
+],
+[
+"e09",
+"And a wild path, drawn by hand. The counter runs up, down, and up. It stops at six."
+],
+[
+"e10",
+"So go on a round trip. On the left, out along the arc, and home along the straight path. Home counts with a minus. One point five seven, minus one. We come back with a profit of about zero point five seven joules."
+],
+[
+"e11",
+"And we can go round again. And again."
+],
+[
+"e12",
+"On the right, every round trip we try ends at zero. Out by one of the paths, home by another. Six, minus six."
+],
+[
+"e13",
+"These are one and the same question. If two ways give the same, the loop made of them gives zero. And if every loop gives zero, no way can beat another. If one did, going out by it and home by the other would leave something over."
+],
+[
+"e14",
+"Three sixes are no proof, though. It would have to hold for every pair of paths. And so far, we don't have a reason."
+],
+[
+"f01",
+"Look for the reason in a height. Over every place on the right map, put a post as high as x times y. Their tops make a hill."
+],
+[
+"f02",
+"It isn't made of ground, and its height isn't in metres. We'll mark it in joules. Now ask for its slopes. Eastward, x grows, and y stays. The slope is y. Northward, it's x."
+],
+[
+"f03",
+"Put the two in one arrow. y, x. That's our field. The arrows on the right were the gradients of a hill, all the time."
+],
+[
+"f04",
+"A walker takes one short step on the map. The gradient, dot the step, is nearly how much the height changes. Not quite. The hill bends, so there's a thin gap."
+],
+[
+"f05",
+"Split the step in two, and again in two. The rises stay joined, end to end. The gaps, all of them together, shrink away. So the work along the path is the true rise of the post."
+],
+[
+"f06",
+"Will they really shrink, if there are more and more of them? Each gap is a share of its step. And that share goes to zero, as the steps get short. All steps together are only as long as the path. So all the gaps together go to zero."
+],
+[
+"f07",
+"Now walk the wild path. Up, down, and up. Lay the rises tip to tail. Each height on the way is the end of one rise, and the start of the next. So they all leave. The last height, minus the first, stays."
+],
+[
+"f08",
+"At two, three, the hill is six high. At one, zero, it's zero. Six joules. Whatever happens in between."
+],
+[
+"f09",
+"Take the path in the middle, and drag it about. All the rises change. The two ends don't. And the six doesn't move."
+],
+[
+"f10",
+"It's the rule for areas once more, on a bent path. There, we took a function with the right slope, at the two ends. Here, we take a hill with the right gradient, at the two ends."
+],
+[
+"f11",
+"Such a hill is called a potential of the field. Its slopes are the field's arrows. If a field has one, the work is a difference of two heights, and no path can change it."
+],
+[
+"f12",
+"Back to the ball on the wall. There are two heights here, and they are easy to mix up. How high the ball is, in metres. And how high the hill is, in joules."
+],
+[
+"f13",
+"The lifter pushes up with four newtons, everywhere. That's the gradient of a hill that rises four joules for each metre the ball goes up. At twenty metres, it's eighty high. By any path."
+],
+[
+"f14",
+"Gravity is the opposite arrow. So its hill is the same one, upside down. Minus four, times the height. On the way up, gravity works minus eighty joules. It takes what the lifter gives."
+],
+[
+"f15",
+"Is every field the gradient of some hill? No. Take the swirl. Walk round the circle, with the arrows. You'd climb at every step. And then you'd stand where you began. No hill can do that."
+],
+[
+"g01",
+"With a hill, everything is easy. But usually, nobody gives us the hill. We only get the arrows. Can we find it?"
+],
+[
+"g02",
+"Here's a field. Across, two x y. Up, x squared, plus two y. If there's a hill, the first is its eastward slope, and the second its northward slope."
+],
+[
+"g03",
+"Start with the eastward one, and go backwards. Which height has the eastward slope two x y? y stays still, like a number. So, x squared, times y."
+],
+[
+"g04",
+"Are we done? Test it northward. The slope of x squared y is x squared. But the field asks for x squared, plus two y. Something's missing."
+],
+[
+"g05",
+"What could hide from the eastward slope? Cut the hill into slices that run east. Now lift each whole slice, by an amount of its own. Along a slice, nothing got steeper."
+],
+[
+"g06",
+"So with one input, only a fixed number could hide. Here, it's anything made of y alone. The height is x squared y, plus some function g of y."
+],
+[
+"g07",
+"The northward slope now asks that the slope of g is two y. So g is y squared, plus a fixed number. And there's the hill."
+],
+[
+"g08",
+"It rises under the arrows, and each arrow lies along its steepest way. Slide the whole hill up or down. No arrow stirs. That's the fixed number."
+],
+[
+"g09",
+"Now try the swirl. Its eastward slope would be minus y. Backwards, that's minus x y, plus some g of y."
+],
+[
+"g10",
+"Northward, its slope is minus x, plus the slope of g. The field wants x. So the slope of g must be two x. But g is made of y alone. It doesn't know any x. We're stuck, and rightly."
+],
+[
+"g11",
+"Must we get stuck every time, to find out? On a hill, P and Q are two slopes of one height. Then the northward slope of P, and the eastward slope of Q, are its two mixed slopes. And those agree."
+],
+[
+"g12",
+"So here's a quick test. Compare the northward slope of P, with the eastward slope of Q. If they differ, there's no hill. We assume that these slopes have no jumps."
+],
+[
+"g13",
+"Our first field gives two x, and two x. Passed. The swirl gives one for Q, and minus one for P. No hill, in one line."
+],
+[
+"g14",
+"And if a field passes, is there surely a hill? Careful. The test looks at one place at a time. A hill has to fit together all over the map. We'll come back to this."
+],
+[
+"h01",
+"Gravity has a hill. So on a round trip, it works nothing at all. What does a ball notice of that?"
+],
+[
+"h02",
+"Take our throw. Fifteen metres a second across, twenty up. No air. Beside it, two bars, one on top of the other."
+],
+[
+"h03",
+"The lower one is the energy of motion. Half the mass, times the speed squared. The speed is twenty-five. That makes a hundred and twenty-five joules."
+],
+[
+"h04",
+"The upper one is the energy of place. Four joules for each metre of height. That's gravity's hill with its sign turned. What gravity works, this bar loses."
+],
+[
+"h05",
+"Let it fly. After one second, it's fifteen metres up. Sixty joules are in the height. Sixty-five are left in the motion."
+],
+[
+"h06",
+"At the top, eighty and forty-five. The border between the bars slides. The outline never moves."
+],
+[
+"h07",
+"Why? Ask how fast the energy of motion grows. Speed squared is the velocity, dot itself. The product rule gives two equal halves. So the rate is mass, times the acceleration, dot the velocity."
+],
+[
+"h08",
+"Mass times acceleration is the force. We take that from physics. And force, dot velocity, is work for each second. So the motion gains exactly what the force works. And that's what the energy of place loses."
+],
+[
+"h09",
+"Now another way up. A smooth track with a loop in it. The ball slides in with the same twenty-five metres a second, and there's no friction. Twenty metres up, how fast is it?"
+],
+[
+"h10",
+"Fifteen, as in the throw. The track does push. But it pushes square to the way, so it does no work. The height alone decides the speed."
+],
+[
+"h11",
+"That's why such a field is called conservative. It conserves. Energy goes from motion into height and back, and none of it is lost."
+],
+[
+"h12",
+"Now switch on friction. Its arrow always points against the motion. So every step costs something, there and back. The outline shrinks, and it never grows again."
+],
+[
+"h13",
+"Is there a hill for friction, too? No. At one and the same place, its arrow points left when you go right, and right when you go left. It isn't even a field of the place alone."
+],
+[
+"i01",
+"The swirl does pay for round trips. So somewhere inside the loop, the profit is made. Where?"
+],
+[
+"i02",
+"Let's take the smallest round trip there is. A tiny square with side h. We walk with the inside on our left. Right along the bottom, up, left along the top, and down."
+],
+[
+"i03",
+"From now on, we may also read the arrows as a flow. We add in the same way. For a force, the sum is work. For a flow, it says how much the flow runs along with us."
+],
+[
+"i04",
+"Look at the two upright sides. On the right, we go up. On the left, we go down. If Q were the same on both, they'd wipe each other out."
+],
+[
+"i05",
+"So only the difference counts. From left to right, Q changes by about its eastward slope, times h. That works along the length h. So these two sides leave the eastward slope of Q, times h squared."
+],
+[
+"i06",
+"Now the level sides. We go right below, and left above. So here, a P that grows upward works against us. These two leave minus the northward slope of P, times h squared."
+],
+[
+"i07",
+"Add the four sides, and share by the area. What's left is the eastward slope of Q, minus the northward slope of P. That's how much one round trip brings, for each unit of area, here."
+],
+[
+"i08",
+"We call it the spin of the field at this place. In books, it's the curl. It compares neighbours. Whatever opposite sides share has dropped out."
+],
+[
+"i09",
+"We said, about. That's fair if the slopes have no jumps. But how much do we miss? Take a field we can check. Nothing across, and x squared up. Its spin is two x. So the tile should bring two x, times h squared."
+],
+[
+"i10",
+"It really brings x plus h, squared, minus x squared, all times h. Open that up. Two x h squared, plus h cubed. So we miss h cubed."
+],
+[
+"i11",
+"With h at one tenth, that's a thousandth. The tile itself is a hundredth. So for each unit of area, we miss a tenth. And with a smaller tile, less and less."
+],
+[
+"i12",
+"Why call it spin? Put a small cross into the flow. It has two pairs of blades, equally long, and no weight. The flow can turn it."
+],
+[
+"i13",
+"The pair that lies east and west feels how Q changes. If the eastern blade is pushed up harder than the western one, it turns to the left. Alone, it would turn at the eastward slope of Q."
+],
+[
+"i14",
+"The other pair feels P. If the upper blade is pushed right harder than the lower one, it turns to the right. So alone, it would turn at minus the northward slope of P."
+],
+[
+"i15",
+"But the two pairs are fixed to each other, and equally strong. So the cross turns at the average of the two. And the spin is the two added. That's twice as fast as the cross turns."
+],
+[
+"i16",
+"In the swirl, both rates are one. So the cross turns by one radian a second, as the whole map does. The spin is two."
+],
+[
+"i17",
+"Now a river. Every grain moves left, in a straight line, and faster the further up it is. Minus y, zero. Will the cross turn?"
+],
+[
+"i18",
+"It does. The upper blade is pushed harder than the lower one. One pair wants to turn at one, the other not at all. So it turns at one half. The spin is one, and nothing goes in circles."
+],
+[
+"i19",
+"And now the opposite. A swirl that gets weaker outward. At twice the distance, half as strong. Everything runs in circles. So surely, the cross turns?"
+],
+[
+"i20",
+"It's carried round, but it keeps pointing the same way. Its front and back blades push it to the left. The inner blade, in the faster stream, pushes it to the right. Equally hard."
+],
+[
+"i21",
+"Check it on a walk. Two circles, one and two metres out, and a slice one radian wide. The outer arc is two long, at strength one half. That's one. The inner arc, walked back, is one long, at strength one. Minus one."
+],
+[
+"i22",
+"The two straight sides stand square to the arrows. Together, zero. So spin isn't about running in circles. It's about how neighbours differ."
+],
+[
+"j01",
+"We know what a tiny square brings. But a real loop is big, with endlessly many tiny squares inside. How do we get from them to the rim?"
+],
+[
+"j02",
+"Take the field from before, x squared up. A square from zero to two, both ways. Cut it into four tiles. A small loop runs round each, all the same way."
+],
+[
+"j03",
+"Now look at an inner edge. It belongs to two tiles. One loop goes up, the other goes down, past the same arrows. Plus and minus. So the two take each other out."
+],
+[
+"j04",
+"That happens on every inner edge. Pull them all out. One loop is left, round the outside."
+],
+[
+"j05",
+"With numbers. Each tile on the left brings one. Each on the right, four minus one, so three. Together, eight. Now the rim alone. On the left side, there's no wind. Bottom and top stand square to it. The right side has four, for two metres. Eight."
+],
+[
+"j06",
+"That was exact, with only four tiles. Now the same from the inside, with the spin. It's two x. It stands over the square like a slanted roof."
+],
+[
+"j07",
+"On each tile, put a post, as high as the roof at the tile's left edge. Four posts hold only four. Halve the tiles, and sixteen posts hold six. At one tenth, four hundred posts hold seven point six."
+],
+[
+"j08",
+"What's missing are the wedges, between the posts and the roof. There are more and more of them. Won't they pile up?"
+],
+[
+"j09",
+"Halve the tiles. Four times as many wedges. But each is half as long, half as wide, half as high. An eighth. So together, they're half of what they were."
+],
+[
+"j10",
+"At one tenth, zero point four is missing. At one hundredth, zero point zero four. The mistakes die faster than the tiles get many."
+],
+[
+"j11",
+"And in any other field? If its slopes have no jumps, each tile misses only a share of its own area, and that share goes to zero. All tiles together have only the area of the region. So all the misses together go to zero."
+],
+[
+"j12",
+"So, add up the spin over the whole region, and you get the walk round its rim. That's Green's theorem. The small ring on the sign says, a closed loop."
+],
+[
+"j13",
+"What does it need? The rim is closed, and doesn't cross itself. We walk with the region on our left. And inside, there isn't a single place left out."
+],
+[
+"j14",
+"But squares only fit a square. Take a round rim, in the swirl. The tiles leave a jagged edge. What about the scraps?"
+],
+[
+"j15",
+"The spin is two. With tiles of a quarter, the whole ones bring four. With a tenth, five point five two. With a hundredth, about six point two."
+],
+[
+"j16",
+"The rim itself says two pi, about six point two eight. The scraps lie in a strip along the rim. The strip gets thinner, and what's missing goes to zero."
+],
+[
+"j17",
+"And the walk? Draw stairs whose corners touch the rim, and go in on one. The stair and its bit of rim start together, and end together. So both go equally far across, and equally far up. If the field stood still in there, both would bring the same."
+],
+[
+"j18",
+"It nearly does stand still, and the finer the stairs, the less it changes. The stairs are never longer than a fixed length. So these small differences die out, too."
+],
+[
+"j19",
+"But a jagged edge stays longer than the round one, however fine it gets. That's true. For length, this wouldn't work. But the walk counts steps across, and steps up. And those agree. A full proof slices the region another way. We stop here."
+],
+[
+"j20",
+"And the profit of the swirl? Between the arc and the straight path, the spin is two, everywhere. Two, times that area, is one point five seven, minus one. There it was made."
+],
+[
+"k01",
+"The rim and the inside carry the same number. So we can ask the rim something about the inside. How big is this lake, if we only walk along its shore?"
+],
+[
+"k02",
+"Lay the swirl over the map. Its spin is two, everywhere. Add up a two over the whole lake, and you get twice its area. So half the walk is the area."
+],
+[
+"k03",
+"Area is one half of the walk, x d y, minus y d x."
+],
+[
+"k04",
+"What does one step give? Stretch a line from the origin to the walker. x d y, minus y d x, is the tile spanned by this line and the step. Half of it is the triangle that the line sweeps over."
+],
+[
+"k05",
+"Along a straight side, the thin triangles join to one. Call its ends one and two. Then it's half of, x one, y two, minus x two, y one."
+],
+[
+"k06",
+"Take a lake with three corners. Zero, zero. Three, one. One, two. The two sides at the origin sweep nothing. The third gives three times two, minus one times one. Five. Half of it is two point five."
+],
+[
+"k07",
+"Now push the lake away, by one to the right, and one up. The origin is outside. Will that spoil it?"
+],
+[
+"k08",
+"The three sides give minus two, eight, and minus one. On the far side, the line sweeps too much. On the near sides, it goes backward, and takes the dry land away again. Five is left. Half of it, two point five."
+],
+[
+"k09",
+"Now a real walk, with five corners, in metres. The three sides that count give two thousand two hundred, three thousand six hundred, and nine hundred. Halved, that's three thousand three hundred and fifty square metres. And nobody got wet."
+],
+[
+"k10",
+"A bent shore works, too. An oval. Three cosine t across, two sine t up. x d y, minus y d x, comes to six, times cosine squared plus sine squared. That's six, at every moment. Once round, twelve pi. So the area is six pi."
+],
+[
+"k11",
+"Why this field, and not another? Any field will do, if its spin is the same everywhere, and not zero. We divide the walk by it. With zero, x, the spin is one. Then the walk is the area, at once."
+],
+[
+"k12",
+"There's a tool that does this on paper. You lead a pointer round the rim, and a small wheel rolls. How much it rolls at each step is again a field, with one spin everywhere. So after one round, you read off the area."
+],
+[
+"k13",
+"If the shore crosses itself, it fails. On this eight, one half is walked the other way round. So it counts with a minus."
+],
+[
+"l01",
+"No spin inside means nothing on the rim. Remember the swirl that gets weaker outward. The cross didn't turn in it. So its round trips should bring zero. Do they?"
+],
+[
+"l02",
+"Its rule is the swirl, divided by x squared plus y squared. Divide by the distance squared, and the arrows are one over the distance long. At the origin, that would be a division by zero. So there, we have no arrow at all."
+],
+[
+"l03",
+"Now the quick test. The eastward slope of Q. The quotient rule gives, x squared plus y squared, minus two x squared. That's y squared minus x squared. All over the bottom, squared."
+],
+[
+"l04",
+"And the northward slope of P. Minus the bottom, plus two y squared. Again, y squared minus x squared, over the same bottom. The test is passed, at every place that has an arrow. So we predict zero."
+],
+[
+"l05",
+"First, a loop beside the middle. Zero. Good."
+],
+[
+"l06",
+"Now a circle round the middle, with radius one. The arrow is one long, and points along the way, all the time. So the total is the length. Two pi. The prediction is wrong."
+],
+[
+"l07",
+"With radius two, the arrows are half as strong. And the way is twice as long. Two pi, again."
+],
+[
+"l08",
+"Where does it come from? Look at one step along a circle. The arrow is one over the radius. So the work is the step, over the radius. But that's the angle the line from the middle turns by. And a step straight outward works nothing."
+],
+[
+"l09",
+"So the hill under this field is the angle itself. It rises under the walker, like a ramp winding round a tower. After one turn, the walker stands over the starting place, but one floor higher. Two pi higher."
+],
+[
+"l10",
+"So what about our inner edges? Fill the circle with tiles. Each brings zero. All, but the one around the middle. There, a place has no arrow. That tile can't be filled, and nothing takes its loop away."
+],
+[
+"l11",
+"Nothing in our reasoning broke. We only said, no spin, about the places in the field. And the loop goes round one that isn't in it."
+],
+[
+"l12",
+"Couldn't we give the middle some arrow? No. Close to it, the arrows grow past every bound. And they point every way there is. Whatever we put there, there'd be a jump."
+],
+[
+"m01",
+"One missing point has beaten the test. Is a passed test worth nothing now? Take two regions. One is full. One has a hole. In both, the spin is zero, wherever there's a field."
+],
+[
+"m02",
+"On the left, fill the loop with tiles. Every tile brings zero. The inner edges take each other out. So the rim brings zero. Bend the loop as you like. It can always be filled."
+],
+[
+"m03",
+"So on the left, every loop gives zero. And then, no way beats another. But does that give us a hill? Let's build one."
+],
+[
+"m04",
+"Keep one pin fixed. Give every other place a height. The work of getting there from the pin. That's one clear number, because it doesn't matter which way we take. The region has to hang together, so that there is a way."
+],
+[
+"m05",
+"Is its slope the field? Go one short step further east. That adds about P, times the step. So its eastward slope is P. One short step north adds about Q, times the step. So its northward slope is Q."
+],
+[
+"m06",
+"So there is a hill, under every such field. In a region without holes, the quick test can be trusted."
+],
+[
+"m07",
+"Now the right side. A loop round the hole. The tiles run in from the loop, and stop at the hole. We can't finish."
+],
+[
+"m08",
+"But we can compare two loops. One is wide and wild. One is small and round. Both go once round the hole, to the left. Between them lies a ring of land. And in that, nothing is missing."
+],
+[
+"m09",
+"Cut the ring once. Now its rim is one single line. Out along the big loop. In along the cut. Back round the small loop. And out along the cut again. The cut is walked both ways, so it drops out."
+],
+[
+"m10",
+"The ring has no spin. So the big loop, minus the small one, is zero. Both bring the same."
+],
+[
+"m11",
+"So every loop that goes once round to the left brings two pi. Near or far, round or wild. To the right, it's minus two pi. Twice round to the left, four pi. One hole, one number."
+],
+[
+"m12",
+"And if we want a real hill? Cut the plane open, from the hole outward, for ever. Now nobody can walk all the way round. And on what's left, the angle is an honest hill."
+],
+[
+"m13",
+"What about one missing point in space? There, a loop has room. The sheet that fills it can bulge past the point. It takes something like a missing line to get in the way."
+],
+[
+"m14",
+"Now we can answer. Gravity doesn't care, because its arrows are the slopes of one hill. And there's no hole here to trip over. From end to end, gravity works the change of its hill. And the lifter pays the opposite."
+],
+[
+"m15",
+"The swirl has spin at every place. So no hill fits under it, and the way matters."
+],
+[
+"m16",
+"All this time, we walked along the edge, and asked how much the flow runs with us. But a flow also goes through the edge."
+],
+[
+"m17",
+"How much crosses it? And where did it come from?"
+]
+]

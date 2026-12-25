@@ -1,0 +1,878 @@
+[
+[
+"a01",
+"A grid, bent in some way we don't know. Measure this tile, and it tells you nothing about the one beside it."
+],
+[
+"a02",
+"It happens on a map of the world. The squares all look alike. Yet one near the pole stands for far less land, than one at the equator."
+],
+[
+"a03",
+"On the round floor, the ruler gave us one answer for every tile, the r. Here we'd need a new one each time. Can we know what a tile holds, without measuring it?"
+],
+[
+"a04",
+"A bent grid is hard. So we begin with a kind one. Its lines stay straight, and evenly spaced. And the origin stays where it is."
+],
+[
+"a05",
+"Two sheets. On the left, a red grid. Each place has two numbers, u and v. On the right, an empty sheet."
+],
+[
+"a06",
+"A rule takes in u and v, and gives out two numbers, x and y. Here, they're what comes out, so they're blue. Such a rule is called a map. It's not a picture of land, this time."
+],
+[
+"a07",
+"Now watch two small steps. One step along u lands three across, and one up. One step along v lands one across, and two up."
+],
+[
+"a08",
+"That's all we're told. So where does this place land, two steps along u, and one along v?"
+],
+[
+"a09",
+"We take the same walk, with the new arrows. The first one twice, that's six across and two up. Then the second one. We land at seven across, four up."
+],
+[
+"a10",
+"Why may we do that? The lines stay straight and even. So the second step is as long as the first. And a step along v is the same arrow, wherever it starts."
+],
+[
+"a11",
+"Every place is so many steps one way, and so many the other. So these two arrows decide where everything goes."
+],
+[
+"a12",
+"Four numbers hold the whole map. We write them as a table. The first arrow is the first column. The second arrow, the second column. That's called a matrix."
+],
+[
+"a13",
+"Why columns? It's only a way of writing. But then, each row spells out one output. x is three u, plus v. And y is u, plus two v."
+],
+[
+"a14",
+"This table reads the same along its rows and its columns. So if we mix them up, we don't notice. Here's another one, where we would."
+],
+[
+"a15",
+"One step each way must land at two and one, plus zero and three. That's two across, four up. But take the rows for arrows, and you end at three and three."
+],
+[
+"a16",
+"Back to our first map. One square of the grid becomes a slanted tile. Its area is the determinant of the two arrows. Three times two, minus one times one. Five."
+],
+[
+"a17",
+"All the tiles are alike. And any shape can be filled with small ones. So on this sheet, every area grows five times. That's the area factor of the map."
+],
+[
+"a18",
+"One thing to keep. On the way over, both arrows have turned. Is there any direction, that doesn't turn? We'll need that near the end."
+],
+[
+"b01",
+"An area factor can save us work. Here's a floor, shaped like an oval. It reaches three to each side, and two up and down."
+],
+[
+"b02",
+"x squared over nine, plus y squared over four, is at most one. If we slice that, we get roots in our limits. A disc would be much nicer."
+],
+[
+"b03",
+"And there's a disc inside this rule. Call x over three u. Call y over two v. Then u squared, plus v squared, is at most one."
+],
+[
+"b04",
+"So x is three u, and y is two v. This map pulls the disc three times as wide, and twice as high. And it lies on the oval."
+],
+[
+"b05",
+"One small tile becomes a rectangle, three times as wide and two times as high. So it has six times the area. And all the others do the same."
+],
+[
+"b06",
+"The disc holds pi. So the oval holds six pi. That's about eighteen point eight five."
+],
+[
+"b07",
+"Now we put a roof over the oval. Its height is x squared. How much space is below it? We'd like to add that up on the disc, where it's easy."
+],
+[
+"b08",
+"First try. We take the right heights. x is three u, so the height is nine u squared. And we put each post on its own small tile of the disc."
+],
+[
+"b09",
+"In round tiles, u is r times the cosine. So we add up nine, r squared, cosine squared. And each tile brings its own r."
+],
+[
+"b10",
+"From the middle to the edge, r cubed adds up to one quarter. Once round, the squared cosine adds up to pi. So we get nine pi over four, about seven."
+],
+[
+"b11",
+"That's too little. The posts have the right height. But look at their feet. On the oval, each post stands on six times as much floor."
+],
+[
+"b12",
+"So three things change together. The floor becomes the disc. The height is written in the new letters. And each small tile counts six times."
+],
+[
+"b13",
+"Six times nine pi over four, is twenty-seven pi over two. About forty-two point four one."
+],
+[
+"b14",
+"Is it six, or one sixth? Ask which sheet you add on. A tile of the disc stands for six times its area on the oval. So from the new letters to the old place, it's six. The way back is one sixth."
+],
+[
+"b15",
+"And if the determinant is below zero? Then the sheet was turned over. But a floor holds as much on its back. So we take the size, without the sign."
+],
+[
+"b16",
+"Only zero won't do. Then the whole sheet is pressed into a line, and there's no way back."
+],
+[
+"c01",
+"A straight map treats all tiles alike. Now a bent one. x is u squared, minus v squared. And y is two u v."
+],
+[
+"c02",
+"The grid goes over, and its lines come out as curves. We follow one place. u is two, v is one. It lands at x three, y four."
+],
+[
+"c03",
+"Is there one table for this whole sheet? Look at the tiles. Near the origin they come out tiny. Further out they're large. And each is turned in its own way. So, no."
+],
+[
+"c04",
+"Then we ask for less. One table, for the surroundings of one place. We go in on the dot, on both sheets, at the same pace."
+],
+[
+"c05",
+"The curves straighten out. Close up, the bent grid is nearly a straight one, only turned and enlarged."
+],
+[
+"c06",
+"Its squares even stay square. That's special to this map. In general, they come out slanted, as they did before."
+],
+[
+"c07",
+"So we need what every straight map needs. Where do the two small steps go? Take zero point one along u. It lands at three point four one, and four point two."
+],
+[
+"c08",
+"It moved by zero point four one across, and zero point two up. That's for a step of zero point one. So for each unit, it's close to four, and two."
+],
+[
+"c09",
+"Can we get that from the rule? Hold v still. Along u, x has the slope two u, that's four. And y has the slope two v, that's two. The same arrow."
+],
+[
+"c10",
+"Now a step along v, and u is held. x has the slope minus two v, that's minus two. y has the slope two u, that's four."
+],
+[
+"c11",
+"Put the two arrows in as columns. The first row is four, minus two. The second row, two, four. It's called the Jacobian matrix. We'll say, the slope table."
+],
+[
+"c12",
+"Its columns are the landed steps. And its rows? The first holds both slopes of x. That's the gradient of x. The second is the gradient of y."
+],
+[
+"c13",
+"Let's test it. A step of zero point one, both ways. The table takes the step, not the place. It makes zero point two across, and zero point six up."
+],
+[
+"c14",
+"We put that onto three and four. So the table says, three point two, and four point six. The map itself gives three point two, and four point six two."
+],
+[
+"c15",
+"Now a step ten times smaller. The table says four point zero six. The map, four point zero six zero two. The step is ten times smaller. The miss, a hundred times."
+],
+[
+"c16",
+"We know that from the hill. A flat sheet fits, if its miss dies out faster than the distance. Here are two outputs, so two flat sheets. Together, they're one straight map."
+],
+[
+"c17",
+"So is a slope a table now? In a way, it always was. It's the best straight map, close to one place. With one number in and one out, the table holds a single number."
+],
+[
+"d01",
+"Close up, a bent tile has nearly straight sides. And the area of a straight tile, we can find. So here's a red tile at our dot, zero point one wide, and as high."
+],
+[
+"d02",
+"Our table has the determinant four times four, plus two times two. That's twenty. The red tile holds zero point zero one. So the straight tile holds zero point two."
+],
+[
+"d03",
+"The bent one, we count on very fine graph paper. About zero point two one two three. That's six percent more. A thin rim sticks out."
+],
+[
+"d04",
+"Now a side ten times smaller. The straight tile holds zero point zero zero two. And the bent one only zero point six percent more."
+],
+[
+"d05",
+"Fine, for one tile. But the smaller the tiles, the more there are. Can't all these tiny misses pile up?"
+],
+[
+"d06",
+"Look at one miss. The bent sides stray from the straight ones by a tiny share of their length. So the miss fits into four thin strips. It's a tiny share of the tile."
+],
+[
+"d07",
+"And the slopes have no break. So one tiny share is enough for all tiles inside the floor. And all the red tiles together, only make up the red floor. A tiny share of one fixed area. That goes to zero."
+],
+[
+"d08",
+"At the edge, the factor may be zero. So we set a thin strip along the edge apart. It shrinks to nothing as well."
+],
+[
+"d09",
+"So this is the rule. Add up on the simple sheet. And each small tile takes along the factor of its own place. That's the size of the determinant there."
+],
+[
+"d10",
+"On our sheet, it's two u times two u, plus two v times two v. So four u squared, plus four v squared. Small near the origin, large further out."
+],
+[
+"d11",
+"But there's a trap. Light up the tile at two and one. And the one at minus two, and minus one. Over there, they land on each other."
+],
+[
+"d12",
+"Both signs cancel, in every product. So the whole blue sheet lies double, and we'd count everything twice. We fold the left half away. u stays above zero, and each place is hit once."
+],
+[
+"d13",
+"And now, the round grid. The new letters are r and theta. x is r cosine theta. y is r sine theta."
+],
+[
+"d14",
+"A step outward. x changes by the cosine of theta, for each unit of r. y, by the sine. That's an arrow, one long."
+],
+[
+"d15",
+"A step round. The cosine has the slope minus sine. The sine has the slope cosine. And both are multiplied by r. So this arrow is r long."
+],
+[
+"d16",
+"Slide the tile outward. The first arrow keeps its length. The second one grows, in step with r."
+],
+[
+"d17",
+"And the determinant? r cosine squared, plus r sine squared. That's r. The number we once measured with a ruler, comes out of the table."
+],
+[
+"d18",
+"So it was never about circles. Try a floor that nobody would want to slice. It lies between two lines, y is x, and y is two x. And between two curves, x times y is one, and x times y is two."
+],
+[
+"d19",
+"What stays the same along an edge? Along the curves, x times y. Along the lines, y over x. So those become our new letters. u, and v."
+],
+[
+"d20",
+"Both run from one to two. So on the new sheet, this strange floor is a plain square."
+],
+[
+"d21",
+"Now the factor. This rule goes from x and y, to u and v. Its four slopes give the determinant, two y over x. So, two v."
+],
+[
+"d22",
+"But we add on the square. We need the other direction. If tiles grow by a factor one way, they shrink by the same factor on the way back. So it's one over two v."
+],
+[
+"d23",
+"Follow one tile. On the square, it keeps its size. Its partner on the floor covers half of that, where v is one. Where v is two, only a quarter."
+],
+[
+"d24",
+"So we add up one over two v, from one to two. Along u, nothing changes, and that way is one long. We get half the natural log of two. About zero point three four seven."
+],
+[
+"d25",
+"When we stretched the ruler for one letter, the factor could be negative. Why not here? There, the limits had a direction. From left to right, or back. A floor has none. We only ask how much it covers."
+],
+[
+"e01",
+"So far, a floor carried a height. Now take a block of cheese. Twenty, by ten, by ten centimetres. What does it weigh?"
+],
+[
+"e02",
+"It's denser at the bottom. One point two grams for each cubic centimetre. At the top, it's one gram. In between, it falls evenly."
+],
+[
+"e03",
+"Can we draw that as a height, like a roof? Above what? All three directions are used up by the cheese itself. So the density stays a colour."
+],
+[
+"e04",
+"The old idea still works. Cut it into small cubes, one centimetre each. Inside one cube, the density hardly changes. So its mass is density, times volume."
+],
+[
+"e05",
+"Bounds first. If each cube gets the density of its top, that's too little. Two thousand, one hundred and eighty grams. With its bottom, it's too much. Two thousand, two hundred and twenty."
+],
+[
+"e06",
+"Now finer and finer. The cubes of one column close up into a stick. On average, it holds one point one grams for each centimetre. It's ten high. So a stick weighs eleven grams."
+],
+[
+"e07",
+"The sticks close up into a slice, ten centimetres deep. A hundred and ten grams, for each centimetre of thickness. And twenty centimetres of slices, make two thousand, two hundred grams."
+],
+[
+"e08",
+"Three sums, one inside the other. So the sign gets three hooks. It's called a triple integral."
+],
+[
+"e09",
+"Does it matter which way we take first? A heap of cubes weighs the same in any order. And with a density that has no jumps, that stays true for the smooth block."
+],
+[
+"e10",
+"Now set the density to one, everywhere. Each cube counts its own volume, and nothing else. So the sum is the volume of the block. Two thousand cubic centimetres."
+],
+[
+"e11",
+"Is that a volume in four dimensions? You may call it that. But nobody has to picture it. It's a total. Here, of grams. Elsewhere, of heat, or of electric charge."
+],
+[
+"f01",
+"The block was kind. All its limits were plain numbers. Cut a corner off, and that's over."
+],
+[
+"f02",
+"Here's our corner. x, y and z aren't negative. And together, they're at most two. How much does it hold?"
+],
+[
+"f03",
+"First try. Each letter gets as far as two. So let each one run from zero to two. That makes eight. A whole cube, and most of it is air."
+],
+[
+"f04",
+"The letters aren't free. How far one may go, depends on the other two. So we ask the solid itself. With a long needle."
+],
+[
+"f05",
+"Push it through, straight up, above the place one half, one half. It goes in at the floor, at z zero. It comes out, where all three together make two. So, at z one."
+],
+[
+"f06",
+"Above any other place, it comes out at two, minus x, minus y. Those are the limits for z."
+],
+[
+"f07",
+"Now move the needle everywhere. Wherever it meets the solid, its foot leaves a mark on the floor. The marks fill a triangle. That's the shadow of the solid."
+],
+[
+"f08",
+"And a floor like that, we can slice. On its slanted edge, z is zero, so x and y make two. y runs from zero to two minus x. And x itself, from zero to two."
+],
+[
+"f09",
+"Look at the six limits. The inner ones may hold two letters. The middle ones, one. The outer ones, none. Because each is worked out, while the letters outside it are frozen."
+],
+[
+"f10",
+"Now we add up, from the inside out. First, the needle. Its stretch inside is two, minus x, minus y."
+],
+[
+"f11",
+"Then, needles side by side. They make a slice. It's a triangle, two minus x wide, and equally high. So its area is half of two minus x, squared."
+],
+[
+"f12",
+"Then all the slices, from zero to two. That adds up to eight sixths, so four thirds."
+],
+[
+"f13",
+"Does a pyramid agree? A third of the floor, times the height. The floor holds two, the height is two. Four thirds, again."
+],
+[
+"f14",
+"Must the needle stand upright? No. It may lie along x, or along y. The total is the same, but the work can be very different. It only has to meet the solid in one single stretch."
+],
+[
+"g01",
+"Now a cone. It stands on a round floor. The radius is two, the height is three."
+],
+[
+"g02",
+"Its shadow is a disc. So straight slices bring the roots back. In the limits, and in the slanted face as well. We stop right here."
+],
+[
+"g03",
+"A round floor wants round tiles. Such a tile holds r, d r, d theta. Give it a thickness, d z, and it grows into a small bent brick."
+],
+[
+"g04",
+"The brick stands straight up on its tile. So its volume is floor times height. r, d r, d theta, d z. Only the floor is bent. So only the floor brings a factor."
+],
+[
+"g05",
+"How high may we stack them? Cut the cone through its axis. Half of that cut is a right triangle, two wide, and three high."
+],
+[
+"g06",
+"The slanted edge is a straight line. It starts at three, and loses three over two steps. So at the distance r, it stands at three, minus three halves of r."
+],
+[
+"g07",
+"This height, times the r of the tile. That's three r, minus three halves of r squared. From the axis to the edge, it adds up to two."
+],
+[
+"g08",
+"Then we go round. Theta makes one full turn, and no more, or each brick would count twice. That's two pi."
+],
+[
+"g09",
+"Two pi times two, is four pi. About twelve point five seven. And the cylinder around it holds twelve pi. So the cone has a third of it, as we know."
+],
+[
+"g10",
+"r, theta and z are called cylindrical coordinates. They pay off, when a solid, or its density, looks the same as you turn it round an axis."
+],
+[
+"h01",
+"A ball has no special axis. It looks the same from every side. All that counts, is the distance from its centre."
+],
+[
+"h02",
+"So we name places in a new way. First, take an arm out of the centre, straight up. Its length is called rho. That's a Greek letter, too."
+],
+[
+"h03",
+"Then tilt the arm down, away from the axis. That angle is phi. Then turn it round the axis. That angle is theta. Now it reaches the place we want."
+],
+[
+"h04",
+"Take care with other books. Some swap the names phi and theta. Here, phi is the tilt, and it's counted from the top."
+],
+[
+"h05",
+"How far does the tilt go? From the top to the bottom, half a turn. With one full turn of theta, that already reaches every place. Any more, and places would count twice."
+],
+[
+"h06",
+"Now pull a small block out of the ball. Its thickness is d rho. Down its side, the arm tilts. That draws an arc. In radians, it's the length of the arm, times the angle. Rho, d phi."
+],
+[
+"h07",
+"And the third edge? The first guess is, rho d theta. Let's test it close to the pole."
+],
+[
+"h08",
+"Up here, a whole turn hardly moves the block at all. But the guess claims a long way. So it's wrong."
+],
+[
+"h09",
+"Look from the side. The block doesn't go round the centre. It goes round the axis. And its distance from the axis is rho, times the sine of phi."
+],
+[
+"h10",
+"So the third edge is, rho sine phi, d theta. At the equator, that's the full arm. At the pole, it's nothing."
+],
+[
+"h11",
+"The three edges stand square to one another. So a small block is nearly a box, and we multiply. Rho squared, sine phi, d rho, d phi, d theta."
+],
+[
+"h12",
+"Say rho is two, and all steps are zero point one. At the equator, the block holds about zero point zero zero four. At a tilt of thirty degrees, half of that. By the pole, it's a splinter."
+],
+[
+"h13",
+"Now the whole ball, with radius capital R. Along the arm, rho squared adds up to R cubed, over three. Down the tilt, the sine adds up to two. And once round, two pi."
+],
+[
+"h14",
+"Two times two pi, that's the four pi. A third comes from the arm. So here they are again, the four thirds in a ball. Four thirds pi, R cubed."
+],
+[
+"h15",
+"Our ball from the throw had a radius of zero point one one metres. This gives about zero point zero zero five six cubic metres. The same as before."
+],
+[
+"h16",
+"Rho, phi and theta are called spherical coordinates. An arm, a tilt, and a turn."
+],
+[
+"i01",
+"But that was the ruler again. We looked at a block, and measured its edges. On the floor, the slope table spared us that. Does it work in space, too?"
+],
+[
+"i02",
+"A straight map first. Three unit steps go over, and land on three arrows. Two, zero, one. Zero, three, one. And one, one, two."
+],
+[
+"i03",
+"The cube becomes a slanted box. We've met this one. Its volume is seven. So this map makes every volume seven times as large. That's its volume factor."
+],
+[
+"i04",
+"Now the ball. The arm's tip stands rho cosine phi high. And rho sine phi from the axis. Theta turns that distance round, into x and y."
+],
+[
+"i05",
+"Freeze two of the letters, and move the third. Then change over. Three times, that gives an arrow. Three arrows, three columns of slopes."
+],
+[
+"i06",
+"Take a place on the equator, with rho two, and theta zero. Along rho, the arrow is one long, straight out. Along phi, it's two long, straight down. Along theta, two long, to the side."
+],
+[
+"i07",
+"They stand square to one another. So the box between them holds one, times two, times two. That's four. And our formula? Rho squared, times the sine, is four as well."
+],
+[
+"i08",
+"But the block held zero point zero zero four. Do they disagree? No. Four is the factor. The red cube has edges of zero point one, so it holds zero point zero zero one. Four times that, is our block."
+],
+[
+"i09",
+"And at other places? The corner moves through the ball, and the three arrows turn. But their dot products stay zero. So they stay square to one another."
+],
+[
+"i10",
+"Their lengths are one, rho, and rho sine phi. So the factor is always rho squared, sine phi. The table agrees with the ruler."
+],
+[
+"i11",
+"We need the same care as on the floor. Slopes without a break. No place hit twice. And a factor that isn't zero. On the axis, it is zero. But a line holds no volume."
+],
+[
+"i12",
+"Does that go on, with four letters, or more? Yes. The determinant then gives the factor for that kind of volume. Even if nobody can draw it."
+],
+[
+"j01",
+"So far, each table belonged to one map. But a learning machine sends its numbers through many, one after another. Is there one table for the whole chain?"
+],
+[
+"j02",
+"We take three sheets. The first map gives x as u plus v, and y as u times v. The second is our bent map. p is x squared minus y squared. q is two x y."
+],
+[
+"j03",
+"We start at one and two. That goes to three and two. And from there, to five and twelve."
+],
+[
+"j04",
+"Now the slopes. u plus v has the slopes one, and one. u times v has the slopes v and u. Here, two and one. That's the first table."
+],
+[
+"j05",
+"The second table has two x and minus two y, then two y and two x. Which numbers go in? One and two, where we started? No. This map never sees that place. It sees three and two."
+],
+[
+"j06",
+"So its rows are six, minus four. And four, six."
+],
+[
+"j07",
+"Now, how strongly does u act on p? We've drawn such a web before. Multiply along each route, and add the routes."
+],
+[
+"j08",
+"Through x, it's one times six. Through y, two times minus four. Six, minus eight. That's minus two."
+],
+[
+"j09",
+"Where do these numbers stand? Six and minus four are a row of the second table. One and two are a column of the first. So row times column means, add up all the routes."
+],
+[
+"j10",
+"Why not multiply each number with the one in the same spot? Because a row holds all the ways into one output. A column, all the ways out of one input. They meet at the stations in the middle."
+],
+[
+"j11",
+"Three more pairs of routes, and three more numbers drop into place. The rows are minus two, two. And sixteen, ten."
+],
+[
+"j12",
+"We test it. u goes up by zero point zero one. The table says, p falls by zero point zero two. It really falls by zero point zero two zero three. And q should rise by zero point one six. It rises by a tiny bit more."
+],
+[
+"j13",
+"Close up, each map is a straight one. And a straight map after a straight map, is a straight map again. So one table is enough. This is called multiplying two matrices."
+],
+[
+"j14",
+"Does the order matter? Stretch to twice the width. Then make a quarter turn. This arrow grows to two, and then points up."
+],
+[
+"j15",
+"Now the turn first. The arrow points up. And pulling it wide, does nothing to it. It's one long, not two. So the order matters. The map that comes first, stands on the right."
+],
+[
+"j16",
+"Now a deep chain. One number goes in. Then three layers of four. And one number comes out. Four, times four, times four, makes sixty-four routes. Each takes three multiplications. That's a hundred and ninety-two."
+],
+[
+"j17",
+"Instead, start at the output. Its row has four numbers. Carry it back through one layer. Four times four, sixteen. Through the next, sixteen more. And the last, four. Thirty-six."
+],
+[
+"j18",
+"Why so few? Where routes share a stretch, that stretch is worked out only once. That's how learning machines find their slopes. One row, carried backwards, through all the layers."
+],
+[
+"k01",
+"Do you remember the foxes and the rabbits? Their numbers ran in a loop. And we only knew it closed, because we had found one lucky count. What if we have no such luck?"
+],
+[
+"k02",
+"Their rule takes in two numbers, and gives out an arrow. That's two numbers again. So it's a map. And maps, we can now read from a table."
+],
+[
+"k03",
+"But they multiply the two amounts, so their rule is bent. They must wait a little. We start with a straight one. x prime is x plus two y. y prime is two x plus y."
+],
+[
+"k04",
+"At every place stands an arrow. The table makes it, out of the place. But careful. It doesn't carry the point there. The arrow only says, which way the point moves now."
+],
+[
+"k05",
+"At one and zero, the arrow is one and two. It points off to the side. So the point leaves its line, and gets a new arrow at once. The path bends. That's hard to follow."
+],
+[
+"k06",
+"But we kept a question. Is there a direction, that the table doesn't turn? Let a place wander round the middle, and watch its arrow."
+],
+[
+"k07",
+"There. At one and one, the arrow is three and three. That's three times the place, along the same line."
+],
+[
+"k08",
+"A point on this line stays on it. And it grows at three times what it is. We know that kind of growth. e to the three t."
+],
+[
+"k09",
+"There's a second one. At one and minus one, the arrow is minus one times the place. Straight inwards. That part dies away, as e to the minus t."
+],
+[
+"k10",
+"Can we find such lines without searching? The arrow must be some number, times the place. We call that number r. It's a growth number, as it was with the spring. It isn't a distance."
+],
+[
+"k11",
+"So x plus two y must be r times x. Bring it over to the left. One minus r, times x, plus two y, is zero. And the second row goes the same way."
+],
+[
+"k12",
+"That's a second table, beside the first. r is taken off, along the slanted line of ones. And it has to send our place to zero. When does a table do that?"
+],
+[
+"k13",
+"Never, as long as its tile has an area. Then its two arrows point along different lines. Walk along one, and the other can't bring you back. Only the middle itself goes to zero."
+],
+[
+"k14",
+"So the tile must be flat. Turn r, like a dial. The first table doesn't change. But the tile of the second one gets thinner. And here, it closes."
+],
+[
+"k15",
+"Its area is one minus r, squared, minus four. That's zero, when one minus r is two, or minus two. So r is minus one, or three. The two we found by searching. Books call such a direction an eigenvector, and its number an eigenvalue."
+],
+[
+"k16",
+"And now, any start at all. Take three and one. That's two steps of the first direction, and one of the second. Each part goes its own way."
+],
+[
+"k17",
+"May we take them apart? The rule only adds, and multiplies by fixed numbers. So the sum of two solutions is a solution, too. And from one start, there's only one. So this is it."
+],
+[
+"k18",
+"And does that work for every start? One line has one r. We have two different ones. So there are two different lines. And with a step along each, you get anywhere."
+],
+[
+"k19",
+"At time one, our point is at about forty point five four, and thirty-nine point eight. The part along the second line is nearly gone. So the path hugs the first line."
+],
+[
+"k20",
+"All the paths come in along one line, and leave along the other. Except on the two straight roads themselves. This picture is called a saddle."
+],
+[
+"k21",
+"Now the ball on its spring. Its place is y, its velocity v. And we put a dial on the friction, b. y prime is v. v prime is minus twenty-five y, minus b v."
+],
+[
+"k22",
+"Take r off along the slanted line, and let the tile go flat. r squared, plus b r, plus twenty-five, is zero. The quadratic from the spring! This time, it falls out of a table."
+],
+[
+"k23",
+"Without friction, r is plus or minus five i. No number on the line, so no direction holds still. Everything turns. Round and round. That's called a centre."
+],
+[
+"k24",
+"Friction one. r is minus one half, plus or minus about four point nine seven five i. The first part says, inwards. The second, how fast it turns. That's a spiral."
+],
+[
+"k25",
+"Friction twelve and a half. r is minus two and a half, and minus ten. Two straight roads, and both lead inwards. That's a node."
+],
+[
+"k26",
+"On the way there, at ten, the two roads fall into one. One road can't reach every start. There, t times e to the r t has to help, as it did before."
+],
+[
+"k27",
+"And if the spring pushes, instead of pulling? Friction back to zero. r is five, and minus five. One road out, one road in. The saddle is back."
+],
+[
+"k28",
+"So the numbers r tell the whole story. Below zero, it comes in. Above zero, it runs off. And with an i in it, it goes round."
+],
+[
+"l01",
+"The foxes are still waiting. And so is a real pendulum, with a sine in its rule. Both are bent. But close up, bent is straight."
+],
+[
+"l02",
+"Take our ball on a string. But swap the string for a stiff rod, that weighs nothing. Then it can hang down. And it can also stand on its head. We leave out friction."
+],
+[
+"l03",
+"Its angle is theta, counted from hanging down. The rule was, theta double prime is minus twenty-five, sine theta. That twenty-five only depends on our clock. So let's count time in fifths of a second."
+],
+[
+"l04",
+"In a fifth of a second, an angle changes a fifth as much. And theta double prime is a rate, of a rate. So it's divided by five, twice. The twenty-five is gone."
+],
+[
+"l05",
+"Now write it as two rules. Theta prime is w. And w prime is minus sine theta. So theta goes across, and w goes up. Here, theta is a swing, not a place on a map."
+],
+[
+"l06",
+"Where does nothing change? w must be zero, and the sine of theta, too. So there are two resting places. Hanging, at zero. And upright, at pi."
+],
+[
+"l07",
+"Go in on hanging. The slope table there has the rows, zero, one. And minus one, zero. So r squared is minus one. r is plus or minus i. A centre."
+],
+[
+"l08",
+"Now, upright. We count from there, since a table takes the step away from its place. The cosine of pi is minus one. So this corner becomes plus one. r is one, and minus one. A saddle."
+],
+[
+"l09",
+"One of its roads leads in. Hit it exactly, and the pendulum climbs, slower and slower, towards the top. Miss it a little, and it falls to one side."
+],
+[
+"l10",
+"Pull back. In between, the paths are neither round nor straight. Closed loops grow, up to a border. Beyond the border, the pendulum turns over and over."
+],
+[
+"l11",
+"At the bottom of the swing, that border has the speed two. Why exactly two? We'll see in a moment."
+],
+[
+"l12",
+"How far does the small picture reach? In this time, a tiny swing takes two pi. Let go at ninety degrees, and small steps give one point one eight times as long."
+],
+[
+"l13",
+"And now, the foxes. They rest at three and two. We count from there. a is how far the rabbits are above three. b, how far the foxes are above two."
+],
+[
+"l14",
+"Put that in. The rabbits change by minus three b, minus a b. The foxes, by two a, plus a b. Close to rest, both are small. So a times b is far smaller still."
+],
+[
+"l15",
+"What's left is a table. Zero, minus three. And two, zero. So r squared is minus six. A centre again. A tiny round takes about two point five seven. Our big loop took two point six three."
+],
+[
+"l16",
+"But here's a warning. Two rules, with exactly the same table. The first has a small extra, minus x cubed, and minus y cubed. The second has the same extra, with a plus."
+],
+[
+"l17",
+"The table says centre, both times. Is that true? Take the squared distance from the middle, x squared plus y squared. It changes at the rate, two x x prime, plus two y y prime."
+],
+[
+"l18",
+"The turning parts cancel. In the first rule, minus two times x to the fourth, plus y to the fourth, is left. That's below zero. So it winds inwards. And the second one winds outwards."
+],
+[
+"l19",
+"So a mere centre decides nothing. The straight part only turns. It pushes neither in nor out. And then, the smallest rest decides."
+],
+[
+"l20",
+"Then why do our loops close? Something never changes on the way. For the pendulum, it's w squared over two, minus the cosine of theta."
+],
+[
+"l21",
+"Take its rate, along both routes. w, times minus sine theta. Plus sine theta, times w. That's zero. So the path stays on one level, like a walker on one line of a hiking map."
+],
+[
+"l22",
+"Around hanging, this height is a bowl. Its level lines are rings. And upright?"
+],
+[
+"l23",
+"There, at rest, the height is one. The whole border lies on that level. At the bottom, the cosine is one. So w squared over two, minus one, must be one. And w is two."
+],
+[
+"l24",
+"And the foxes? Their lucky count is such a height, too. x minus three, natural log of x. Plus y minus two, natural log of y. Its rate along both routes is zero again."
+],
+[
+"l25",
+"Back then, those were two separate curves. Now they stand over the plane together. One is lowest at three, the other at two. So they make one bowl. And the foxes stay on one level of it. A ring."
+],
+[
+"l26",
+"On that ring, there's no resting place. So their pace never sinks below some smallest value. They can't get stuck. They come all the way round. The pendulum's rings close for the same reason."
+],
+[
+"l27",
+"So when is a table enough? Near a resting place, the straight part shrinks like the distance. The rest shrinks faster. So close by, the straight part leads. Unless it doesn't push at all, in or out."
+],
+[
+"l28",
+"If no r has a real part of zero, then close by, paths go in and out as the table says. That this holds for all time to come, is a theorem for smooth rules. We take it on trust."
+],
+[
+"l29",
+"And it says nothing about far away. On the pendulum's plane, no table showed us the border."
+],
+[
+"l30",
+"That's how engineers judge a machine at rest. Will it come back after a small push? They look at the numbers r of its table. If every real part is below zero, it will."
+],
+[
+"l31",
+"So the bent grid is tame, close up. One small table says, how a tile turns. How much it covers. And even, where a moving point goes next."
+],
+[
+"l32",
+"Now the plane is full of arrows, one at every place. Here, each of them said, where a point goes next."
+],
+[
+"l33",
+"But an arrow could also be a wind. Or a pull. Let's walk through them, from here to there."
+],
+[
+"l34",
+"What does it cost us? And does it matter, which way we go?"
+]
+]

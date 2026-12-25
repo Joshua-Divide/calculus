@@ -1,0 +1,1 @@
+const get=f=>import(f).then(m=>m.default,e=>{console.warn(`${f}: ${e.message}`);return null});const parts=await Promise.all("ghijkl".split("").map(c=>get(`./late-${c}.js`)));var stdin_default=st=>{for(const p of parts)p?.(st)};export{stdin_default as default};

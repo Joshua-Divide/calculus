@@ -1,0 +1,610 @@
+[
+[
+"a01",
+"Every region we've measured so far had two ends. A wall on the left, and a wall on the right. Now we take the right one away."
+],
+[
+"a02",
+"Here are two curves that never end. Both start at the same height. Both sink towards zero, side by side, for ever."
+],
+[
+"a03",
+"Under one of them, there is exactly one. Under the other, there's more than any number you can name. They look alike. So what decides?"
+],
+[
+"a04",
+"Let's set it up. In the upper frame, the curve is one over x squared. In the lower frame, it's one over x. We begin where x is one, and there, both have height one."
+],
+[
+"a05",
+"Now we need a wall. It stands at a place called b, and it can move to the right. Behind it, the region is filled with yellow grains. And a counter shows how much is there."
+],
+[
+"a06",
+"The wall may stop at any place. But never for good. Infinity isn't a place, and it isn't a number. No wall ever stands there."
+],
+[
+"a07",
+"Now start both walls together. At ten, the upper counter shows zero point nine. The lower one, about two point three."
+],
+[
+"a08",
+"At a thousand, it's zero point nine nine nine, against about six point nine one. Out here, you can hardly tell either curve from the axis. But only one of the counters has all but stopped."
+],
+[
+"a09",
+"Shouldn't both areas settle, if both curves go to zero? Let's see what each new stretch brings. We cut both regions into doublings. From one to two. From two to four. From four to eight."
+],
+[
+"a10",
+"Take one over x squared. Twice as far out, the curve is only a quarter as high. So the next piece is twice as wide, and a quarter as high. It holds half as much. One half, one quarter, one eighth."
+],
+[
+"a11",
+"Now one over x. Twice as far out, it's half as high. Twice as wide, half as high. That changes nothing. Every piece holds about zero point six nine three."
+],
+[
+"a12",
+"And there's always one more doubling. So this counter gets zero point six nine three again, and again, for ever. A trickle that thins too slowly still fills every bucket."
+],
+[
+"a13",
+"The formula tells the same story. The slope of minus one over x, is one over x squared. So we take its two values, at the wall and at the start. The area is one, minus one over b."
+],
+[
+"a14",
+"The piece missing from one is one over b. Should it be less than a millionth? Then move the wall past a million. It's as small as we like, and it stays that small. So the area heads for one."
+],
+[
+"a15",
+"We say, the area is one. And we write infinity at the top of the sign. That's short for, the limit, as the wall moves on."
+],
+[
+"a16",
+"It's called an improper integral. That doesn't mean it's wrong. It means, this isn't one integral. It's what a whole row of proper ones heads for."
+],
+[
+"a17",
+"But no wall ever has the full one behind it! That's true. One isn't the amount behind some last wall. It's the only number that all the later walls crowd up to."
+],
+[
+"a18",
+"Under one over x, the area up to the wall is the natural log of b. It passes ten at about twenty-two thousand. It passes twenty at about four hundred and eighty-five million."
+],
+[
+"a19",
+"That's slow. But name any mark, and e to that mark is a place where the wall gets there. So there's no limit, and no area."
+],
+[
+"a20",
+"So with the power two, it settles. With the power one, it doesn't. Where's the switch? We put a letter in its place. One over x, to the p."
+],
+[
+"a21",
+"At p equal to one and a half, the area heads for two. At one half, there are already eighteen behind a wall at a hundred. And it goes on."
+],
+[
+"a22",
+"Here's why. To undo a power, we raise it by one, and divide by the new power. So up to the wall, we get one, minus b to the one minus p, all over p minus one."
+],
+[
+"a23",
+"Only one part of that moves with the wall. If p is above one, the power of b is negative, and this part dies. If p is below one, it grows without end."
+],
+[
+"a24",
+"And at exactly one, this formula would divide by zero. There, the log takes over, and that grows, too. So the switch sits exactly at one."
+],
+[
+"a25",
+"So we never add endlessly far. We ask what the area up to the wall heads for. And that's a race. How fast the curve sinks, against how much width is still to come."
+],
+[
+"a26",
+"What if there's no left end, either? Here's one over, one plus x squared. A hill, with a slope down to both sides, for ever."
+],
+[
+"a27",
+"We cut it anywhere, say at zero, and give each side its own wall. The arctangent has this curve as its slope. So the right side holds the arctangent of b. And that heads for half of pi."
+],
+[
+"a28",
+"The left side is its mirror picture. So together, that's pi. And the cut doesn't matter. Move it, and what one side loses, the other gains."
+],
+[
+"a29",
+"But why two walls? Couldn't one step do for both? Try it on the line y equals x. The walls stand at minus b, and at b. Left counts as minus, right as plus. Always zero."
+],
+[
+"a30",
+"Now let the right wall run twice as fast. The left one is at minus ten, the right one at twenty. Fifty below, two hundred above. That makes a hundred and fifty. And further out, still more."
+],
+[
+"a31",
+"The line hasn't changed. Only our way of walking has. So one joint wall proves nothing. Each side must settle by itself."
+],
+[
+"b01",
+"A region can run off sideways. It can also run off upwards. Here's one over x squared once more, but now from minus one, to one. At zero, it has no value. And beside zero, both arms shoot up."
+],
+[
+"b02",
+"The rule with the two values once gave us minus two here, for a curve that's never below zero. We threw it out, because the curve is broken at zero."
+],
+[
+"b03",
+"But forbidding a rule doesn't answer the question. Is there an area all the same?"
+],
+[
+"b04",
+"So we use a wall again. This time it starts at one, and moves left, towards zero. It gets as close as we like. It never stands there."
+],
+[
+"b05",
+"With the wall at zero point one, there are nine. At zero point zero one, there are ninety-nine. It's one over the wall's place, minus one. That passes every mark. And the left arm is its mirror picture. So there's no area."
+],
+[
+"b06",
+"Does every curve that shoots up have too much under it? Take one over the square root of x, from zero to one. Close to zero, it also passes every height."
+],
+[
+"b07",
+"The slope of twice the root of x, is one over the root of x. So with the wall at zero point zero one, we get one point eight. At zero point zero zero zero one, one point nine eight. This one heads for two."
+],
+[
+"b08",
+"Why does this one settle? Tip the picture over. Up and across change places. The height was one over the root of x. Solve it for x, and it's one over y squared."
+],
+[
+"b09",
+"And there we see an old friend. A square, one by one. And behind it, the tail under one over a square, from one on. The square holds one. The tail holds one. Together, two."
+],
+[
+"b10",
+"What about one over x? Tip it over, and it's one over x again. So its arm going up holds as much as its tail going right. And that has no end. It settles neither way."
+],
+[
+"b11",
+"But it has two arms. One goes up on the right, one goes down on the left. Couldn't they cancel, plus against minus? With both walls at the same distance from zero, we do get zero."
+],
+[
+"b12",
+"Now keep the right wall twice as far out as the left one. Then the right side lacks one doubling. And every doubling holds zero point six nine three. So we get minus zero point six nine three, however close we go."
+],
+[
+"b13",
+"Another walk, another answer. So there is none. But symmetry did cancel an odd curve before. Yes, because there, both halves existed. What doesn't exist, can't cancel."
+],
+[
+"b14",
+"So where a curve is broken, we don't stand. We go there by a limit, from each side separately. And both sides must settle."
+],
+[
+"c01",
+"So far, we had a formula, and could watch where it goes. The bell curve, e to the minus x squared, has none for its area. Is its endless tail finite?"
+],
+[
+"c02",
+"We can't calculate it. So we compare it. Here's e to the minus x. That one we can do. At x equal to one, both curves have the same height."
+],
+[
+"c03",
+"From one on, x squared is at least as big as x. With a minus in front, it's the other way round. So the bell never rises above the other curve. At two, it's about zero point zero one eight, against zero point one three five."
+],
+[
+"c04",
+"So the second curve lies over the bell like a lid. What's under the lid? The slope of minus e to the minus x, is e to the minus x. So up to the wall, it's e to the minus one, minus e to the minus b. That last part dies."
+],
+[
+"c05",
+"So the lid heads for e to the minus one. About zero point three six eight. For the bell, that's a ceiling."
+],
+[
+"c06",
+"Now move the wall, and watch the bell's counter. It only climbs, for the bell is never below zero, and nothing gets taken away. And it can't pass the ceiling, for every grain lies under the lid."
+],
+[
+"c07",
+"What only climbs, and has a ceiling, must crowd towards some height. That the number line really has a place there, is a property of the line. We'll come back to that."
+],
+[
+"c08",
+"And where is that height? The comparison doesn't say. But strips do. Up to a wall at ten, they give about zero point one three nine."
+],
+[
+"c09",
+"And past ten? There, even the lid holds only e to the minus ten. That's less than zero point zero zero zero zero five. So we've found the number. And it was worth looking for, because we knew it was there."
+],
+[
+"c10",
+"It works the other way round, too. Take two plus the sine of x, all over x. It wiggles, and we know no formula for its area. But the sine never goes below minus one. So the top is never less than one."
+],
+[
+"c11",
+"So this curve never dips under one over x. And that one passes every mark. It pushes the upper one along. So there's no area."
+],
+[
+"c12",
+"But careful. One over x squared is finite. It lies under one over x, which is endless. It also lies under two over x squared, which holds two. So lying over something finite tells us nothing."
+],
+[
+"c13",
+"And lying under something endless tells us as little. Under one over x fits one over x squared, and that's finite. Half of one over x fits, too, and that's endless."
+],
+[
+"c14",
+"So only two cases decide. A finite lid above, or an endless floor below. And neither curve may go below zero."
+],
+[
+"d01",
+"A region behind a wall is an amount. So far we've asked, how much? Now we ask, where? A bat balances nearer to its thick end. But where exactly?"
+],
+[
+"d02",
+"Something easier first. A seesaw. On the left, one kilogram, three metres out. On the right, three kilograms, one metre out. And it lies still. One holds three. Why?"
+],
+[
+"d03",
+"Tip it a little. The two triangles have the same angles. So the far one sinks three times as far as the near one rises. One kilogram sinks three steps. Three kilograms rise one step."
+],
+[
+"d04",
+"Work is force times way. So the work we win on the left, is the work we spend on the right. And here's one fact of physics that we take as given. If a small tip wins only as much as it costs, nothing starts to move."
+],
+[
+"d05",
+"So it's not the weight alone that counts. It's the weight, times its distance from the support. That's its turning effect. And each kilogram is pulled down equally, so we can count in kilograms."
+],
+[
+"d06",
+"Now the rod. It's two metres long, thin and stiff. And it gets heavier along its way. At the left end, it has one kilogram for each metre. At the right end, three."
+],
+[
+"d07",
+"In between, at the place x, it's one plus x kilograms for each metre. That's called its density. It tells how much there is, for each metre, right at that place."
+],
+[
+"d08",
+"How heavy is the whole rod? A tiny piece, d x long, has the mass one plus x, times d x. That's a strip under the blue line. Together, from zero to two, it's four kilograms."
+],
+[
+"d09",
+"Where do we put the support? First guess, the middle. One metre. No. The right end goes down."
+],
+[
+"d10",
+"Second guess. The place with two kilograms on each side. We solve for it, and get about one point two four metres. But now the left end goes down!"
+],
+[
+"d11",
+"The two masses are equal. But the left half reaches out one point two four metres from the support. The right half, only zero point seven six. So the left one has the longer arm. Equal mass isn't balance."
+],
+[
+"d12",
+"So let's count what turns. The support stands at a place c. A piece at x is x minus c away from it. On the left, that's negative. On the right, positive. Its turning effect is this distance, times its mass."
+],
+[
+"d13",
+"For balance, all of it must add up to zero. Split the bracket. One part is place times mass. The other is c times mass, and c is the same for every piece. So place times mass, added up, equals c times the whole mass."
+],
+[
+"d14",
+"Now the numbers. Place times mass is x, plus x squared. From zero to two, that gives fourteen thirds. That's four times c. So c is seven sixths. About one point one seven metres. And the rod lies still."
+],
+[
+"d15",
+"There's only one such place. Place times mass, added up, over the whole mass. It's an average of all the places. Only, the heavy places count more."
+],
+[
+"d16",
+"And how much lies on each side now? About one point eight five kilograms on the left, and two point one five on the right. The lighter side holds the heavier one. Like the one kilogram on the seesaw."
+],
+[
+"e01",
+"A rod needs one number. A sheet of card can tip two ways, sideways, and front to back. At which point does it lie still on a pin?"
+],
+[
+"e02",
+"Here's our sheet. The region under x squared, from zero to one, cut out of card. The card is equally heavy everywhere. So its mass goes with its area, and that's one third."
+],
+[
+"e03",
+"Cut it into thin, upright strips. One strip by itself is a tiny, even rod. It's the same on both sides of its middle. So it balances there, half its height up."
+],
+[
+"e04",
+"We may swap it for a dot at that place, with the same mass. A piece above the middle turns the card a little more than the dot would. Its partner below turns it as much less. Together, strip and dot do the same."
+],
+[
+"e05",
+"Do that with all the strips. The sheet has become a row of dots, on the curve one half x squared. Tiny ones on the left, large ones on the right."
+],
+[
+"e06",
+"First, across. The dots drop straight down, onto a rod along the ground. Each one keeps its mass, x squared, d x, at the distance x. And that's the rod question."
+],
+[
+"e07",
+"Place times mass is x cubed. Added up from zero to one, it's one quarter. Over the whole mass, one third, that makes three quarters. There goes the first support."
+],
+[
+"e08",
+"Now upwards. The dots slide level, onto an upright rod. The same masses, but now at the height one half x squared. The product is one half, x to the four. Added up, one tenth. Over one third, three tenths."
+],
+[
+"e09",
+"From both supports, a thread runs back into the sheet. Where they cross, we put the pin. And the sheet lies still."
+],
+[
+"e10",
+"But couldn't it still tip along a slant? In a slanted tilt, each dot rises by its rise across, plus its rise up. If each of the two adds up to zero over the whole sheet, so does their sum. So two directions are enough."
+],
+[
+"e11",
+"Sometimes, a fold saves all the work. If a sheet folds onto itself, both halves turn equally. So the point lies on the fold. A disc has folds in every direction. They all meet in its centre."
+],
+[
+"e12",
+"Must the point lie inside the shape? No. A ring balances at its centre, and there's nothing there. A boomerang balances outside its card, too."
+],
+[
+"f01",
+"When we turned a region into a solid, each strip went round on its own circle, and swept a tube. Is there one circle that would do for all of them?"
+],
+[
+"f02",
+"Take a disc with radius one. Its centre is three away from the axis, so the disc never touches it. Turn it once round. It sweeps a ring, like a tyre. How much does the ring hold?"
+],
+[
+"f03",
+"A strip at the distance x goes round on a circle, two pi x long. So its tube holds two pi, times x, times the strip's area."
+],
+[
+"f04",
+"Add up all the tubes. Two pi sits in every one, so it comes out in front. What's left is distance, times area, added up. We've collected that before. It's what we did for the balance point."
+],
+[
+"f05",
+"And that sum is the balance point's distance, times the whole area. For the disc, the balance point is the centre. So, three times pi. Times two pi, that's six pi squared. About fifty-nine point two."
+],
+[
+"f06",
+"So here's our one circle. It's the way of the balance point. The volume is the area, times the length of that way."
+],
+[
+"f07",
+"Can we see it, too? Cut the ring open, and straighten it, tube by tube. The outer tubes are too long. The inner ones are too short."
+],
+[
+"f08",
+"Take two tubes, equally far from the middle circle, one inside, one outside. Their end faces are equal. And what one is too long, the other is too short. So the outer one hands it over. Now both are six pi long."
+],
+[
+"f09",
+"Pair by pair, it becomes a straight cylinder. The face is pi, and the length is six pi."
+],
+[
+"f10",
+"And it isn't only for discs. The balance point is the average distance. And the way round keeps in step with the distance. Twice as far out, twice as long. So the average distance gives the average way."
+],
+[
+"f11",
+"We can also run it backwards. A half disc, with its straight edge on the axis, sweeps a ball. We know the ball, it holds four thirds pi. The half disc has the area pi over two. So how far from the edge does it balance?"
+],
+[
+"f12",
+"We solve for it. Four, over three pi. About zero point four two four. And we didn't need an integral."
+],
+[
+"f13",
+"One warning. The shape mustn't lie across the axis. Put the axis through the middle of a disc. The balance point goes nowhere, so the rule says zero. But the disc sweeps a whole ball. Pieces beyond the axis counted as minus, and their solid is real."
+],
+[
+"g01",
+"Grains can stand for more than mass. They can stand for cases. Say, for waits. How likely is it that you wait exactly five minutes? Five, to every last decimal."
+],
+[
+"g02",
+"The chance is zero. Yet every wait takes some exact time. So something with chance zero happens, every time. How can that be?"
+],
+[
+"g03",
+"We need many waits. Ten thousand of them, drawn by a computer, from a rule that we choose. Each wait is a grain. It falls onto the time line, at its minute."
+],
+[
+"g04",
+"The rule is, waits without memory. However long you've waited, the rest is as uncertain as it was at the start. That's an assumption. Real queues can be different."
+],
+[
+"g05",
+"So those still waiting are always called at the same rate. Here, one fifth of them per minute. We call the share that's still waiting, S. At the start, S is one. And its slope is minus one fifth of S."
+],
+[
+"g06",
+"Then is a fifth of them gone after one minute? A little less. The rate is a fifth at each moment. But S shrinks during the minute, so fewer are left to call. It comes to about eighteen in a hundred."
+],
+[
+"g07",
+"Now divide the line into boxes, each one minute wide. About eighteen hundred grains land in the first. About fifteen hundred in the second. And so on, thinner and thinner."
+],
+[
+"g08",
+"But throw twice as many grains, and every bar is twice as tall. The waits are the same, only the picture grew. So we draw shares of the whole. Zero point one eight. Zero point one five."
+],
+[
+"g09",
+"Now slip a divider into every box. The grains stay where they fell. The first box splits into about nine hundred and fifty, and eight hundred and sixty. So the bars are only half as tall. Halve again and again, and the picture sinks to nothing."
+],
+[
+"g10",
+"But the waits haven't thinned out. Only the boxes have. So we divide each share by the width of its box. Share per minute. And the bars rise back to about their old height."
+],
+[
+"g11",
+"Now the height is no longer the share. The share is height times width, the area of the bar. And all the areas together are one. Everybody is counted once."
+],
+[
+"g12",
+"Make the boxes thinner still. And throw so many more grains, that every box we see still gets plenty. The ragged tops settle towards a curve. Which curve?"
+],
+[
+"g13",
+"For that, we need S. It starts at one, and its slope is minus one fifth of itself. Try e, to the minus t over five. At zero, that's one. And its slope is itself, times minus one fifth. It passes both tests."
+],
+[
+"g14",
+"Could another S pass as well? Multiply it by e, to the t over five. By the product rule, its slope has two parts. Minus one fifth of the product, and plus one fifth of it. They cancel."
+],
+[
+"g15",
+"So the slope is zero everywhere, and the product never changes. It starts at one, so it stays one. That leaves only one S. The one we tried."
+],
+[
+"g16",
+"And at each moment, a fifth of S is called, per minute. So the ragged tops settle on one fifth, of e to the minus t over five."
+],
+[
+"g17",
+"This is a density, like the rod's. There, it was kilograms for each metre. Here, it's the share for each minute. The area over a stretch is the share that falls into it. And that share is the chance."
+],
+[
+"g18",
+"So who's done after five minutes? Everybody, except those still waiting. That's one, minus e to the minus one. About zero point six three two. So about sixty-three waits in a hundred."
+],
+[
+"g19",
+"And the wall moves on, for ever. Those still waiting go to zero. So the area heads for one."
+],
+[
+"g20",
+"Now to the wait of exactly five. Between five and six minutes, there's zero point zero six seven. Between five and five point one, zero point zero zero seven three. Up to five point zero zero one, only zero point zero zero zero zero seven."
+],
+[
+"g21",
+"The strip loses its width, and with it, its area. At five alone, there's no width left. So the chance is zero. And it's the same for any other minute you name."
+],
+[
+"g22",
+"But the height didn't shrink. At five, it's still about zero point zero seven four for each minute. The height doesn't say how likely this point is. It says how crowded the neighbourhood is."
+],
+[
+"g23",
+"So chance zero doesn't mean impossible, here. It means that no fixed share of a long run hits that very point. Each grain lands somewhere. But no single point gets its own share of them."
+],
+[
+"g24",
+"And one more trap. A density can be higher than one. Isn't that an impossible chance? It would be, if it were a chance. But it's chance per minute. A box ten high, and a tenth of a minute wide, has the area one."
+],
+[
+"h01",
+"A whole curve is a lot to remember. If you had to name one number for the wait, which would you take?"
+],
+[
+"h02",
+"Let's cut the region out of card. It's tall on the left, and it gets long and thin on the right. Above it hangs a knife. Below it stands a support."
+],
+[
+"h03",
+"The knife looks for the place with half the area on each side. So half are still waiting. E to the minus t over five, is one half. That makes t five times the natural log of two. About three point four seven minutes."
+],
+[
+"h04",
+"Half of all waits are shorter than that, and half are longer. This place is called the median."
+],
+[
+"h05",
+"Now put the support there as well. The card tips to the right. Only a few waits are that long. But they lie far out, and that gives them long arms. So the support has to move on."
+],
+[
+"h06",
+"Where does it balance? We know that sum. Place times share, added up, over the whole share. And the whole share is one. So we need the area under t, times the density, out to a wall."
+],
+[
+"h07",
+"That's a product, so we trade. We take the slope of t, that's one. And we undo the density, that's minus e to the minus t over five. What's left to add up is only the plain exponential."
+],
+[
+"h08",
+"Up to the wall, that gives five, minus b plus five, times e to the minus b over five."
+],
+[
+"h09",
+"Now the wall moves on. b plus five grows, but the exponential shrinks faster, and wins. At a hundred minutes, the whole piece is less than a millionth. So the limit is five."
+],
+[
+"h10",
+"The balance point is called the mean. Here, it's five minutes. And that's the rate we put in, turned over. One fifth of a call per minute, five minutes per call."
+],
+[
+"h11",
+"Why aren't they the same place? Take the longest wait, and make it ten times as long. The median doesn't notice. There's still as much on each side. But the mean moves, because distance counts."
+],
+[
+"h12",
+"So which is the true average? If you want to add the waits up, take the mean. A hundred waits take about five hundred minutes. If you want a typical wait, and the tail is long, the median says more."
+],
+[
+"h13",
+"Now a shape with no long side. The bell again, but now e to the minus x squared over two. The same to the left, and to the right."
+],
+[
+"h14",
+"Why over two? It puts the bend in a handy place. The second slope is x squared minus one, times the bell. So the curve changes its bend at minus one, and at one. That distance is our unit of spread."
+],
+[
+"h15",
+"How much lies under it? There's no formula, so we need strips. And strips need walls. We put them at minus five, and five."
+],
+[
+"h16",
+"Do we lose anything outside? From five on, x squared is at least five x. So the bell lies under a lid, e to the minus five x over two. And that lid holds less than two millionths, on each side."
+],
+[
+"h17",
+"The strips give about two point five zero seven. We call the whole area W. What it is exactly, a later film will find. Now divide the bell by W, and the whole is one. It's a density."
+],
+[
+"h18",
+"So we can read chances from it. Within one unit of the middle, there are about sixty-eight point three in a hundred. Within two units, about ninety-five point four."
+],
+[
+"h19",
+"And its median and its mean? The fold halves the area. And across the fold, both halves turn equally. So here, both sit in the same place."
+],
+[
+"i01",
+"Go up from the Earth, and its pull gets weaker. But it never quite ends. So does it take endless work to get away?"
+],
+[
+"i02",
+"The pull sinks like one over the distance squared, counted from the Earth's centre. That's measured, and we take it as given. Let's count the distance in Earth radii. Then the ground is at one."
+],
+[
+"i03",
+"On the ground, one kilogram is pulled with about nine point eight two newtons. One Earth radius is about six point three seven million metres. Force times way makes about sixty-two point six million joules. That's what one unit of our area is worth."
+],
+[
+"i04",
+"And the whole endless area is one. So that's the full price for each kilogram, however far you go. Without the air, sixty-two point six million joules."
+],
+[
+"i05",
+"Half of it is already paid at two. That's one Earth radius above the ground. The other half lasts for all the rest of the way."
+],
+[
+"i06",
+"And if the pull sank only like one over the distance? Then every doubling of the distance would cost the same again. Whatever you bring, somewhere it's used up. Nothing could ever get away."
+],
+[
+"i07",
+"So everything here hangs on the wall. The two values mustn't jump over a break. Two open ends need two walls. And a lid only helps, if it's finite itself."
+],
+[
+"i08",
+"Now look at the first picture again, cut into doublings. One half. One quarter. One eighth. And so on. It never ends, and it comes to one."
+],
+[
+"i09",
+"But that's no longer an area. It's a list of numbers, being added for ever. When may we do that?"
+]
+]

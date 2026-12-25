@@ -1,0 +1,662 @@
+[
+[
+"a01",
+"A needle turns on a hillside. Pointing east, it reads seventy-five metres up, for each kilometre. Pointing north, a hundred metres down."
+],
+[
+"a02",
+"And everywhere in between, we can't read it yet. It sounds like a question for hikers. But a machine is waiting for the same answer."
+],
+[
+"a03",
+"A machine that writes text has settings. Think of them as knobs. One large machine, by its makers' own count, has about four hundred and five billion."
+],
+[
+"a04",
+"It gets better by turning them all a little, again and again. But which way should each one go?"
+],
+[
+"a05",
+"Try them one by one. Nudge a knob, see if it helps, go on to the next. Say, a thousandth of a second for each, which is far too kind."
+],
+[
+"a06",
+"One round would take almost thirteen years. For one single improvement. There has to be a way to know all directions at once."
+],
+[
+"a07",
+"So start with two knobs. Call them x and y. What the two of them do together, we show as height. That's our land again."
+],
+[
+"a08",
+"Here is somebody who goes neither east nor north. After t hours, she is t squared kilometres east of the stone that marks zero, and t kilometres north."
+],
+[
+"a09",
+"After one hour, she's at our place. At that moment she moves two kilometres an hour east, and one north. How fast does her height change?"
+],
+[
+"a10",
+"Freeze her speed, and give her a tenth of an hour. That's zero point two kilometres east, and zero point one north."
+],
+[
+"a11",
+"Close to our place, the land is almost a flat sheet. And on a flat sheet, changes add."
+],
+[
+"a12",
+"The step east brings seventy-five times zero point two. Fifteen metres up. The step north costs ten. Together, five metres up, in a tenth of an hour. That's fifty metres an hour."
+],
+[
+"a13",
+"But the land isn't flat, and her speed isn't frozen. Her true walk brings five point zero two metres. So it's a bit off."
+],
+[
+"a14",
+"Take less time. In a hundredth of an hour, the true rate is fifty point two three. In a thousandth, fifty point zero two. It closes in on fifty."
+],
+[
+"a15",
+"Why must the gap vanish? It's so many metres for each kilometre she walks. That part goes to zero, because the flat sheet fits here. Then times the kilometres she walks in an hour, and that stays near her speed."
+],
+[
+"a16",
+"So her height changes by the slope east, times her speed east, plus the slope north, times her speed north. Seventy-five times two, minus a hundred times one. Fifty."
+],
+[
+"a17",
+"But rates that drive each other are multiplied. Why do we add now? Along one route, we still multiply. Metres for each kilometre, times kilometres for each hour."
+],
+[
+"a18",
+"But here are two routes, side by side. Time moves x, and time moves y. Each brings its own share of height, and shares add."
+],
+[
+"a19",
+"Check it by another road. Put her path into the height rule, and only t is left. Seventy-five t to the fourth, minus twenty-five t to the sixth, minus fifty t squared. Its slope at one is three hundred, minus a hundred and fifty, minus a hundred. Fifty again."
+],
+[
+"b01",
+"Our walker had one clock. In a big machine, every number hangs on other numbers. And those hang on others again."
+],
+[
+"b02",
+"So let x and y have inputs too. We name our place by its distance r from the stone, and by the angle theta."
+],
+[
+"b03",
+"Then x is r times the cosine of theta. And y is r times the sine. We hold r still, and turn. How does the height change, for each radian?"
+],
+[
+"b04",
+"Draw who uses whom. On top, the height z. It uses x and y. Both of them use r and theta. On every line we write its rate."
+],
+[
+"b05",
+"The two upper rates we know. For the lower ones, turn the arm a little. The tip moves square to the arm. From here, that's west by one for each radian, and north by one."
+],
+[
+"b06",
+"The slopes of cosine and sine say the same. For x, minus r sine theta, which is minus y. For y, r cosine theta, which is x. Here, minus one, and one."
+],
+[
+"b07",
+"Now follow one route only. Theta moves x, and x moves z. Seventy-five times minus one. Minus seventy-five."
+],
+[
+"b08",
+"Then try it on the land. Turn by a hundredth of a radian. We should lose about three quarters of a metre. We lose about one and three quarters."
+],
+[
+"b09",
+"We forgot that y moved too. The other route brings minus a hundred, times one. Add both. Minus a hundred and seventy-five metres for each radian."
+],
+[
+"b10",
+"The map shows why both are bad news. The turn carries us west, and here west is down. It carries us north, and north is down too."
+],
+[
+"b11",
+"Why may we use the walker's rule at all? Because r is frozen. One thing moves. So theta is her clock, and the arc is her path. And as before, a flat sheet has to fit, and each lower rule has to have its slope."
+],
+[
+"b12",
+"We could freeze theta instead, and pull r. Same web, two other routes. Straight away from the stone, it's down by almost eighteen metres for each kilometre."
+],
+[
+"b13",
+"Now one layer more. A clock turns the arm, by two radians an hour. How fast does the height change by the clock?"
+],
+[
+"b14",
+"Two routes lead up from the clock. One over x. Minus seventy-five, times two. One over y. Minus a hundred, times two. Together, minus three hundred and fifty metres an hour."
+],
+[
+"b15",
+"Both use the lowest line. Isn't it counted twice then? It belongs to two routes, and a change really flows through it for both. Each route is counted once."
+],
+[
+"b16",
+"But we can save work. Start from the top. Minus seventy-five and minus a hundred meet at theta. Add them there. Then carry one number down the shared line. Minus a hundred and seventy-five, times two. The same result, with one multiplication less."
+],
+[
+"b17",
+"One multiplication. That sounds like nothing. In a web with billions of lines, it will be everything. Keep this picture."
+],
+[
+"c01",
+"Two shares that add can also cancel. Then the height doesn't change at all. So is there a way across this hill, without going up or down?"
+],
+[
+"c02",
+"There is. The contour through our place. It joins the points at height zero. But nobody gave us a formula with y alone on one side. So which way does it run?"
+],
+[
+"c03",
+"Start on the flat sheet. One step east, and we've won seventy-five. That has to be lost again. North loses a hundred for each kilometre."
+],
+[
+"c04",
+"So four steps east win three hundred. Three steps north lose three hundred. Three up for four across. The slope on the map should be three quarters."
+],
+[
+"c05",
+"Try it on the real hill. Half a kilometre east, and three eighths north. She ends up ten metres too low."
+],
+[
+"c06",
+"Now a fifth of that walk. She's only zero point three metres too low. The walk is five times shorter, and the miss is over thirty times smaller. So in close, the direction is right."
+],
+[
+"c07",
+"Now with signs. Going one across, y changes by the slope. So seventy-five, times one, plus minus a hundred, times the slope, must be zero."
+],
+[
+"c08",
+"The same for any rule with two inputs, held at one fixed value. We call it capital F. Here it is no antiderivative, only a name."
+],
+[
+"c09",
+"Take the first share to the other side, and divide. The slope of the curve is minus, the slope of F in x, over the slope of F in y. We may divide only where the lower one isn't zero."
+],
+[
+"c10",
+"Why a minus, when we found plus three quarters? One step has to undo the other. Here, one of the slopes was already negative. So two minuses meet."
+],
+[
+"c11",
+"One thing we take on trust. Where the slopes are continuous, and the lower one isn't zero, the contour near the place really is the graph of a function, with a slope."
+],
+[
+"c12",
+"Now walk the loop, to its east end. Three kilometres out. There the northward slope is zero. A step north pays nothing back."
+],
+[
+"c13",
+"So our rule would divide by zero. And the map shows what that means. The contour stands upright here. No number is its slope."
+],
+[
+"c14",
+"And at the stone, both slopes are zero. Zero over zero picks no answer. And rightly so. Here the contour crosses itself, and runs in two directions at once."
+],
+[
+"d01",
+"We can rise with a walker, and stay level with her. Now the needle, in full. How steep is it, in any direction we like?"
+],
+[
+"d02",
+"A glass wall stands on the needle, and turns with it. It cuts the hill along that line. Beside it, we lay the cut down flat, and measure its slope."
+],
+[
+"d03",
+"Take a direction. Four east, three south. As an arrow, four and minus three. Put it in, like a speed. Seventy-five times four, plus a hundred times three. Six hundred."
+],
+[
+"d04",
+"But the wall says a hundred and twenty. We're five times too high. What went wrong?"
+],
+[
+"d05",
+"The arrow is five long. Read as a speed, that's a walker who does five kilometres in an hour. We counted her metres for each hour. The wall counts metres for each kilometre."
+],
+[
+"d06",
+"So cut the arrow down to length one. Zero point eight, and minus zero point six. Now it says sixty, plus sixty. A hundred and twenty. The wall agrees."
+],
+[
+"d07",
+"So that's the rule. Take a direction of length one. Slope east, times its part east, plus slope north, times its part north. She is our walker again, at one kilometre an hour."
+],
+[
+"d08",
+"Now let the needle go all the way round, and write down its slope. Seventy-five in the east. Up to here, zero. Then minus a hundred in the north."
+],
+[
+"d09",
+"It draws a wave. Zero twice, in two opposite directions. Those are the two ways along the contour. Highest once, and lowest once."
+],
+[
+"d10",
+"Set each direction beside its opposite. A hundred and twenty, and minus a hundred and twenty. Turn round, and both parts change their sign. So uphill one way is downhill the other, by the same amount."
+],
+[
+"d11",
+"Do two slopes always give all the others? Where a flat sheet fits, yes. Without one, nothing is promised. Think of the slanted ridge. Both slopes were zero there, and still the diagonal climbed."
+],
+[
+"e01",
+"Endlessly many directions. And every slope came from the same two numbers. So perhaps they belong together."
+],
+[
+"e02",
+"Multiply the matching parts, and add. We've seen that sum before. It's the dot product of two arrows. One of them is the direction. Then what is the other one?"
+],
+[
+"e03",
+"Seventy-five, and minus a hundred. Read it as an arrow. Seventy-five east, a hundred south."
+],
+[
+"e04",
+"It's called the gradient. Its sign is a triangle standing on its tip, called nabla. It holds one slope for each input."
+],
+[
+"e05",
+"But where does this arrow live? It's tempting to stand it on the hillside, pointing out of the ground, or up along the slope."
+],
+[
+"e06",
+"Count its parts. One east, one north. There is no third number that says up. So it can't leave the map. Its tail stays at our place, and the arrow swings down, flat."
+],
+[
+"e07",
+"Now let the needle turn again. The gradient lies still, and drops its square shadow on the needle's line. The shadow's length, with its sign, is the slope."
+],
+[
+"e08",
+"At four east, three south, a hundred and twenty. Along the contour, nothing. North, minus a hundred, because the shadow falls on the other side."
+],
+[
+"e09",
+"How long is it on the map, then? As long as we choose to draw it. Its length isn't kilometres. It's metres of height, for each kilometre walked. So we pick a scale, and keep it."
+],
+[
+"e10",
+"Every place has its own two slopes. So every place has its own arrow. At the top, there's only a dot. At the stone too. Both slopes are zero there."
+],
+[
+"f01",
+"One arrow holds all the slopes. We want the best of them. Which way is up?"
+],
+[
+"f02",
+"A good guess is, straight towards the top. From here that's southeast. We point the needle there, and read a hundred and twenty-three point seven."
+],
+[
+"f03",
+"That's a lot. But nudge the needle a little further south, and the number still grows. So that wasn't the steepest way."
+],
+[
+"f04",
+"When is the shadow longest? When the needle lies on the arrow itself. A shadow is the arrow's length, times the cosine of the angle between. And a cosine is never above one. It's one only when there's no angle left."
+],
+[
+"f05",
+"So the gradient itself points the steepest way up. And its length says how steep. Here that's a hundred and twenty-five metres, for each kilometre. No direction beats it."
+],
+[
+"f06",
+"Turn the needle right round, and it's minus a hundred and twenty-five. The steepest way down. Set it square, and it's zero."
+],
+[
+"f07",
+"One thing we needed on the way. East and north are measured in the same unit. Otherwise, a length and an angle on this map would mean nothing."
+],
+[
+"f08",
+"Now stand one kilometre north of the stone. The top is far away, to the southeast. Head for it, and the slope is about forty-five."
+],
+[
+"f09",
+"But the gradient here says zero, and minus a hundred. Straight south. More than twice as steep, and past the top by two kilometres."
+],
+[
+"f10",
+"Why doesn't it point at the top? Because it knows only the ground under our feet. The top is news from far away."
+],
+[
+"f11",
+"Still, go back to our place, and follow it. Read the arrow, take a small step, and read again. The path bends, and it does arrive at the top. But never in a straight line."
+],
+[
+"g01",
+"Look at the whole map. Every arrow meets its contour in a square corner. But we drew the contours by height, and the arrows from two slopes. Can that be chance?"
+],
+[
+"g02",
+"Take our own contour, the one at height zero. The walker follows it. Its slope here was three quarters. So her velocity points four east, three north."
+],
+[
+"g03",
+"Dot it with the gradient. Seventy-five times four, minus a hundred times three. Zero. And a dot product of zero, between two arrows, is a right angle."
+],
+[
+"g04",
+"And it had to be zero. Gradient, dot velocity, is how fast her height changes. That's the walker's rule, written with arrows. On a contour, her height doesn't change."
+],
+[
+"g05",
+"You can see it too, up close. Go in at our place. The contours turn into straight lines, side by side."
+],
+[
+"g06",
+"We want twenty metres more. The shortest way to the next line goes straight across. That takes zero point one six kilometres. Due east, it takes about zero point two seven. The shortest way is the steepest one."
+],
+[
+"g07",
+"Now squeeze the map from one side. The arrows lean, the contours lean, and the right angle is gone."
+],
+[
+"g08",
+"Back to equal scales, and it's back. A right angle can only be seen where both axes have the same scale. On the hill, seen at a slant, it looks crooked for the same reason."
+],
+[
+"g09",
+"And at the stone, where the contour crosses itself? There the gradient is zero. An arrow of no length has no direction. So there, the rule says nothing."
+],
+[
+"h01",
+"Our flat sheet always came from a height rule. But try to lay one against a ball. Over one place on the floor, the ball has a top and a bottom. That's two heights."
+],
+[
+"h02",
+"We could take only the upper half, with a square root. Then at the widest ring, the ball's side stands upright. No slope there, and no sheet from two rods."
+],
+[
+"h03",
+"So leave the height rule. This ball is all points, where x squared, plus y squared, plus z squared, is forty-nine. Here z is an input too, as with the heater in the dark room. So now it's red."
+],
+[
+"h04",
+"First with one input fewer. The circle, x squared plus y squared is forty-nine. That's a level curve on the floor. So its gradient, two x and two y, stands square on it."
+],
+[
+"h05",
+"Now the third input grows out of the floor. The circle swells into the ball. The arrow gets a third part, two z, and lifts."
+],
+[
+"h06",
+"At the point two, three, six, that makes four, six, twelve. Is it still square to the skin?"
+],
+[
+"h07",
+"Send out walkers. Many paths on the skin run through this point. Each has its velocity there. Together, these arrows fill something flat."
+],
+[
+"h08",
+"On the ball you can see it. Two of its widest circles cross here, and their two arrows span a flat sheet. That it's so on every such surface, where the gradient isn't zero, we take on trust."
+],
+[
+"h09",
+"And now the old reason works again. Along every path, the value stays forty-nine. So its rate is zero. And that rate is gradient, dot velocity. Three routes now, instead of two."
+],
+[
+"h10",
+"Take one velocity. Three, minus two, zero. Four times three, minus six times two. Zero. Take another. Zero, two, minus one. Twelve, minus twelve. Zero. One arrow, square to all of them."
+],
+[
+"h11",
+"An arrow that stands square on a sheet gives the sheet its equation. We know that from planes. Four, times x minus two, plus six, times y minus three, plus twelve, times z minus six, is zero."
+],
+[
+"h12",
+"Open the brackets, and halve it. Two x, plus three y, plus six z, is forty-nine. That's the flat sheet against the ball."
+],
+[
+"h13",
+"But now an arrow does stand on the surface. Didn't we say it lies on the map? It always lies among the inputs."
+],
+[
+"h14",
+"The hill has two inputs, and those are the map. For the ball, all three directions are inputs. So its arrow has the whole room."
+],
+[
+"h15",
+"Even our land fits in. Write it as, height rule minus z, is zero. Then its gradient at our place is seventy-five, minus a hundred, minus one."
+],
+[
+"h16",
+"Out comes the flat sheet we already had. Only, here we don't draw a square corner. The land's height is in metres, and its map in kilometres."
+],
+[
+"i01",
+"We know the steepest way up. The machine wants the opposite. Its height would be its mistakes. So it wants down."
+],
+[
+"i02",
+"Here's a valley, in bare numbers. The value is x squared, plus two y squared. We start at three, one. The value there is eleven."
+],
+[
+"i03",
+"And now, fog. She sees nothing but the ground under her feet. No valley, no bottom. All she has is the gradient, wherever she stands."
+],
+[
+"i04",
+"Here it is two x, and four y. So, six and four. That's the steepest way up. She turns round. Minus six, minus four."
+],
+[
+"i05",
+"But how far? The arrow is about seven point two long. That's a steepness, though. It isn't a distance. Walked in full, it throws her across the valley, up to twenty-seven."
+],
+[
+"i06",
+"So we have to choose. Take a tenth of the arrow. The step is minus zero point six, minus zero point four. This tenth is called the step size."
+],
+[
+"i07",
+"She lands at two point four, zero point six. The value is six point four eight. The flat sheet had promised five point eight. Not exact. But down."
+],
+[
+"i08",
+"Feel again. Now the arrow is four point eight, two point four. Again a tenth, against it. Three point nine five. Then two point four five. Then one point five four."
+],
+[
+"i09",
+"The steps get shorter by themselves. The ground gets flatter, so the arrow gets shorter, and a tenth of it too."
+],
+[
+"i10",
+"Why must it go down? Against the gradient, the slope is minus its length. The lowest there is. And for a small enough step, the flat sheet decides. So as long as the gradient isn't zero, the value falls."
+],
+[
+"i11",
+"Lift the fog. Each step sets out square to its contour. And the track bends, towards the bottom."
+],
+[
+"i12",
+"Why not set both slopes to zero, and solve? Here, that works at once. Two x is zero, four y is zero. The bottom is at zero, zero, since squares never go below that."
+],
+[
+"i13",
+"With a million inputs, all tangled together, there's no hope of solving that by hand or by formula. But feeling the slope, and stepping against it, still works."
+],
+[
+"j01",
+"Four steps, and we're still not down. So why not take bigger ones? Let's call the step size s, and try."
+],
+[
+"j02",
+"One step takes x to x, minus s times two x. Pull out the x. That's x, times one minus two s. In the same way, y becomes y, times one minus four s."
+],
+[
+"j03",
+"So every step is a multiplication. All that counts is the factor. And y has the riskier one, since four s takes away more than two s. We watch y alone, on a strip."
+],
+[
+"j04",
+"With a tenth, y keeps zero point six each time. It shrinks, and settles down."
+],
+[
+"j05",
+"With one half, the factor is minus one. She jumps to the other wall. Then back. And so on, for ever, never any lower."
+],
+[
+"j06",
+"With zero point six, it's minus one point four. One. Minus one point four. One point nine six. Minus two point seven four. Every step was aimed downhill, and she climbs out of the valley."
+],
+[
+"j07",
+"How can that be? The gradient is true at the place where she stands. A long step lands where the slope is another one. Here, on the far side, it's the opposite."
+],
+[
+"j08",
+"A factor only makes things smaller when it lies between minus one and one. For y, that means a step size between zero and one half. x would allow up to one. Another valley has another limit."
+],
+[
+"j09",
+"Then take a tiny one, and be safe? With one hundredth, look at x. It keeps ninety-eight percent each time. After a hundred steps, it has come from three down to zero point four. That's a crawl."
+],
+[
+"j10",
+"It gets worse. Squeeze the valley until it's narrow. x squared, plus a hundred y squared."
+],
+[
+"j11",
+"Now the factor for y is one minus two hundred s. So the step size must stay below one hundredth. Any bigger, and she's thrown out, sideways."
+],
+[
+"j12",
+"Take a little less than that, zero point zero zero nine. Then x keeps more than ninety-eight percent each step. The steep side sets the pace, and the flat side has to wait."
+],
+[
+"j13",
+"And will she find the deepest valley? Nobody promises that. If she comes to rest, the ground there is flat. That can be a side valley. Rarely, it can even be a pass."
+],
+[
+"k01",
+"Back to the wall of knobs. We can now do what it needs. Let's build the smallest machine that learns."
+],
+[
+"k02",
+"We give it three examples. One goes with two. Two goes with three. Three goes with five."
+],
+[
+"k03",
+"The machine has two knobs, w and b. Give it a number, and it answers w times that number, plus b. So its answers lie on a straight line."
+],
+[
+"k04",
+"Careful, the roles have changed. The examples are fixed. x is no longer something we turn. The inputs are now the knobs. So w and b are red."
+],
+[
+"k05",
+"So we draw a second map. Across, w. Up, b. One place on this map is one setting of the knobs. And that's one whole line on the left."
+],
+[
+"k06",
+"Start with both at zero. The line lies on the floor. It misses by minus two, minus three, minus five. That's the answer, minus what we wanted."
+],
+[
+"k07",
+"One number for the whole mistake. Square the misses, so none of them can cancel another, and add. Four, nine, twenty-five. Thirty-eight. That's our choice. One could choose otherwise."
+],
+[
+"k08",
+"Now every setting has its mistake. That's a valley over the knobs. And in this fog, we ask for the gradient. How does the mistake change, with each knob?"
+],
+[
+"k09",
+"Draw the web. The knobs move the misses. The misses move the mistake. And we go through it from the top down, as we did with the clock."
+],
+[
+"k10",
+"Each miss was squared. The slope of a square is twice the number inside. So each miss sends back twice itself. Minus four, minus six, minus ten."
+],
+[
+"k11",
+"Now to b. Turn b by a bit, and every miss grows by that same bit. So the rate is one. The three arrive as they are, and add. Minus twenty."
+],
+[
+"k12",
+"And to w. It is multiplied by the example's number. So the first share counts once, the second twice, the third three times. Minus four, minus twelve, minus thirty. Together, minus forty-six."
+],
+[
+"k13",
+"Three numbers came down from the top, and they served both knobs. There's the gradient. Minus forty-six, minus twenty. It points to more mistakes. So we go against it."
+],
+[
+"k14",
+"Step size, one hundredth. w goes to zero point four six, b to zero point two. The point moves on the map. And on the left, the line swings up."
+],
+[
+"k15",
+"The mistake falls from thirty-eight to seventeen. Once more, seven point seven. After ten steps, it's zero point two zero six."
+],
+[
+"k16",
+"After a hundred steps, zero point one seven four. It has turned into a crawl. We know why. It's in a long, narrow valley."
+],
+[
+"k17",
+"It creeps towards w is one and a half, b is one third. The mistake there is one sixth. But is that the lowest place of all?"
+],
+[
+"k18",
+"Sort the mistake into squares. One sixth, plus twice the square of w minus one and a half, plus three times the square of two w plus b, minus ten thirds."
+],
+[
+"k19",
+"It's the same rule, only regrouped. Test it with both knobs at zero. One sixth, four and a half, and thirty-three and a third. Thirty-eight."
+],
+[
+"k20",
+"A square is never below zero. And at our place, both squares are zero. So one sixth is the least there is. It isn't zero, because no straight line meets all three dots."
+],
+[
+"k21",
+"And if we're impatient? Both knobs back to zero. Step size, zero point zero seven. Sixty-seven. A hundred and eighteen. Two hundred and nine. The steps are too long for this ditch. The line whips up and down, and the machine gets worse by learning."
+],
+[
+"k22",
+"Now light up the whole wall. One run forwards, through the web, gives the mistake. One sweep backwards gives the slope for every knob."
+],
+[
+"k23",
+"Where routes meet, their shares are added, and go on as one number. Like at theta, with the clock. So the sweep uses every line only once. It costs about as much as a few runs. Not four hundred and five billion."
+],
+[
+"k24",
+"Then every knob turns at once. Each one against its own slope. That's what we were looking for. All directions, together."
+],
+[
+"k25",
+"A large machine takes a small portion of its examples at a time. So its gradient is an estimate. And its ground isn't one bowl. Nobody promises it the deepest place."
+],
+[
+"k26",
+"So does it understand? What we've seen is a number getting smaller, on the examples it was given. Ask our small one for four, and it says about six point three three."
+],
+[
+"k27",
+"Is that right? The three examples can't tell. A small mistake on what it has seen, is no proof for what it hasn't."
+],
+[
+"k28",
+"The same few steps fit a curve to measurements, and train a machine that tells pictures apart. Measure the mistake, feel the slope, step against it."
+],
+[
+"k29",
+"But it all hangs on the slope. Let's go back to our land, one last time. A walker stands one kilometre north of the stone, and wants up."
+],
+[
+"k30",
+"She feels the steepest way, and follows it. Straight south. Fifty metres of climbing. Then she's at the stone. And the gradient is zero."
+],
+[
+"k31",
+"No direction calls her any more. So she stops. The ground is flat. Her height is zero."
+],
+[
+"k32",
+"But the top is a hundred metres high, two kilometres away. She did everything right. So what is this place?"
+]
+]

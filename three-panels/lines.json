@@ -1,0 +1,894 @@
+[
+[
+"a01",
+"Two cameras watch one road, three kilometres apart. A car goes past the first at ninety. The limit is a hundred and ten."
+],
+[
+"a02",
+"A minute and a half later, it goes past the second. Ninety again. So nobody saw it drive too fast."
+],
+[
+"a03",
+"And yet, these two cameras can prove that somewhere in between, it did. How can they know what no one watched?"
+],
+[
+"a04",
+"We can find the slope of every formula we know, wherever it has one. Now we ask what a slope can tell. About the car, and first, about a road over a hill."
+],
+[
+"a05",
+"We draw that hill from an empty frame. Across, kilometres east of the start, measured on the map. Upwards, metres above the start."
+],
+[
+"a06",
+"The rule is seventy-five x squared, minus twenty-five x cubed. It's a smooth stand-in for a real road."
+],
+[
+"a07",
+"At one kilometre, seventy-five minus twenty-five. A post fifty metres tall. Its tip is our first dot. One kilometre east, fifty metres up."
+],
+[
+"a08",
+"At two, the post is a hundred. At zero and at three, it has no height at all."
+],
+[
+"a09",
+"May we join the dots with a ruler? Halfway to one, the ruler says twenty-five. The rule says fifteen point six. So we need more posts."
+],
+[
+"a10",
+"Halves go in, then tenths. And the tips close up into a road."
+],
+[
+"a11",
+"The throw had an arch, too. But there, across was time, and the ball never went sideways. Here, across is a place. So this one time, the graph does look like the thing."
+],
+[
+"a12",
+"Only not in its true shape. We squeezed three thousand metres into this width. Drawn with equal scales, the hill is nearly flat."
+],
+[
+"a13",
+"Now go in close, at two. A level line lies on the road, at a hundred metres. Nothing near here gets above it. So this is the highest place!"
+],
+[
+"a14",
+"Is it? Pull back. West of the start, the same rule goes on for one and a half kilometres. And there, the land stands at two hundred and fifty-three."
+],
+[
+"a15",
+"So lay a frame on the red line. From zero to three, the greatest height is a hundred. Pull its left end out to the west, and it's two hundred and fifty-three."
+],
+[
+"a16",
+"The road didn't change. Only the stretch did. So, \"the highest\", always means, the highest on this stretch. Until we name the stretch, the question isn't finished."
+],
+[
+"a17",
+"The top at two still has something of its own. It beats its neighbours. That's called a peak, here. Books say, a local maximum."
+],
+[
+"a18",
+"And keep two things apart. Two is the place. A hundred metres is the value. The lowest value, zero, is even taken at two places."
+],
+[
+"b01",
+"Before we hunt for a highest place, one question. Is there always one?"
+],
+[
+"b02",
+"Take the climb from zero to two. And pull the last post out. Every place before two belongs to us. Two itself doesn't."
+],
+[
+"b03",
+"Now name a highest place. One point nine? About ninety-nine point three metres. But one point nine nine is higher. And one point nine nine nine is higher again."
+],
+[
+"b04",
+"Whoever names a place, is beaten by the next. We come as close to a hundred as we like, and never take it."
+],
+[
+"b05",
+"But isn't it ninety-nine point nine nine nine, for ever? With endless nines, no gap to a hundred is left. So that number is a hundred. And no place here has it."
+],
+[
+"b06",
+"Put the post back, and the search is over. An end that belongs, can't be slipped past."
+],
+[
+"b07",
+"There are other ways to have no highest place. One over x, close beside zero. Ten, at a tenth. A hundred, at a hundredth. It runs past every bound."
+],
+[
+"b08",
+"Or a jump. The road climbs towards a hundred, and exactly at two, the ground lies at fifty. Both ends are there. The top is missed."
+],
+[
+"b09",
+"Or a road without a far end, climbing for ever towards a hundred."
+],
+[
+"b10",
+"Now forbid all of that. Both ends belong, the stretch is finite, and the road has no break. Then there is a highest place. And we can show it, for any such road."
+],
+[
+"b11",
+"Cut the stretch in half. We want to keep a half that reaches as high as the whole. Whatever place you name in the whole, this half has one at least as high."
+],
+[
+"b12",
+"Is there always such a half? If the left one fails, then some place on the right beats everything on the left. So the right one will do."
+],
+[
+"b13",
+"Now cut the half in half, and again, and again. The box closes in on one single place."
+],
+[
+"b14",
+"Could anywhere else be higher than here? Suppose it is. Draw a level line, at that greater height."
+],
+[
+"b15",
+"Without a break, all the road close to our place still lies below that line. And one of our small boxes fits completely in there."
+],
+[
+"b16",
+"But we kept each box, because it reaches as high as anything. This one doesn't reach the line. That can't be. So nothing is higher than here."
+],
+[
+"b17",
+"Turn the picture upside down, and you get a lowest place, too. It's a promise, not a ban. Where a condition is missing, there may still be a highest place. It's only not sure."
+],
+[
+"c01",
+"So our road has a highest place. From one and a half west, to three east, both ends included. But where? The stretch has endlessly many places."
+],
+[
+"c02",
+"Try a table, every three hundred metres. Between zero and three, the best row says, ninety-nine point two, at two point one. The top fell between two rows."
+],
+[
+"c03",
+"A finer table can miss it, too. So let's stand on the summit, and ask what's special here."
+],
+[
+"c04",
+"Join it to a neighbour, a tenth to the left. The line climbs to us, with slope seven and a quarter. To a neighbour on the right, it falls. Minus seven and three quarters."
+],
+[
+"c05",
+"Move the neighbours closer. On the left, no line can fall, for nobody there is higher. On the right, no line can climb."
+],
+[
+"c06",
+"At the peak, the slope is one number, and both sides head for it. From the left, it can't be below zero. From the right, it can't be above. Only zero is left."
+],
+[
+"c07",
+"To use that, we need the slope at every place. So the second panel lights up. The same red line. Upwards, slope, in metres per kilometre."
+],
+[
+"c08",
+"The thread walks along, and drops the slope's number down. Seventy-five, at one. Zero, at two. Minus two hundred and twenty-five, at three."
+],
+[
+"c09",
+"The dots join to a hundred and fifty x, minus seventy-five x squared. Pull out what they share. Seventy-five x, times two minus x. That's zero at zero and at two, and nowhere else."
+],
+[
+"c10",
+"So every other place inside can go dark. It has a slope, and the slope isn't zero. It can't be the highest, and it can't be the lowest."
+],
+[
+"c11",
+"But the ends are different. An end has neighbours on one side only. So nothing squeezes its slope, and we keep both ends."
+],
+[
+"c12",
+"Four places are left, out of endlessly many. Two hundred and fifty-three. Zero. A hundred. And zero. Now we can read off the greatest value, and the least."
+],
+[
+"c13",
+"So does slope zero mean, peak or valley? No. Look at x cubed, at zero. The slope is zero, and the curve climbs right on."
+],
+[
+"c14",
+"And here is the size of x. Its lowest point is a corner. There's no slope there at all. So such places go on the list, as well."
+],
+[
+"c15",
+"Slope zero, or no slope. Such a place is a candidate. It may be a peak, or a valley, or neither. Books say, critical point."
+],
+[
+"c16",
+"The arrow points one way only. A peak or a valley inside, makes a candidate. A candidate makes no promise."
+],
+[
+"d01",
+"That was a slope at one place. The cameras ask about a whole stretch. So here's a first question about a stretch."
+],
+[
+"d02",
+"Our road starts at zero metres, and comes back to zero. In between, at two, it's level. From minus one to two, it goes from a hundred to a hundred. Level again, down in the valley."
+],
+[
+"d03",
+"The thrown ball is fifteen metres up after one second, and again after three. In between, at two seconds, its speed is zero."
+],
+[
+"d04",
+"Is that luck, or must it be so? Take away the formula. Two pins at one height, and any curve between them, like a wire."
+],
+[
+"d05",
+"It may not break. And it has a slope at every place inside. That's all we ask."
+],
+[
+"d06",
+"Push it up, push it down, push it into waves. It always has a highest place, and a lowest. We know that now. And if one of them lies inside, the slope there is zero."
+],
+[
+"d07",
+"And if neither lies inside? Then both lie at the pins. But the pins have the same height. So the highest is as high as the lowest. The wire is straight, and level everywhere."
+],
+[
+"d08",
+"Endless little wiggles don't help either. We only used the highest place and the lowest, not the shape."
+],
+[
+"d09",
+"Can we cheat? With a corner, yes. The slope is minus one, then one, and never zero."
+],
+[
+"d10",
+"And with a jump. The wire climbs all the way, and only falls back at the last pin. So we do need both. No break, and a slope at every place inside."
+],
+[
+"e01",
+"Now back to the car. It didn't come back to where it began. So why should that help?"
+],
+[
+"e02",
+"We need a new graph. Across is time, in minutes. Up is how far the car has come, in kilometres. This isn't a hill. The car's road is flat."
+],
+[
+"e03",
+"The cameras give us two dots. Zero minutes, zero kilometres. One and a half minutes, three kilometres."
+],
+[
+"e04",
+"The line through them has slope two. Two kilometres a minute, or a hundred and twenty an hour. That's the average."
+],
+[
+"e05",
+"But is an average ever really driven? Nobody saw a hundred and twenty. Both cameras saw ninety."
+],
+[
+"e06",
+"Send a second car along, that drives evenly, on this line. Now ask only for the lead. How far is our car in front, or behind?"
+],
+[
+"e07",
+"In the picture, we take the line's height away from the curve's height, at every moment. The line sinks until it's level. And the curve comes down with it."
+],
+[
+"e08",
+"At the start, the lead is zero. At the end, it's zero again. Two pins at one height. It's the wire!"
+],
+[
+"e09",
+"So somewhere, the lead is level. Its slope is our speed, minus the even speed. If that's zero, neither car gains on the other. Both are equally fast."
+],
+[
+"e10",
+"Put the line back in. Where the lead was level, our curve now runs parallel to the line. A hundred and twenty. Driven, by our car, at that instant."
+],
+[
+"e11",
+"So that's how they know. The car has a speed at every instant, and its place doesn't jump. Then, whatever the driver did, some instant had exactly the average speed. And that was too fast."
+],
+[
+"e12",
+"In this drive, it happens twice, after about nineteen seconds, and seventy-one. In the middle, it even does a hundred and thirty-five. But the cameras can't tell us when. Only that it happened."
+],
+[
+"e13",
+"Even ninety-eight seconds would be proof. At a hundred and ten, three kilometres take a little more than that."
+],
+[
+"e14",
+"Now for any curve. It runs from a to b, without a break, both ends included, with a slope at every place between. The line through its ends has a slope, rise over step."
+],
+[
+"e15",
+"Then for some place c between them, f prime of c, is f of b minus f of a, over b minus a. Somewhere, the slope is the average."
+],
+[
+"e16",
+"Books call this the mean value theorem. Mean is another word for average, there. It has nothing to do with meaning."
+],
+[
+"e17",
+"Try x cubed, from zero to two. The average slope is eight over two, so four. The slope is three x squared. That's four, when x is two over the root of three. About one point one five five."
+],
+[
+"e18",
+"And our hill, from zero to two. A hundred metres on two kilometres, so fifty on average. The road has that slope twice. At about zero point four two, and one point five eight."
+],
+[
+"e19",
+"Can a car escape? Drive forty-five seconds at ninety, and then, at once, a hundred and fifty. Three kilometres, and never a hundred and twenty. But the graph has a corner. No real car changes its speed in no time."
+],
+[
+"f01",
+"Somewhere, sounds weak. But suppose we know something about the slope at every place. Then we know it at that place, too."
+],
+[
+"f02",
+"Here's the smallest case. Below, the slope is zero, along the whole stretch. Above, we know one single dot, at height one. What can the curve do?"
+],
+[
+"f03",
+"Let it try to reach two. Join the two dots. That line climbs. So somewhere between them, the curve would need the same slope."
+],
+[
+"f04",
+"But below, there's only zero. It's not allowed. The second dot is pushed back, down to one."
+],
+[
+"f05",
+"Try any other place, near or far, up or down. The same refusal. So the curve is one level line."
+],
+[
+"f06",
+"Slope zero is flat, isn't that plain? Watch. One on the left, five on the right, and nothing in between. The slope is zero wherever there's a curve. And still, there are two heights."
+],
+[
+"f07",
+"So it needs a stretch in one piece. Only then can we join any two places, and find the average between them."
+],
+[
+"f08",
+"Now a second road, eight metres above ours. In the slope panel, nothing moves. A number added on has no slope."
+],
+[
+"f09",
+"Turn that round. We know only that two roads have the same slope, at every place. Take one from the other. The gap between them has slope zero, everywhere. So the gap never changes."
+],
+[
+"f10",
+"So the slope panel fixes the whole road, except for one thing. How high it hangs."
+],
+[
+"g01",
+"Slope zero everywhere, forces a level line. And slope above zero, everywhere? Our two candidates on the road still wait for an answer."
+],
+[
+"g02",
+"First, the sign of the slope. Seventy-five x, times two minus x. Left of zero, the first part is below zero, and the second isn't. So, minus."
+],
+[
+"g03",
+"Between zero and two, both are above. Plus. Beyond two, the second part turns. Minus again."
+],
+[
+"g04",
+"Now pick two places in the plus stretch. How much higher is the later one? The rise is a slope somewhere between them, times the step. Plus, times plus."
+],
+[
+"g05",
+"So it's higher. Whichever two we take. Slope above zero on a stretch, means the road climbs. Slope below zero, it falls."
+],
+[
+"g06",
+"Now move the thread across zero. Minus, then plus. The road falls before, and climbs after. So every neighbour is higher. A valley."
+],
+[
+"g07",
+"Across two, it's plus, then minus. It climbs before, and falls after. A peak. And we never compared any heights."
+],
+[
+"g08",
+"And x cubed? Plus, zero, plus. The tangent tips level, and then up again. Neither peak nor valley."
+],
+[
+"g09",
+"It even works without a slope. The cube root of x squared has a sharp point at zero. Minus before, plus after. The curve doesn't break there. So it's a valley, all the same."
+],
+[
+"g10",
+"Must we test many places? One on each side is enough, up to the next candidate. If the slope curve has no break, it can't change its sign without passing zero."
+],
+[
+"g11",
+"And does climbing mean, slope above zero everywhere? No. x cubed climbs all the way, and has slope zero at zero."
+],
+[
+"g12",
+"But don't read across a gap. Minus one over x has slope one over x squared. Above zero on both sides. Yet at minus one it's one, and at one, it's minus one. Each piece climbs. The two together don't."
+],
+[
+"h01",
+"Here are two places on the climb. Half a kilometre, and one and a half. At both, the slope is fifty-six and a quarter."
+],
+[
+"h02",
+"But the first is where the climb gets going, and the second is where it's almost over. One number can't tell them apart. What can?"
+],
+[
+"h03",
+"The slope of the slope. We know it from the moving cart. There, it was speeding up. Here, a third panel gets it."
+],
+[
+"h04",
+"A hundred and fifty, minus a hundred and fifty x. How fast the slope changes, for each kilometre."
+],
+[
+"h05",
+"At a half, it's seventy-five. The slope is still growing. At one and a half, minus seventy-five. The slope is shrinking."
+],
+[
+"h06",
+"What does that do to the road? Light the part up to one, and roll the tangent along it. It keeps turning upwards. And it lies under the road. The road is hollow. It bends up."
+],
+[
+"h07",
+"Why under? Start where they touch, and go right. There, the road's slope is more than the line's. So it pulls away upwards."
+],
+[
+"h08",
+"Now go left. There, the road's slope was still less. So going back, it drops less than the line does. And it's above the line there, too."
+],
+[
+"h09",
+"After one, all of it is turned over. The tangent turns downwards, and lies above the road. The road is arched. It bends down."
+],
+[
+"h10",
+"And at one itself, the tangent is seventy-five x minus twenty-five. The road crosses it. Take the line from the road, and minus twenty-five, times x minus one, cubed, is left. Above before one, below after."
+],
+[
+"h11",
+"Look at all three panels, at one. The bend passes through zero. The slope is at its peak, seventy-five. And the road is at its steepest climb."
+],
+[
+"h12",
+"The place where the bend changes sign is called an inflection point. It's not a peak of the road. Where there's a slope, it's a peak or a valley of the slope, one panel lower."
+],
+[
+"h13",
+"Now read slowly, from one to two. The slope curve goes down. But the road goes up. For the slope is still above zero. It only gets smaller."
+],
+[
+"h14",
+"And a trap we know. Bend zero isn't enough. For x to the four, the bend is twelve x squared. Zero at zero, but plus on both sides. It's a bowl, and nothing turns."
+],
+[
+"h15",
+"The other way round, the cube root of x stands upright at zero. There, it has no slope, and no bend. And still, hollow turns to arched. So it's the change that counts."
+],
+[
+"h16",
+"The bend can also close an old account. On our card about the interest, one line is still open. One plus one over n, to the n. Why does it climb at every step?"
+],
+[
+"h17",
+"Take its natural log. That's n times the log of one plus one over n. Call one over n the step, h. Then it's the log of one plus h, over h. A rise over a step."
+],
+[
+"h18",
+"So draw the curve of the log. One dot stays at one, where the log is zero. A second stands h further on. Our number is the slope of the line through both."
+],
+[
+"h19",
+"Larger n, smaller step. The far dot comes in. To one and a half, then one and a third. Does the line get steeper every time?"
+],
+[
+"h20",
+"The log has slope one over x. So its bend is minus one over x squared. Always below zero. Arched, all the way. So its slope only falls."
+],
+[
+"h21",
+"Take one of these lines. The next far dot is nearer. Cut the stretch there. Over each part, we draw a line of its own."
+],
+[
+"h22",
+"Each short line has the curve's slope, somewhere inside its part. That's what the cameras taught us. The second part comes later. So its line is flatter."
+],
+[
+"h23",
+"The long line goes over both parts. Their steps add, and their rises add. So its slope lies between the two. Flatter than the first. And the first, is the line for the next n."
+],
+[
+"h24",
+"So the line gets steeper every time. Zero point six nine, point eight one, point eight six. And with its log, the number itself climbs. Two, two and a quarter, two point three seven."
+],
+[
+"h25",
+"It climbs, and it closes in on e. So it never passes e, let alone three. Once past, it could only climb further away."
+],
+[
+"h26",
+"That's the last tick on the card. It still stands on the two things we borrowed about two to the x. We keep that written on it."
+],
+[
+"i01",
+"Back to our candidates. Testing both sides works. But with the third panel, one look at the place itself may be enough."
+],
+[
+"i02",
+"At zero, the slope is zero. And the bend is a hundred and fifty. So the slope curve passes through zero on its way up. Below it before, above it after. That's a valley."
+],
+[
+"i03",
+"The road is hollow here. A small ball in it, pushed a little, rolls back."
+],
+[
+"i04",
+"At two, the slope is zero again, and the bend is minus a hundred and fifty. The slope curve passes through zero on its way down. A peak. And here, the ball rolls off."
+],
+[
+"i05",
+"Is that sure? The bend is the slope of the slope. The slope here is zero. So the bend is what this fraction closes in on. The slope a step h away, over h."
+],
+[
+"i06",
+"If the bend is above zero, then close by, the fraction is, too. So its top has the same sign as h. Minus on the left. Plus on the right."
+],
+[
+"i07",
+"And if the bend is zero? Here are three curves. x to the four, minus x to the four, and x cubed. At zero, all have slope zero, and bend zero. Which is what?"
+],
+[
+"i08",
+"A valley. A peak. And neither. So bend zero says nothing at all."
+],
+[
+"i09",
+"Then we go back to the signs of the slope. Minus, plus. Plus, minus. Plus, plus. They decide all three. Slope zero names a candidate. A change of sign settles it."
+],
+[
+"j01",
+"So far, we read the panels downwards. If they really hold the shape, we should be able to go up. Cover the road."
+],
+[
+"j02",
+"All we have is the signs, and one dot. The road goes through zero. Falling and hollow. Climbing and hollow. Climbing and arched. Falling and arched."
+],
+[
+"j03",
+"Those four pieces are all the kinds there are. Two directions, times two bends."
+],
+[
+"j04",
+"But stretch the sketch to twice its height, and the signs don't notice. Two different roads fit. Signs fix the directions and the bends. They don't fix how high."
+],
+[
+"j05",
+"Now we're told one height more. The summit is at a hundred. One of the two goes out. The cover comes off, and there's our road."
+],
+[
+"j06",
+"Now one we've really never seen. x to the four, minus four x cubed. First, a table. Five, at minus one. Zero, at zero. Zero, at four. A hundred and twenty-five, at five."
+],
+[
+"j07",
+"So is there a flat floor, from zero to four? The dots would allow it. But dots only speak for themselves."
+],
+[
+"j08",
+"Ask the rule. x cubed can be pulled out. x cubed, times x minus four. So it's zero at zero and at four, and nowhere else. It can't lie on the floor."
+],
+[
+"j09",
+"The slope is four x cubed, minus twelve x squared. Pull out again. Four x squared, times x minus three. The square is never below zero. So the sign is minus, minus, and after three, plus."
+],
+[
+"j10",
+"The bend is twelve x, times x minus two. Plus, then minus between zero and two, then plus."
+],
+[
+"j11",
+"Now the marks go in. At three, minus turns to plus. A valley, at minus twenty-seven. Deep under our flat floor."
+],
+[
+"j12",
+"At zero, it's level, but minus on both sides. A candidate that failed. The bend turns there, and again at two, at minus sixteen."
+],
+[
+"j13",
+"Now let the curve run. Between two marks next to each other, neither sign can change, for slope and bend have no break. So one of the four pieces fits, and only one."
+],
+[
+"j14",
+"And far out, x to the four wins, so both ends go up. The shape is complete."
+],
+[
+"j15",
+"But a computer draws this at once! It draws dots, in a window we chose. It can't tell us if something is hidden outside, or in between. The signs can."
+],
+[
+"k01",
+"We leaned on something there. No breaks. Now a formula that does break. x squared, over x minus one."
+],
+[
+"k02",
+"The slope of the quotient, tidied up, is x, times x minus two, over x minus one squared. So the candidates are zero and two. Their heights are zero and four."
+],
+[
+"k03",
+"The square below is never minus. So the top gives the signs. Plus, then minus. The gap. Minus, then plus."
+],
+[
+"k04",
+"So there's a peak at zero, at height zero. And a valley at two, at height four. The valley lies above the peak!"
+],
+[
+"k05",
+"On an unbroken road, you'd have to climb from this peak to that valley, and there'd be another candidate between. Here, we try to join them, and can't. The gap is in the way."
+],
+[
+"k06",
+"Close to one, the curve runs off. At zero point nine, it's minus eight point one. At one point one, twelve point one. The top is near one, and the bottom is near zero."
+],
+[
+"k07",
+"And far out? Take the fraction apart. x squared is x minus one, times x plus one, and one more."
+],
+[
+"k08",
+"Now divide. x plus one, and one over x minus one is left over."
+],
+[
+"k09",
+"So draw the line, x plus one. And stand the leftover on it, as a small bar. At eleven, the bar is only a tenth. Close to one, it's nearly everything."
+],
+[
+"k10",
+"The tips are the curve. Two pieces, and far out, both close in on the slanted line."
+],
+[
+"k11",
+"The line has no bend. So all the bend comes from the leftover. Two, over x minus one, cubed. Below zero on the left, so arched. Above zero on the right, so hollow."
+],
+[
+"k12",
+"The bend changes sides at one. But no point of the curve stands there. So there's no inflection point."
+],
+[
+"k13",
+"And between the heights zero and four, there's nothing. An unbroken curve skips no height. But this one has a break, so it may."
+],
+[
+"k14",
+"That's how a valley can lie above a peak. Each is compared with its neighbours only. And these two aren't neighbours."
+],
+[
+"l01",
+"One formula, one drawing. But x cubed, plus c x, is a new curve for every c. Must we draw them all?"
+],
+[
+"l02",
+"A moment ago, c was a place between two others. Here, it has another job. While x runs, c holds still. Only then may we choose another one."
+],
+[
+"l03",
+"So for the slope, c is a plain number. Three x squared, plus c."
+],
+[
+"l04",
+"Set it to minus twelve. The slope curve dips under its line, and crosses at minus two and at two. Above stand a peak, at sixteen, and a valley, at minus sixteen."
+],
+[
+"l05",
+"Now move the slider. The slope curve keeps its form. It's only lifted. At minus three, it crosses at minus one and one. Peak and valley have come closer."
+],
+[
+"l06",
+"At zero, it only touches the line. One level place, and plus on both sides. Neither peak nor valley."
+],
+[
+"l07",
+"At three, it hangs free above the line. The road climbs all the way. Peak and valley met, and they were gone."
+],
+[
+"l08",
+"One line tells us why. The slope is zero where x squared is minus c over three. A square is never below zero. So for c above zero, there's no such place. For zero, one. Below zero, two."
+],
+[
+"m01",
+"A real question seldom comes with a formula. Here's a square sheet, thirty centimetres a side. Cut a square out of each corner, and fold up the walls. It's a box."
+],
+[
+"m02",
+"How deep should we cut, so that the most goes in?"
+],
+[
+"m03",
+"Deep walls hold more! So, eight centimetres. That gives one thousand five hundred and sixty-eight. No, a wide floor holds more! One centimetre. Seven hundred and eighty-four."
+],
+[
+"m04",
+"Both lose to three. One thousand seven hundred and twenty-eight. So neither guess is a rule."
+],
+[
+"m05",
+"Name the parts. The cut is x, and that's also the height. The floor loses a corner at both ends. So its side is thirty, minus two x."
+],
+[
+"m06",
+"Height, times floor side, times floor side again. That's the volume. And x runs from zero to fifteen. At fifteen, the floor is gone."
+],
+[
+"m07",
+"As the slider runs, the box draws its own curve."
+],
+[
+"m08",
+"For the fence, we completed a square. But here, x stands three times as a factor. That way is closed. The slope isn't."
+],
+[
+"m09",
+"A product, so two parts. How fast the height grows, times the floor. That's one, times the floor. Plus the height, times how fast the floor changes."
+],
+[
+"m10",
+"The floor is a square, and its side shrinks by two for each unit of cut. So by the chain rule, two times the side, times minus two. Minus four, times thirty minus two x."
+],
+[
+"m11",
+"Pull out what they share. Thirty minus two x, times thirty minus six x. That's zero at fifteen, which is an end. And at five."
+],
+[
+"m12",
+"Compare. Nothing at zero. Nothing at fifteen. Two thousand, at five. A finite stretch, no break, so a greatest value is there. And this is it."
+],
+[
+"m13",
+"Why five? Go in, and cut a hair deeper. The rim goes up. That's a thin layer on top, twenty by twenty. Four hundred for each unit of x."
+],
+[
+"m14",
+"But the four walls move in. Each takes away a strip, twenty long and five high. A hundred, four times. That's four hundred, too."
+],
+[
+"m15",
+"A tie. That's what slope zero means here. Before five, the rim gains more than the walls lose. After five, it's the other way round. The best is where gain and loss are equal."
+],
+[
+"n01",
+"A can for three hundred and thirty cubic centimetres. How should it look, to need the least sheet?"
+],
+[
+"n02",
+"First, simple rules. The sheet is equally thick everywhere. No seams, and no waste. And careful with the letters. r is the radius. h is the height of the can here, not a step."
+],
+[
+"n03",
+"Two sizes, two sliders. Move only one, and the can no longer holds three hundred and thirty."
+],
+[
+"n04",
+"So they're tied. Pi r squared, times h, is three hundred and thirty. Then h is three hundred and thirty over pi r squared. And one slider is gone."
+],
+[
+"n05",
+"Now unroll it. Two discs. And a wall, as wide as the way round, two pi r, and as tall as h."
+],
+[
+"n06",
+"Put the height in. The wall becomes six hundred and sixty over r. So the sheet is two pi r squared, plus six hundred and sixty over r."
+],
+[
+"n07",
+"At radius two, the can is a tube, twenty-six centimetres tall. It needs three hundred and fifty-five square centimetres. At six, a flat tin. Three hundred and thirty-six."
+],
+[
+"n08",
+"In between, it's less. But here's a new trouble. The radius can be as small as we like, or as large. There are no ends. So nobody promises us a lowest value."
+],
+[
+"n09",
+"So ask the signs. The slope is four pi r, minus six hundred and sixty over r squared. It's zero at one place only, where r cubed is six hundred and sixty over four pi. At about three point seven four."
+],
+[
+"n10",
+"For a smaller r, the plus part shrinks, and the minus part grows. For a larger one, it's the other way round. So the curve falls all the way to here, and then only climbs. This is the lowest of all."
+],
+[
+"n11",
+"And that can? Seven and a half centimetres tall, and seven and a half wide. Exactly as tall as wide."
+],
+[
+"n12",
+"But a drinks can is nearly twice as tall as it's wide. Is it wasting metal? Or did we ask the wrong question?"
+],
+[
+"n13",
+"Suppose the two ends must be thicker. Say, twice as thick. Now we don't count sheet. We count metal. So the discs weigh double."
+],
+[
+"n14",
+"The curve shifts. The slope is zero where eight pi r cubed is six hundred and sixty. So the best radius is about two point nine seven. And the height is eleven point nine."
+],
+[
+"n15",
+"Now six hundred and sixty is also two pi r squared, times h. Set the two beside each other, and h is four r. Exactly twice the width."
+],
+[
+"n16",
+"Is that why cans are tall? It's one good reason. It doesn't prove what the makers had in mind. Waste, seams, and how it sits in your hand count as well. An answer is only the best for the question we wrote down."
+],
+[
+"o01",
+"Twice now, the best was where the slope was zero. That's how a habit starts. Let's see where it fails."
+],
+[
+"o02",
+"A map, from above. A straight road, and a dot, three kilometres out in the field. It has to get to a place eight kilometres along the road."
+],
+[
+"o03",
+"Over the field, it makes six kilometres an hour. On the road, eight. Where should it meet the road?"
+],
+[
+"o04",
+"Straight to the road, then along it. One and a half hours. Straight across the field, all the way. About one point four two."
+],
+[
+"o05",
+"We call the meeting point x. The field path is the long side of a right triangle. The root of nine plus x squared. The rest of the road is eight minus x."
+],
+[
+"o06",
+"Divide each by its speed, and add. That's the time."
+],
+[
+"o07",
+"Now push the meeting point one small step along. The road bar loses that step, over eight. The field path grows. But by less than the step, for it runs at a slant."
+],
+[
+"o08",
+"By how much? The chain rule says, by x over the long side, for each unit of step. And then, over six."
+],
+[
+"o09",
+"The two changes are equal, when x over the long side is six eighths. There, the slope is zero. That's about three point four kilometres. And the time is one point three three hours. Less than at both ends."
+],
+[
+"o10",
+"That fraction is a sine. The sine of the angle at which the path leaves straight across. So the two speeds alone fix the angle."
+],
+[
+"o11",
+"Push the target further out, to twelve. The path over the field doesn't care. It still meets the road at three point four."
+],
+[
+"o12",
+"Now pull the target in, to two kilometres. Out of habit, we go to three point four. That's past the target! It isn't even on our stretch."
+],
+[
+"o13",
+"So what does the time do between zero and two? It falls all the way. From zero point seven five hours, to zero point six. And there, the stretch ends. The edge wins. Straight across the field."
+],
+[
+"o14",
+"The best is where one more step saves as much as it costs. Or where the way runs out before that. It was on our list from the start. Slope zero, no slope, and the ends."
+],
+[
+"o15",
+"That search runs wherever something should be cheapest, or lightest, or quickest. The search is exact. What we put into it, the speeds, the straight road, that's our choice."
+],
+[
+"o16",
+"And the average speed checks on real roads? They measure only the average. Now we know why that's fair. Some instant had exactly that speed."
+],
+[
+"o17",
+"One last look at the hill. The thread stands at one, with the tangent. Now go in. And in again."
+],
+[
+"o18",
+"You can't tell them apart any more. And a line is so much easier to work with. Could we use it in the road's place? And how far would we get, before it lies?"
+]
+]

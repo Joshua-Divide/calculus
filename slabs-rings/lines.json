@@ -1,0 +1,638 @@
+[
+[
+"a01",
+"A strip isn't the only thing you can cut thin, and add up. Take an orange. Drill a round hole through it, right through the middle. What's left is a ring. This one stands six centimetres tall."
+],
+[
+"a02",
+"Now take a ball as big as the Earth. Drill a hole so wide, that this ring too stands only six centimetres tall. The two rings hold exactly the same amount."
+],
+[
+"a03",
+"How can that be? And here's another puzzle. A ball holds four thirds, times pi, times its radius cubed. Why four thirds, of all numbers?"
+],
+[
+"a04",
+"Both answers come out of one idea. Cut the thing into thin pieces that we can work out, and add them. A slab, a ring, a tube, a short bit of wire."
+],
+[
+"a05",
+"A ring is awkward, though. In the middle, it touches nothing. So let's begin with a flat region, that touches nothing either."
+],
+[
+"a06",
+"It's caught between two curves. The line, y equals x. And the curve, y equals x squared. Both are unbroken."
+],
+[
+"a07",
+"They meet where x equals x squared. So at zero, and at one. In between, the line is on top. At one half, it stands at one half, and the curve only at one quarter."
+],
+[
+"a08",
+"Hang one strip between them. Its foot stands on the curve, its top on the line. So its length is the upper height, minus the lower. x, minus x squared."
+],
+[
+"a09",
+"Slide it along. At zero point two, it's zero point one six long. In the middle, one quarter. At zero point nine, zero point zero nine. And at both ends, nothing."
+],
+[
+"a10",
+"Now let every upright strip slide down, until it stands on the axis. None of them changes its length. So the area stays the same. And the region is a hump, x minus x squared high."
+],
+[
+"a11",
+"From here on, we ask three questions, each time. What is the piece? Here, a box under the hump. It's one small step wide, and as high as its lower side."
+],
+[
+"a12",
+"What does it leave out? The small wedge on top. And does that die, when the pieces get thinner?"
+],
+[
+"a13",
+"One piece alone can't tell. The first box has no height at all, and misses its whole strip. So we take all the wedges together, as a share of the whole region."
+],
+[
+"a14",
+"With ten boxes, sixteen per cent is missing. With a hundred, one and a half. With a thousand, zero point one five. It dies."
+],
+[
+"a15",
+"Why? Slide the wedges sideways, and they fit into one column. It's as high as the whole rise and fall of the hump. And only one box wide. Thinner boxes, thinner column."
+],
+[
+"a16",
+"So the integral gives the exact area. From zero to one, of x minus x squared, d x. That's one half, minus one third. One sixth."
+],
+[
+"a17",
+"Lift both curves by five. No strip changes its length. Now sink them both below the axis. Still the same. Minus one, minus minus three, is two. Where zero lies doesn't matter."
+],
+[
+"a18",
+"But don't run past one without looking. There, the curve is on top. So x minus x squared is below zero, and the total falls. At one and a half, it's back to nothing."
+],
+[
+"a19",
+"For a painted area, we cut at the crossing, and turn the difference round. One sixth on the left, one sixth on the right. One third."
+],
+[
+"b01",
+"One strip, one formula. That was luck. Here's a curve that lies on its side. y squared equals x. And a line crosses it. y equals x minus two."
+],
+[
+"b02",
+"Where do they meet? On the curve, x is y squared. Put that into the line, and bring everything to one side. y squared, minus y, minus two, is zero. It splits. So y is minus one, or two."
+],
+[
+"b03",
+"Run an upright strip through, from the left. At first, both its ends ride on the curve. But at one, its foot steps over, onto the line."
+],
+[
+"b04",
+"So we need two formulas, and two integrals. Four thirds for the first part, nineteen sixths for the second. Together, four and a half. It's right. But it's two jobs, and full of roots."
+],
+[
+"b05",
+"Leave the region as it is, and cut it the other way. Now each strip lies flat. Its left end is on the curve, its right end on the line. All the way up."
+],
+[
+"b06",
+"The thickness is now a step in y. So the length has to be told in y, too. The left end is at y squared. The right end, at y plus two. Right minus left."
+],
+[
+"b07",
+"One sweep, from minus one to two. At the top, the rule gives three and a third. At the bottom, minus seven sixths. The difference is four and a half again."
+],
+[
+"b08",
+"It had to be. A region doesn't know how it's sliced. The piece is a flat box. Small wedges at its ends are left out. And they slide into a thin column again."
+],
+[
+"b09",
+"How do you know which way? Send one strip through, in thought. If an end changes its curve on the way, try the other direction."
+],
+[
+"c01",
+"Now lift the idea off the page. Once, a cone stood on the same disc as a cylinder, and as high. Its layers shrank, so floor times height gave far too much. That's still open."
+],
+[
+"c02",
+"We begin with flat sides. A pyramid. Its base is four by four, its height is six. We lay it on its side, with the tip at the left."
+],
+[
+"c03",
+"An axis runs through it, and s is the distance from the tip. We cut square to the axis. Then the thickness of a slab is exactly a step in s."
+],
+[
+"c04",
+"How large is the face at s? The small pyramid in front of the cut has the same shape as the whole. At six, the side is four. So at s, it's two thirds of s."
+],
+[
+"c05",
+"The face is a square. So its area is four ninths of s squared. Let the cut travel, and the face grows, faster and faster."
+],
+[
+"c06",
+"Slice it like bread, into six slabs. Give each slab the smaller of its two faces, and the steps stay inside. Twenty-four point four. With the larger face, they stick out. Forty point four."
+],
+[
+"c07",
+"Sixty slabs. Thirty-one point two, and thirty-two point eight. The truth is always caught between the two."
+],
+[
+"c08",
+"And the gap has to close. Push all the steps together, along the axis. They make one single slab. As large as the base, and only one slice thick."
+],
+[
+"c09",
+"So, the card. The piece is a face, times a thin step. Left out is the slanted rim. It lies between the small slab and the large one. And those two meet. It dies."
+],
+[
+"c10",
+"Now the exact total. The integral from zero to six, of four ninths s squared, d s. That's thirty-two. The box around it holds four times four times six. Ninety-six. The pyramid is one third."
+],
+[
+"c11",
+"Why a third? The face grows with s squared. And s squared adds up to s cubed, over three. That's where the three comes from."
+],
+[
+"c12",
+"A square wasn't needed. The face only has to keep its shape, while it grows. So the same holds for the cone. Its discs have the radius s over four."
+],
+[
+"c13",
+"Pi, times s over four, squared, from zero to four. Four thirds of pi, about four point one nine. The cylinder holds about twelve point five seven. A third. The old question is answered."
+],
+[
+"d01",
+"Many round solids can be made by turning. Take the curve, square root of x, from zero to four. The region under it stands on the axis. Now send it round, once."
+],
+[
+"d02",
+"A quick idea. The region's area is sixteen thirds. Send it round a circle of radius one, so times two pi. That's about thirty-three point five. We keep the number, and test it."
+],
+[
+"d03",
+"Turn one strip alone. Its foot stays on the axis, so it sweeps a flat disc. The radius is the strip's own height, the root of x. So the face is pi, times that root squared. Pi x."
+],
+[
+"d04",
+"Add the discs, from zero to four. Eight pi, about twenty-five point one. The quick idea was wrong."
+],
+[
+"d05",
+"Nobody had given us a radius of one. We made it up. A piece near the axis travels a small circle. A piece far from it, a large one."
+],
+[
+"d06",
+"Now the ball. A half circle, with a radius of three, turns round its flat side. At the place x, a spoke to the edge is three long. x squared, plus the height squared, is nine."
+],
+[
+"d07",
+"So the height is the root of nine minus x squared. And the disc needs its square. The root is gone. Pi, times nine minus x squared."
+],
+[
+"d08",
+"From minus three to three, all discs together make thirty-six pi. About one hundred and thirteen point one. Fine. But where do four thirds come from?"
+],
+[
+"d09",
+"Put in any radius, r. The disc is pi r squared, minus pi x squared. Look at each part. Pi r squared is the same at every place. That's the slice of a cylinder, the can that fits exactly round the ball."
+],
+[
+"d10",
+"And pi x squared is a disc as wide as its distance from the middle. Nothing at the middle, full at the ends. That's the slice of a cone. Two cones, tip to tip."
+],
+[
+"d11",
+"Cut both at the same place. Out of the ball comes a disc. Out of the can comes a ring, with the cone's disc missing. Lay the two areas out as bars. They're equal."
+],
+[
+"d12",
+"Cut near the end. A small disc, and a narrow ring. Equal again. Wherever we cut."
+],
+[
+"d13",
+"The shapes are different. But the same faces, times the same steps, give the same sum. So the ball holds as much as the can without its two cones."
+],
+[
+"d14",
+"The can. Its floor is pi r squared, its height two r. So two, times pi r cubed. Each cone is a third of its half of the can. Together, two thirds."
+],
+[
+"d15",
+"Two, minus two thirds. Four thirds. There it is."
+],
+[
+"d16",
+"So the four thirds of the ball is the third of the pyramid, seen from outside. It's what the cones leave over."
+],
+[
+"d17",
+"The ball we throw has a radius of zero point one one metres. So it holds about zero point zero zero five six cubic metres. A cubic metre is a thousand litres. Our ball holds about five point six."
+],
+[
+"d18",
+"And the card. The piece is a flat disc. The slanted rim is left out. Again it lies between a smaller disc and a larger one. So all the rims together die."
+],
+[
+"e01",
+"Back to the region between the line and x squared. Turn it round the x axis. It lies on one side of the axis, but it hangs free. So the turning leaves a hole."
+],
+[
+"e02",
+"Here's a tempting mistake. The strip is x minus x squared long. So take that as the radius? It gives a solid too. But without a hole. About zero point one zero five."
+],
+[
+"e03",
+"Watch the real strip. It doesn't start at the axis. It turns up here, and sweeps a flat ring. The outer radius is x. The inner one is x squared."
+],
+[
+"e04",
+"So we take a big disc, and cut out a small one. Pi x squared, minus pi x to the fourth."
+],
+[
+"e05",
+"From zero to one, that's two pi, over fifteen. About zero point four one nine. Four times as much as the closed one. Both side by side, cut open."
+],
+[
+"e06",
+"Why can't we subtract the radii? Try three, and two. The discs are nine pi, and four pi. The ring keeps five pi. But a disc with radius one is only pi. Areas subtract. A square doesn't split over a minus."
+],
+[
+"e07",
+"Now move the axis down, to minus one. A radius is measured from the axis. So both grow by one. The hole gets wider. The ring is as broad as before."
+],
+[
+"e08",
+"But it runs a longer way round. So it holds more. Seven pi over fifteen, about one point four seven."
+],
+[
+"e09",
+"We're ready for the orange. Its ball has some radius, a capital R. The ring is six centimetres tall. So it reaches three up from the middle, and three down."
+],
+[
+"e10",
+"Slice it at a height, y. The slice is a flat ring. Its outer edge lies on the ball. So the big disc is pi, times R squared minus y squared."
+],
+[
+"e11",
+"And the hole? Its wall meets the ball exactly three up. There, the same triangle gives R squared minus nine. The hole is straight, so that's its size at every height."
+],
+[
+"e12",
+"Take the hole away. R squared, minus R squared. It cancels. What's left is pi, times nine minus y squared. The size of the ball has gone."
+],
+[
+"e13",
+"See it happen. Two bars, level at the left. The big disc, and the hole. Let the ball grow. Both bars get longer, by the same amount. And what sticks out at the end never changes."
+],
+[
+"e14",
+"Nine minus y squared. We know those slices. They belong to a ball with a radius of three. So every such ring holds thirty-six pi. About one hundred and thirteen cubic centimetres."
+],
+[
+"e15",
+"A bigger ball makes a longer ring, and a thinner one. Round the Earth, the wall would be thinner than an atom. That's only a thought, of course. But the sum doesn't mind."
+],
+[
+"f01",
+"Here's a hill. Two x, minus x squared, from zero to two. This time, we turn it round the upright axis. How much does that hold?"
+],
+[
+"f02",
+"For rings, the strips would have to lie flat. Then we need both ends, at each height. So we'd have to solve for x. Two answers each time, with roots in them."
+],
+[
+"f03",
+"So leave the strip upright. It stands at a distance x from the axis, as high as the hill is there. Now carry it round."
+],
+[
+"f04",
+"No disc this time. It sweeps a thin, standing tube. It's often called a shell. And the tubes sit inside one another, like the skins of an onion. Together they fill the solid."
+],
+[
+"f05",
+"Cut one tube open, and roll it out. It's a sheet. As long as the way round, two pi x. As high as the hill, two x minus x squared. And one step thick."
+],
+[
+"f06",
+"Careful. The inside of a tube is shorter than its outside. So which length is right? Take a tube that's equally high all round. Its floor is a ring. Big disc, minus small disc."
+],
+[
+"f07",
+"That's pi, times the big radius squared, minus the small one squared. A difference of two squares. So it's the radii subtracted, times the radii added. The first is the thickness. The second is twice the middle radius."
+],
+[
+"f08",
+"Two pi, times the middle radius, times the thickness. Nothing is lost. So if x is the middle of the strip, the sheet is exact for an even height."
+],
+[
+"f09",
+"Only one thing is left out. Inside the strip, the hill still changes its height. That's a wedge, carried round. All those wedges make one thin column, as before. And no circle is longer than the outer one. So they die."
+],
+[
+"f10",
+"So we add the sheets. Two pi, times the integral from zero to two, of two x squared, minus x cubed. That gives eight pi over three. About eight point three eight."
+],
+[
+"f11",
+"Now run the rings beside it, roots and all. Squared and subtracted, they leave four times the root of one minus y. Times pi, from zero to one. Eight pi over three. The same solid, cut in another way."
+],
+[
+"f12",
+"When do you take which? Choose the strip that's easy to describe. Then look at how it lies. Square to the axis, it sweeps a disc or a ring. Along the axis, it sweeps a tube."
+],
+[
+"g01",
+"So far, each piece left something out, and it died. Can we count on that? Here's a bent wire. How long is it? Its pieces would be short bits of length."
+],
+[
+"g02",
+"First, a straight one, where we know the answer. A square, one by one. Its diagonal is the root of two. About one point four one four."
+],
+[
+"g03",
+"Now measure it with stairs. One across, and one up. That's two. Take two smaller stairs. Four. Sixty-four. They hug the diagonal."
+],
+[
+"g04",
+"The worst corner was zero point seven one away. Then zero point three five. Zero point one eight. Now it's zero point zero one one. You can hardly tell the two apart. But the length is still two."
+],
+[
+"g05",
+"Look why. Push all the steps across down to the floor. They cover it exactly once. Push all the steps up against the wall. One, and one. However small they are."
+],
+[
+"g06",
+"The card. The piece is one step across, and one up. It's too long. And a small stair is a copy of the big one. So it's too long by the same share. The gauge doesn't move. This one doesn't die."
+],
+[
+"g07",
+"But the stairs do come as close as we like! In place, yes. In direction, never. Each step points across, or up. The diagonal never does. And a length depends on direction."
+],
+[
+"g08",
+"So take a piece that points the right way. Here's the curve, x squared, from zero to one. Stairs would say two, once more. Instead we set dots on it, and join them with straight links."
+],
+[
+"g09",
+"One link gives one point four one four two. Two links, one point four six zero four. Four, one point four seven four three. They head for about one point four seven eight nine."
+],
+[
+"g10",
+"Go in on one link. It takes a step across. And it rises by its slope, times that step. The link is the long side. So it's the step, times the root of one plus the slope squared."
+],
+[
+"g11",
+"But that's the link's slope. We only know the curve's. Here the mean value theorem helps. If the curve has a slope everywhere, then somewhere above this step, its slope is exactly the link's."
+],
+[
+"g12",
+"So each link is a strip. Its height is the root of one plus f prime squared, taken at a place inside the step. If the slope is unbroken, such strips add up to an integral. And that's the length."
+],
+[
+"g13",
+"The card once more. The piece is a straight link. Left out is the small bend between the link and the curve. As the link turns into the curve's own direction, its share dies."
+],
+[
+"g14",
+"Few of these integrals have a formula. Here's a kind one. Two thirds of x, to the power three halves. Its slope is the root of x. So under the big root stands one plus x. From zero to three, the length is fourteen thirds."
+],
+[
+"g15",
+"For x squared, it's one plus four x squared under the root. That's the triangle which turned a root into an angle. It gives our one point four seven eight nine."
+],
+[
+"g16",
+"And our throw? The ball goes fifteen metres across, each second. So at x metres, x over fifteen seconds have passed. Put that in for t, and the height is told in x."
+],
+[
+"g17",
+"Now the length formula, and Simpson's rule for the number. The path is about seventy-four point seven metres. The forty metres we once found were only the way of its shadow, up and down the ruler."
+],
+[
+"g18",
+"One last curve. The bowl made from e to the x, cosh. Its slope is sinh. And cosh squared, minus sinh squared, is one. So one plus the slope squared is cosh squared, and the root disappears."
+],
+[
+"g19",
+"So the length, counted from the lowest point, is the area under cosh. That's sinh. And that's the slope at the end. The more curve lies below, the steeper it is. A hanging chain takes this very shape. Remember that."
+],
+[
+"h01",
+"For the volume, we stacked flat discs, and forgot the slanted rim. That was fine. For the length, forgetting the slant was wrong. So what about paint? How large is the skin of a round solid?"
+],
+[
+"h02",
+"We test it on a cone. The line, three quarters of x, turns round the axis, from zero to four. The radius at the end is three. The height is four. So the slant is five. We want the side, without the base."
+],
+[
+"h03",
+"The truth first. Cut the side open, and roll it flat. It's a slice of a disc with a radius of five. Its arc is the rim of the base, six pi. Half the radius, times the arc, is fifteen pi. About forty-seven point one."
+],
+[
+"h04",
+"Now the stack. Each disc is as wide as the cone is, in the middle of its slab. Round each one runs a straight band. All bands together make twelve pi. About thirty-seven point seven. Too little."
+],
+[
+"h05",
+"Thinner discs, then. A hundred. A thousand. The skin stays at twelve pi. One fifth is missing, every time."
+],
+[
+"h06",
+"And the volume, in the same stack? With ten discs, a quarter of one per cent is missing. With a hundred, a hundred times less."
+],
+[
+"h07",
+"Go in on one rim. As the slabs get thinner, the forgotten sliver of volume gets shorter, and shallower too. But the band is wrong in another way. It stands straight, where the cone leans. Four long, instead of five. And however thin it is, the lean stays."
+],
+[
+"h08",
+"So let the band lean. Its two edges stay on their two cuts. One is pulled out to the cone, the other in. And the band gets wider. Over the whole cone, four becomes five."
+],
+[
+"h09",
+"How much skin is on a leaning band? Roll it out. It's a big slice, less a small one, with the same tip. Each is half its slant, times its arc."
+],
+[
+"h10",
+"Both slices open by the same angle, k. So each arc is k, times its slant. That gives half of k, times the big slant squared, minus the small one squared. That difference splits again. What comes out is the mean of the two rims, times the band's own width."
+],
+[
+"h11",
+"In our stack, the middle rims were right already. Only the width was short, four for five. So twelve pi, times five quarters. Fifteen pi. That's the truth."
+],
+[
+"h12",
+"For any curve that stays on one side of the axis, with an unbroken slope, the width is our link. And in a narrow band, both rims close in on two pi, times the radius. So we add up two pi f of x, times the root of one plus f prime squared."
+],
+[
+"h13",
+"Now the ball. Near the end, a band goes round a small circle. But it leans a lot, so it's wide. In the middle, the circle is large. But the band hardly leans."
+],
+[
+"h14",
+"In numbers. The radius is the root of r squared minus x squared. The chain rule gives its slope, and the stretch comes out as r, over that same root. Multiply them. The root cancels. What's left is r."
+],
+[
+"h15",
+"So every slab of the same thickness carries the same skin. At the end, as much as in the middle. Two pi r, for each step of one."
+],
+[
+"h16",
+"From end to end, that's two r steps. So four pi r squared. At the very ends, the curve stands upright, and has no slope. So we stop a hair before them, and let the hair go to zero."
+],
+[
+"h17",
+"Now hold it against the volume. The slope of four thirds, pi r cubed, is four pi r squared. The skin! Of course. Let a ball grow by a little. What's added is a thin skin, all round."
+],
+[
+"h18",
+"Our own ball has about zero point one five two square metres of it."
+],
+[
+"h19",
+"So, how do you know what may be ignored? Add up what all the pieces leave out, and divide by the whole. If that goes to zero, let it go. If it doesn't, you've been counting the wrong piece."
+],
+[
+"i01",
+"Our pieces were always bits of shape. But, take a piece and then add, never asked for a shape. Here's a spring. The further we pull, the harder it pulls back. How much does it cost, to stretch it?"
+],
+[
+"i02",
+"We need a word first. Kilograms tell how much stuff there is, its mass. Newtons tell how hard something pulls. The Earth pulls on each kilogram with about nine point eight newtons. As always, we round to ten."
+],
+[
+"i03",
+"Our ball has zero point four kilograms. So it takes four newtons to lift it, slowly and evenly. Lift it twice as high, and it costs twice as much. Lift two of them, twice as much again. So the cost is force, times way."
+],
+[
+"i04",
+"That's called work. Force times way, along the same line. Newtons times metres, and one of those is called a joule. Lifting the ball by twenty metres takes eighty joules."
+],
+[
+"i05",
+"But holding a weight still is tiring, too. Is that work? Not in this sense. No way, no work. What tires you goes on inside your muscles."
+],
+[
+"i06",
+"Back to the spring. It needs two hundred newtons for each metre of stretch. At zero point one metres, that's twenty. At zero point two, forty. In between, a straight line."
+],
+[
+"i07",
+"We pull it out by zero point two. Which force do we multiply by? Take the last one. Forty, times zero point two. Eight joules. But we needed forty only at the very end."
+],
+[
+"i08",
+"So pull in small steps. In one step, the force hardly changes. There, force times way is allowed. That's a strip. And the ways lie end to end, so the works add up."
+],
+[
+"i09",
+"Together, they fill a triangle. Half of zero point two, times forty. Four joules. We pull slowly, so nothing goes into speed."
+],
+[
+"i10",
+"Cut it in the middle. The first half of the way costs one joule. The second half costs three. The same way, three times the work."
+],
+[
+"i11",
+"The card. The piece is the force at the start, times a small step. Left out is what the force gains inside the step. A wedge, as under the hump. It dies."
+],
+[
+"j01",
+"The spring had one end, and one way. Now a rope hangs down a wall. It's twenty metres long. Each metre has two kilograms, so it weighs twenty newtons. We pull it up to the edge, slowly, and without friction."
+],
+[
+"j02",
+"All of it, times all the way. Four hundred newtons, times twenty metres. Eight thousand joules. Too much. Only the last bit goes the whole twenty metres. The top hardly moves."
+],
+[
+"j03",
+"So cut the rope into pieces. In a short piece, all of it hangs nearly equally deep. It hangs at y, so it's lifted by y. And it weighs twenty, times its length."
+],
+[
+"j04",
+"The near ones are cheap, the far ones are dear. Twenty y, d y, from zero to twenty. That's four thousand joules. With nine point eight instead of ten, three thousand nine hundred and twenty."
+],
+[
+"j05",
+"We could cut the way instead. After y metres, only twenty minus y are still hanging. So the pull is twenty, times that. Add it over the way. Four thousand again."
+],
+[
+"j06",
+"It's no accident. Think of each small bit of rope, over each small bit of its way. Both sums count each of them once. One goes row by row, the other column by column."
+],
+[
+"j07",
+"Now a tank. A cone with its tip down, three metres deep, one metre in radius at the top. It's full of water. We lift all of it up to the edge, and no higher. A cubic metre of water weighs ten thousand newtons."
+],
+[
+"j08",
+"One layer, y below the edge, is a disc. How wide? Similar triangles again. One at the top, nothing at three. So the radius is one, minus y over three."
+],
+[
+"j09",
+"Its volume is pi, times that squared, times the thickness. Times ten thousand is its weight. Times y is its work. Add all the layers, from zero to three. Seven thousand five hundred pi. About twenty-three thousand six hundred joules."
+],
+[
+"j10",
+"The water weighs ten thousand pi newtons in all. So on average, it rose by only three quarters of a metre. That fits. In this tank, most of the water lies near the top."
+],
+[
+"j11",
+"What's left out? The upper side of a layer travels a little less than its lower side. At most one step less. For all the water, that's at most its whole weight, times one step. It dies."
+],
+[
+"j12",
+"Choose slices in which everything is nearly the same. One weight, one distance. Then multiply. Then add. That's the whole art of setting up an integral."
+],
+[
+"k01",
+"A layer of water has weight when we lift it. It has weight when we leave it alone, too. And it leans on the wall. Here's a window in a tank, two metres wide, and three deep. Its top edge is at the surface. How hard is it pushed?"
+],
+[
+"k02",
+"Go down to a depth, y. On one square metre there stands a column of water, y metres high. So y cubic metres. They weigh ten thousand y newtons. That's the push on one square metre."
+],
+[
+"k03",
+"The push on each square metre is called the pressure. And still water pushes sideways as hard as it pushes down. We take that from experience. If it didn't, the water would start to flow."
+],
+[
+"k04",
+"Air pushes on the window, too. But from both sides, equally. So it drops out."
+],
+[
+"k05",
+"Try an upright strip. At the top, no pressure. At the foot, a lot. So which one do we multiply by? There isn't one. Turn the strip flat. Now it lies all at one depth, and feels one pressure."
+],
+[
+"k06",
+"It's two metres wide, and one thin step high. Times ten thousand y. Add from the surface down to three. Ninety thousand newtons. That's the weight of nine tonnes. With nine point eight, it's eighty-eight thousand two hundred."
+],
+[
+"k07",
+"If we took the pressure at the bottom for the whole window, we'd get twice as much. What our strips leave out is only the change inside one step. And that dies with the step."
+],
+[
+"k08",
+"Now make the tank ten times as long. Ten times the water. Does it press harder on the window? The arrows don't move. The column above a square metre is as high as before. Only the depth counts."
+],
+[
+"k09",
+"That's why a dam gets thicker towards its foot. That's where the arrows are long."
+],
+[
+"k10",
+"A slab, a ring, a tube, a link, a layer. We chose each one by what stays the same inside it. And the ball got its four thirds that way."
+],
+[
+"k11",
+"But all our solids, and all our ways, had two ends. We always knew where to stop adding."
+],
+[
+"k12",
+"What if a region has only one end? What if it goes on, and on, and gets thinner all the time? Can it still hold a finite amount?"
+]
+]
